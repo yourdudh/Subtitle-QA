@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Subtitle QA: periksa dan perbaiki file subtitle SRT/VTT langsung di browser." />
+    <meta name="theme-color" content="#0b5c6b" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Subtitle QA</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="./" aria-label="Subtitle QA">
+          <img class="brand__mark" src="/favicon.svg" alt="" width="32" height="32" />
+          <span class="brand__text">
+            <span class="brand__name">Subtitle QA</span>
+            <span class="brand__tag" data-i18n="app.tagline"></span>
+          </span>
+        </a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-switch__btn" data-lang="id">ID</button>
+          <button type="button" class="lang-switch__btn" data-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app" class="container">
+      <!-- ========== Halaman unggah ========== -->
+      <section id="upload-view" class="upload">
+        <h1 class="upload__title" data-i18n="upload.title"></h1>
+        <p class="upload__subtitle" data-i18n="upload.subtitle"></p>
+
+        <label id="dropzone" class="dropzone" for="file-input">
+          <svg class="dropzone__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 16V4m0 0-4 4m4-4 4 4M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+          </svg>
+          <span class="dropzone__text" data-i18n="upload.drop"></span>
+          <span class="dropzone__or" data-i18n="upload.or"></span>
+          <span class="btn btn--primary" data-i18n="upload.choose"></span>
+          <span class="dropzone__limit" data-i18n="upload.limit"></span>
+          <input id="file-input" type="file" accept=".srt,.vtt,text/vtt,application/x-subrip" hidden />
+        </label>
+        <p id="upload-error" class="upload__error" role="alert" hidden></p>
+
+        <p class="upload__samples">
+          <span data-i18n="upload.samples"></span>
+          <button type="button" class="link-btn" data-sample="srt" data-i18n="upload.sampleSrt"></button>
+          <button type="button" class="link-btn" data-sample="vtt" data-i18n="upload.sampleVtt"></button>
+        </p>
+
+        <p class="privacy">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M6 11h12v9H6z" /></svg>
+          <span data-i18n="app.privacy"></span>
+        </p>
+      </section>
+
+      <!-- ========== Ruang kerja ========== -->
+      <section id="workspace" class="workspace" hidden>
+        <div class="filebar card">
+          <div class="filebar__file">
+            <span class="filebar__name" id="file-name"></span>
+            <span class="tag" id="file-format"></span>
+            <span class="tag tag--edited" id="file-edited" data-i18n="summary.edited" hidden></span>
+          </div>
+          <div class="stats" id="stats"></div>
+          <div class="filebar__actions">
+            <button type="button" class="btn btn--ghost" id="btn-undo" data-i18n="toolbar.undo"></button>
+            <button type="button" class="btn btn--ghost" id="btn-reset" data-i18n="toolbar.reset"></button>
+            <button type="button" class="btn btn--ghost" id="btn-new" data-i18n="toolbar.newFile"></button>
+          </div>
+        </div>
+        <p class="notice" id="encoding-note" hidden></p>
+
+        <div class="actionbar">
+          <button type="button" class="btn btn--primary" id="btn-fix-all"></button>
+          <div class="actionbar__download">
+            <span class="actionbar__note" id="unresolved-note"></span>
+            <button type="button" class="btn btn--secondary" data-download="srt"></button>
+            <button type="button" class="btn btn--secondary" data-download="vtt"></button>
+          </div>
+        </div>
+
+        <details class="settings card" id="settings">
+          <summary data-i18n="settings.title"></summary>
+          <form class="settings__grid" id="settings-form" autocomplete="off">
+            <label class="field">
+              <span data-i18n="settings.maxChars"></span>
+              <input type="number" name="maxCharsPerLine" min="10" max="200" step="1" />
+            </label>
+            <label class="field">
+              <span data-i18n="settings.maxLines"></span>
+              <input type="number" name="maxLines" min="1" max="10" step="1" />
+            </label>
+            <label class="field">
+              <span data-i18n="settings.maxCps"></span>
+              <input type="number" name="maxCps" min="5" max="100" step="1" />
+            </label>
+            <label class="field">
+              <span data-i18n="settings.minDuration"></span>
+              <input type="number" name="minDuration" min="0" max="60" step="0.1" />
+            </label>
+            <label class="field">
+              <span data-i18n="settings.maxDuration"></span>
+              <input type="number" name="maxDuration" min="1" max="600" step="0.5" />
+            </label>
+            <label class="field field--wide">
+              <span data-i18n="settings.glossary"></span>
+              <textarea name="glossary" rows="3" placeholder="email: e-mail, surel"></textarea>
+              <small data-i18n="settings.glossaryHelp"></small>
+            </label>
+            <div class="field field--wide">
+              <button type="button" class="btn btn--ghost" id="btn-settings-reset" data-i18n="settings.reset"></button>
+            </div>
+          </form>
+        </details>
+
+        <div class="panels">
+          <section class="panel card" aria-labelledby="issues-title">
+            <div class="panel__head">
+              <h2 id="issues-title" data-i18n="issues.title"></h2>
+              <div class="tabs" id="issue-tabs" role="tablist"></div>
+            </div>
+            <div class="panel__chip" id="cue-filter" hidden></div>
+            <div class="panel__body" id="issue-list"></div>
+          </section>
+
+          <section class="panel card" aria-labelledby="cues-title">
+            <div class="panel__head">
+              <h2 id="cues-title" data-i18n="cues.title"></h2>
+              <span class="panel__count" id="cue-count"></span>
+            </div>
+            <div class="panel__body" id="cue-list"></div>
+          </section>
+        </div>
+
+        <section class="ai card" id="ai-panel" aria-labelledby="ai-title"></section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container" data-i18n="app.footer"></div>
+    </footer>
+
+    <div class="toasts" id="toasts" aria-live="polite"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

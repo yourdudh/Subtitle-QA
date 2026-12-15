@@ -1,0 +1,54 @@
+1
+00:00:01,000 --> 00:00:03,500
+Selamat datang di Subtitle QA.
+
+2
+00:00:03,200 --> 00:00:05,000
+Subtitle ini bertabrakan dengan subtitle sebelumnya.
+
+3
+00:00:06,000 --> 00:00:08,000
+
+
+4
+00:00:08,500 --> 00:00:11,000
+Kalimat ini sangat panjang sekali sehingga melewati batas empat puluh dua karakter per baris.
+
+5
+00:00:11,500 --> 00:00:12,000
+Teks ini terlalu cepat dibaca oleh penonton.
+
+6
+00:00:14,000 --> 00:00:13,000
+Waktu selesai lebih awal dari waktu mulai.
+
+7
+00:00:15.000 --> 00:00:17,000
+Timestamp ini memakai titik, bukan koma.
+
+8
+00:00:17,500 --> 00:01:75,000
+Timestamp ini tidak valid.
+
+9
+00:00:25,000 --> 00:00:27,000
+Silakan cek e-mail   Anda   untuk kode login.
+10
+00:00:27,500 --> 00:00:29,000
+Baris kosong pemisah di atas hilang.
+
+11
+00:00:30,000 --> 00:00:32,000
+Baris pertama
+baris kedua
+baris ketiga.
+
+Teks ini terpisah oleh baris kosong.
+
+12
+00:00:33,000 --> 00:00:45,000
+Subtitle ini tampil terlalu lama.
+
+14
+00:00:20,000 --> 00:00:22,000
+Subtitle ini urutannya salah.
