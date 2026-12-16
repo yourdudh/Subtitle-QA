@@ -68,6 +68,7 @@ def main():
     ap.add_argument("--grain", type=float, default=4); ap.add_argument("--ca", type=float, default=1.5)
     ap.add_argument("--kilat", action="store_true"); ap.add_argument("--letterbox", action="store_true")
     ap.add_argument("--langkah", type=int, default=1); ap.add_argument("--preview", action="store_true"); ap.add_argument("--crf", type=int, default=18)
+    ap.add_argument("--denoise", type=float, default=0, help="hqdn3d sebelum diperbesar (mis. 4) untuk render bersampel rendah")
     a = ap.parse_args()
     here = os.path.dirname(os.path.abspath(__file__))
     fonts = a.fonts or next((p for p in (os.path.join(here, "..", "aset", "fonts"), "aset/fonts", "fonts") if os.path.isdir(p)), None)
@@ -99,6 +100,8 @@ def main():
     D = len(pilih) * step / fps
     t0 = idx[0] / fps
     rantai = []
+    if a.denoise > 0:  # redam bintik render EEVEE sampel rendah, sebelum diperbesar
+        rantai.append(f"hqdn3d={a.denoise:g}:{a.denoise * 0.75:g}:{a.denoise * 1.5:g}:{a.denoise * 1.5:g}")
     if (w0, h0) != (W, H):
         rantai.append(f"scale={W}:{H}:flags=lanczos")
         if w0 < W:
