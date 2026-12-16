@@ -123,17 +123,91 @@ def impor(rel, nama, loc, rot_z=0.0, tinggi=None, panjang=None, induk=None, teng
 
 PH = "models"
 # Poly Haven (skala nyata). Ranjang menempel dinding kanan, kursi goyang di pojok menghadap ranjang.
-impor(f"{PH}/GothicBed_01/GothicBed_01_1k.gltf", "ranjang", (1.75, -0.9, 0), 90)
+impor(f"{PH}/GothicBed_01/GothicBed_01_1k.gltf", "ranjang", (1.75, -0.9, 0), -90)  # kepala ranjang menempel dinding kanan (x = 2,75)
 impor(f"{PH}/Rockingchair_01/Rockingchair_01_1k.gltf", "kursi_goyang", (-2.05, 1.6, 0), -120)
-impor(f"{PH}/GothicCabinet_01/GothicCabinet_01_1k.gltf", "lemari", (-0.1, 2.6, 0), 180)
+impor(f"{PH}/GothicCabinet_01/GothicCabinet_01_1k.gltf", "lemari", (-0.1, 2.18, 0), 0)  # pintu lemari menghadap ke dalam kamar, punggung rata dinding
 lentera = impor(f"{PH}/Lantern_01/Lantern_01_1k.gltf", "lentera", (-2.3, 0.6, 0.745), 20, tinggi=0.32)
 lilin = impor("models/candlestick_4/scene.gltf", "tempat_lilin", (-2.3, 0.08, 0.745), 0, tinggi=0.34)
+
+# lilin: cabang empat, lilinnya selalu tinggal tiga (cawan ke-3 kosong)
+def lilin_tiga():
+    lb = bpy.data.materials.new("lilin_putih"); lb.use_nodes = True
+    b = lb.node_tree.nodes["Principled BSDF"]; b.inputs["Base Color"].default_value = (0.86, 0.8, 0.66, 1)
+    b.inputs["Subsurface Weight"].default_value = 0.4; b.inputs["Roughness"].default_value = 0.5
+    ap = bpy.data.materials.new("api_lilin"); ap.use_nodes = True
+    a = ap.node_tree.nodes["Principled BSDF"]; a.inputs["Base Color"].default_value = (1.0, 0.6, 0.2, 1)
+    a.inputs["Emission Color"].default_value = (1.0, 0.55, 0.18, 1); a.inputs["Emission Strength"].default_value = 25.0
+    for i, (x, y, z) in enumerate(((-2.354, -0.012, 1.024), (-2.323, 0.042, 1.032), (-2.246, 0.170, 1.026))):
+        bpy.ops.mesh.primitive_cylinder_add(vertices=12, radius=0.0075, depth=0.055, location=(x, y, z + 0.0275))
+        c = bpy.context.active_object; c.name = f"lilin_{i}"; c.data.materials.append(lb)
+        bpy.ops.mesh.primitive_cone_add(vertices=8, radius1=0.004, radius2=0.0, depth=0.016, location=(x, y, z + 0.064))
+        f = bpy.context.active_object; f.name = f"api_lilin_{i}"; f.data.materials.append(ap)
+
+
+lilin_tiga()
 # Sketchfab CC-BY
 # pintu: dibuat di bawah (setelah bahan kayu ada), tertutup dan rata di dinding belakang
 bohlam = impor("sketchfab/bohlam_gantung/scene.gltf", "bohlam", (0.1, 0.0, 2.25), 0, tinggi=0.8)
 # benda di tangan: menumpang ke tangan kanan Raka (penumpang)
-kartu = impor("sketchfab/kartu_mahasiswa/scene.gltf", "kartu", (0.0, -0.03, -0.045), 0, panjang=0.086, induk="RAKA.r_tangan_ka", tengah=True)
-kartu.rotation_euler = (math.radians(70), 0, 0)  # dijepit jempol, muka kartu ke wajah
+# kartu mahasiswa 1986 buatan sendiri: muka bergambar (foto Raka, NIM 86-0714), punggung polos menguning, tebal 1 mm
+def kartu_raka():
+    akar = bpy.data.objects.new("kartu", None); sc.collection.objects.link(akar)
+    img = bpy.data.images.load(os.path.join(os.path.dirname(os.path.abspath(A.timeline)), "..", "aset", "properti", "kartu_raka_1986.png"))
+    m = bpy.data.materials.new("kartu_muka"); m.use_nodes = True
+    nt = m.node_tree; b = nt.nodes["Principled BSDF"]
+    tx = nt.nodes.new("ShaderNodeTexImage"); tx.image = img
+    nt.links.new(tx.outputs["Color"], b.inputs["Base Color"])
+    b.inputs["Roughness"].default_value = 0.28   # laminasi mengilap
+    b.inputs["Emission Color"].default_value = (1, 1, 1, 1)
+    nt.links.new(tx.outputs["Color"], b.inputs["Emission Color"]); b.inputs["Emission Strength"].default_value = 0.8
+    mb = bpy.data.materials.new("kartu_punggung"); mb.use_nodes = True
+    mb.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.62, 0.55, 0.36, 1)
+    import bmesh
+    me = bpy.data.meshes.new("kartu_badan"); bm = bmesh.new()
+    bmesh.ops.create_cube(bm, size=1.0)
+    uv = bm.loops.layers.uv.new()
+    for f in bm.faces:
+        n = f.normal
+        f.material_index = 0 if n.z > 0.5 else 1
+        for l in f.loops:
+            co = l.vert.co
+            l[uv].uv = (co.x + 0.5, co.y + 0.5)
+    bm.to_mesh(me); bm.free()
+    me.materials.append(m); me.materials.append(mb)
+    ob = bpy.data.objects.new("kartu_badan", me); sc.collection.objects.link(ob)
+    ob.scale = (0.086, 0.054, 0.001); ob.parent = akar
+    ob.rotation_euler = (0, 0, math.radians(70))  # tulisan tegak dari mata Raka
+    akar.parent = bpy.data.objects["RAKA.r_tangan_ka"]
+    akar.location = (0.0, -0.03, -0.045)
+    akar.rotation_euler = (math.radians(70), 0, 0)  # dijepit jempol, muka kartu ke wajah
+    return akar
+
+
+kartu = kartu_raka()
+kunci = impor("sketchfab/kunci_tua/scene.gltf", "kunci", (0.0, -0.03, -0.05), 0, panjang=0.075, induk="RAKA.r_tangan_ka", tengah=True)
+kunci.rotation_euler = (math.radians(75), 0, math.radians(90))
+
+# tahi lalat di dagu kiri Raka (sama dengan foto di kartu 1986)
+def tahi_lalat():
+    kep = bpy.data.objects.get("RAKA.kepala"); mul = bpy.data.objects.get("RAKA.w_mulut")
+    if not (kep and mul):
+        log("tahi lalat: kepala/mulut tidak ketemu"); return
+    sc.frame_set(0)
+    inv = kep.matrix_world.inverted()
+    pts = [inv @ (mul.matrix_world @ v.co) for v in mul.data.vertices]
+    cx = sum(p.x for p in pts) / len(pts); cz = sum(p.z for p in pts) / len(pts); fy = min(p.y for p in pts)
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=12, ring_count=6, radius=1.0)
+    t = bpy.context.active_object; t.name = "RAKA.tahi_lalat"
+    t.parent = kep; t.matrix_parent_inverse.identity()
+    t.location = (cx + 0.026, fy + 0.0005, cz - 0.022)   # +X lokal kepala = kiri Raka
+    t.scale = (0.0042, 0.0012, 0.0042)
+    mt = bpy.data.materials.new("tahi_lalat"); mt.use_nodes = True
+    mt.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.05, 0.03, 0.02, 1)
+    t.data.materials.append(mt)
+    log("tahi lalat di", tuple(round(v, 3) for v in t.location), "(lokal kepala)")
+
+
+tahi_lalat()
 hp = impor("sketchfab/hp/scene.gltf", "hp_raka", (0.0, -0.03, -0.05), 0, panjang=0.15, induk="RAKA.r_tangan_ka", tengah=True)
 hp.rotation_euler = (math.radians(75), 0, math.radians(180))  # layar menghadap Raka (dan kamera di belakangnya), lampu kilat ke kursi
 for o in hp.children_recursive:  # layar HP menyala supaya terbaca di gelap (tekstur emissive bawaan model)
@@ -409,24 +483,70 @@ for ob in bpy.data.objects:
                 k.interpolation = jenis; disamakan += 1
 log(f"penumpang: {disamakan} key disamakan tipenya dengan yang ditumpangi")
 
-# kartu tampil di s02, HP di s03 (nyala/mati CONSTANT, key di awal shot = frame potongan yang memang tempat ganti)
+# ───────────────────────── jadwal per shot dari adegan.json ("kamar7") ─────────────────────────
+K7 = TL.get("kamar7", {})
 sid_f = {s[1]: (s[0], batas[i + 1]) for i, s in enumerate(shots)}
-for ob, sid in ((kartu, "s02"), (hp, "s03")):
-    f0, f1 = sid_f[sid]
+
+
+def fr(ref):
+    """["s12", 1.5] -> frame; tidak pernah jatuh di frame potongan (mundur 1 frame)."""
+    f = sid_f[ref[0]][0] + round(float(ref[1]) * FPS)
+    return f - 1 if f in CUTS else f
+
+
+def jadwal_tampil(ob, jendela):
     for o in [ob] + list(ob.children_recursive):
-        for f, v in ((0, True), (f0, False), (f1, True)):
-            o.hide_render = v
-            o.keyframe_insert("hide_render", frame=f)
+        if o.type == "LIGHT":
+            continue
+        o.hide_render = True; o.keyframe_insert("hide_render", frame=0)
+        for a, b in jendela:
+            for f, v in ((fr(a), False), (fr(b), True)):
+                o.hide_render = v; o.keyframe_insert("hide_render", frame=f)
         for fc in fcurves(o.animation_data.action):
             for k in fc.keyframe_points:
                 k.interpolation = "CONSTANT"
-f0, f1 = sid_f["s03"]
-for f, v in ((0, 0.0), (f0, 110.0), (f1, 0.0)):
-    senter.data.energy = v
-    senter.data.keyframe_insert("energy", frame=f)
-for fc in fcurves(senter.data.animation_data.action):
-    for k in fc.keyframe_points:
-        k.interpolation = "CONSTANT"  # nyala/mati, bukan memudar
+
+
+benda_tangan = {"kartu": kartu, "hp": hp, "kunci": kunci}
+for nama, ob in benda_tangan.items():
+    jadwal_tampil(ob, K7.get("tampil", {}).get(nama, []))
+log("benda di tangan:", {n: len(K7.get("tampil", {}).get(n, [])) for n in benda_tangan})
+
+
+def jadwal_energi(data, puncak, jendela):
+    data.energy = 0.0; data.keyframe_insert("energy", frame=0)
+    for a, b in jendela:
+        for f, v in ((fr(a), puncak), (fr(b), 0.0)):
+            data.energy = v; data.keyframe_insert("energy", frame=f)
+    for fc in fcurves(data.animation_data.action):
+        for k in fc.keyframe_points:
+            k.interpolation = "CONSTANT"  # nyala/mati, bukan memudar
+
+
+jadwal_energi(senter.data, 110.0, K7.get("senter", []))
+jadwal_energi(cahaya_layar.data, 2.5, K7.get("tampil", {}).get("hp", []))
+
+# kursi goyang bergerak sendiri: berguling di atas lengkung kaki (pusat putar R di atas lantai), amplitudo naik-turun halus
+kg = bpy.data.objects["kursi_goyang"]
+dasar_loc = kg.location.copy(); dasar_rot = kg.rotation_euler.copy()
+sumbu_y = (kg.matrix_world.to_3x3() @ Vector((0, 1, 0))).normalized(); sumbu_y.z = 0; sumbu_y.normalize()
+R = 1.1
+kg.keyframe_insert("location", frame=0); kg.keyframe_insert("rotation_euler", frame=0)
+for g in K7.get("goyang", []):
+    f0, f1 = fr(g["dari"]), fr(g["sampai"])
+    amp, per = math.radians(g.get("amp", 5)), g.get("periode", 1.7) * FPS
+    naik = max(1.0, g.get("naik", g.get("periode", 1.7)) * FPS)
+    turun = max(1.0, g.get("turun", g.get("periode", 1.7)) * FPS)
+    for f in range(f0, f1 + 1):
+        if f in CUTS:
+            continue  # aturan: tidak ada key di frame potongan
+        u = f - f0
+        selubung = min(1.0, u / naik, (f1 - f) / turun)
+        th = amp * max(0.0, selubung) * math.sin(2 * math.pi * u / per)
+        kg.rotation_euler = (dasar_rot.x + th, dasar_rot.y, dasar_rot.z)
+        kg.location = dasar_loc + sumbu_y * (R * math.sin(th)) + Vector((0, 0, R * (1 - math.cos(th))))
+        kg.keyframe_insert("location", frame=f); kg.keyframe_insert("rotation_euler", frame=f)
+log("kursi goyang:", len(K7.get("goyang", [])), "jendela")
 
 # ───────────────────────── kompositor (Blender 5: berakhir di Group Output) ─────────────────────────
 ng = None if SKILL else bpy.data.node_groups.new("warm_look", "CompositorNodeTree")

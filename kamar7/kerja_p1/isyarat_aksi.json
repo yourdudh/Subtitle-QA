@@ -1,0 +1,398 @@
+[
+ {
+  "t": 6.417,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.85
+ },
+ {
+  "t": 6.875,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.85
+ },
+ {
+  "t": 7.375,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.85
+ },
+ {
+  "t": 7.833,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.75
+ },
+ {
+  "t": 8.417,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 15.583,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 15.958,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 16.25,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 18.0,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.92
+ },
+ {
+  "t": 18.417,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.95
+ },
+ {
+  "t": 18.792,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.95
+ },
+ {
+  "t": 19.208,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.95
+ },
+ {
+  "t": 19.583,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.89
+ },
+ {
+  "t": 19.833,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.62
+ },
+ {
+  "t": 29.042,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 29.667,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.93
+ },
+ {
+  "t": 30.083,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96
+ },
+ {
+  "t": 30.458,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96
+ },
+ {
+  "t": 30.833,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96
+ },
+ {
+  "t": 31.25,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96
+ },
+ {
+  "t": 31.625,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96
+ },
+ {
+  "t": 32.042,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.64
+ },
+ {
+  "t": 44.625,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 44.958,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.92
+ },
+ {
+  "t": 45.375,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.95
+ },
+ {
+  "t": 45.75,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.95
+ },
+ {
+  "t": 46.167,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.95
+ },
+ {
+  "t": 46.542,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.88
+ },
+ {
+  "t": 46.792,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.61
+ },
+ {
+  "t": 50.708,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 51.042,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 55.75,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 56.25,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.91
+ },
+ {
+  "t": 56.667,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.94
+ },
+ {
+  "t": 57.083,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.94
+ },
+ {
+  "t": 57.458,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.88
+ },
+ {
+  "t": 57.708,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.61
+ },
+ {
+  "t": 58.208,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 58.5,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 66.542,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 67.125,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.94
+ },
+ {
+  "t": 67.5,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.97
+ },
+ {
+  "t": 67.917,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.97
+ },
+ {
+  "t": 68.292,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.97
+ },
+ {
+  "t": 68.667,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.97
+ },
+ {
+  "t": 69.042,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.97
+ },
+ {
+  "t": 69.417,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.94
+ },
+ {
+  "t": 69.708,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.61
+ },
+ {
+  "t": 92.5,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 92.875,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.93
+ },
+ {
+  "t": 93.25,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96
+ },
+ {
+  "t": 93.667,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96
+ },
+ {
+  "t": 94.042,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96
+ },
+ {
+  "t": 94.417,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96
+ },
+ {
+  "t": 94.792,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96
+ },
+ {
+  "t": 95.208,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.84
+ },
+ {
+  "t": 95.417,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.61
+ },
+ {
+  "t": 98.833,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 99.208,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 99.583,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 121.167,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 121.667,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.87
+ },
+ {
+  "t": 122.125,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.82
+ },
+ {
+  "t": 122.375,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.6
+ },
+ {
+  "t": 122.958,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 123.292,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ }
+]

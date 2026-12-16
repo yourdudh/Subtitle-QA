@@ -1,0 +1,10 @@
+{
+ "RAKA": {
+  "rig": "r15",
+  "langkah_menapak": 66,
+  "telapak_meleset_maks_cm": 0.0,
+  "frame_telapak_meleset": 0,
+  "lonjakan_sendi_sebelum_pegas": 56,
+  "lonjakan_sendi_sesudah_pegas": 54
+ }
+}

@@ -1,0 +1,1647 @@
+{
+ "judul": "Kamar 7 - Part 1",
+ "format": "9:16",
+ "bahasa": "id",
+ "fps": 24,
+ "mulut_maju": 2,
+ "set": {
+  "jenis": "ruang",
+  "suasana": "NIGHT",
+  "kabut": "cepat",
+  "eksposur": 0.35,
+  "warna_dinding": "#6B6250"
+ },
+ "tokoh": [
+  {
+   "id": "RAKA",
+   "nama": "Raka",
+   "rig": "r6",
+   "kulit": "#D9B9A3",
+   "rambut": "emo",
+   "warna_rambut": "#100C0D",
+   "rambut_opsi": {
+    "poni": 1.0,
+    "volume": 1.05,
+    "lenting": 1.15
+   },
+   "remaja": {
+    "atasan": {
+     "jenis": "kaus_panjang",
+     "warna": "#3E4A3C"
+    },
+    "bawahan": {
+     "jenis": "panjang",
+     "warna": "#1B1A1D",
+     "sabuk": true
+    },
+    "sepatu": {
+     "warna": "#141416",
+     "sol": "#ECEAE4"
+    }
+   },
+   "posisi": [
+    1.6,
+    2.15
+   ],
+   "hadap": [
+    1.6,
+    -2.0
+   ],
+   "pose": "berdiri",
+   "ekspresi": "datar",
+   "warna_sub": "#FFFFFF",
+   "gaya": [
+    {
+     "t": 0,
+     "durasi": 0.1,
+     "sendi": {}
+    },
+    {
+     "shot": "s30",
+     "t": 1.5,
+     "durasi": 0.6,
+     "sendi": {
+      "dada": {
+       "bungkuk": 55
+      },
+      "kepala": {
+       "angguk": 30
+      }
+     }
+    },
+    {
+     "shot": "s31",
+     "t": 0.0,
+     "durasi": 0.5,
+     "sendi": {}
+    }
+   ]
+  },
+  {
+   "id": "NARATOR",
+   "nama": "Narator",
+   "narator": true,
+   "warna_sub": "#FFFFFF"
+  }
+ ],
+ "benda": [],
+ "shot": [
+  {
+   "id": "s01",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.0,
+     0.55,
+     0.8
+    ],
+    "target": [
+     -2.05,
+     1.6,
+     0.55
+    ],
+    "lensa": 32,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     -1.2,
+     0.78,
+     0.76
+    ]
+   },
+   "durasi": 3.0,
+   "sfx": [
+    {
+     "t": 0.4,
+     "file": "aset/sfx/kursi.mp3",
+     "db": -9
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     2.35,
+     -2.35,
+     2.5
+    ],
+    "target": [
+     0.3,
+     1.6,
+     0.8
+    ],
+    "lensa": 16,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     2.2,
+     -2.2,
+     2.35
+    ]
+   },
+   "durasi": 3.0
+  },
+  {
+   "id": "s03",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     0.35,
+     -0.55,
+     1.3
+    ],
+    "target": "RAKA",
+    "lensa": 26,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "lacak": "RAKA",
+    "redam": 0.3
+   },
+   "dialog": [
+    {
+     "id": "d01",
+     "tokoh": "NARATOR",
+     "teks": "[casual] Kursi goyang di kamar tujuh itu gerak sendiri. [matter-of-fact] Udah tiga puluh sembilan tahun, kata ibu kosnya. [chuckles] Dan gue tetep ambil kamarnya.",
+     "t": -6.0
+    }
+   ],
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "jalan",
+     "t": 0.0,
+     "ke": [
+      0.85,
+      0.85
+     ],
+     "kecepatan": 1.0
+    },
+    {
+     "tokoh": "RAKA",
+     "jenis": "hadap",
+     "t": 1.7,
+     "ke": [
+      0.4,
+      -1.0
+     ],
+     "durasi": 0.5
+    }
+   ],
+   "ekspresi": [
+    {
+     "tokoh": "RAKA",
+     "t": 0.0,
+     "ekspresi": "senyum"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     0.67,
+     0.12,
+     1.48
+    ],
+    "target": "RAKA.mata",
+    "lensa": 35,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 2.3,
+   "ekspresi": [
+    {
+     "tokoh": "RAKA",
+     "t": 0.0,
+     "ekspresi": "datar"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     0.55,
+     -0.45,
+     1.35
+    ],
+    "target": [
+     0.85,
+     0.85,
+     1.25
+    ],
+    "lensa": 26,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 3.3,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "toleh",
+     "t": 0.3,
+     "ke": [
+      -1.6,
+      -1.4
+     ],
+     "durasi": 0.5
+    },
+    {
+     "tokoh": "RAKA",
+     "jenis": "toleh",
+     "t": 1.8,
+     "ke": [
+      2.4,
+      -0.6
+     ],
+     "durasi": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     1.75,
+     0.55,
+     1.62
+    ],
+    "target": [
+     -2.0,
+     0.9,
+     1.1
+    ],
+    "lensa": 20,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 2.6,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "berbalik",
+     "t": 0.0,
+     "ke": [
+      -2.7,
+      1.0
+     ],
+     "durasi": 0.7
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.3,
+     -1.2,
+     1.45
+    ],
+    "target": "RAKA",
+    "lensa": 22,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "lacak": "RAKA",
+    "redam": 0.3
+   },
+   "durasi": 2.0,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "jalan",
+     "t": 0.0,
+     "ke": [
+      -1.2,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -2.3,
+     0.25,
+     1.55
+    ],
+    "target": "RAKA.mata",
+    "lensa": 26,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 2.0,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "hadap",
+     "t": 0.0,
+     "ke": [
+      -2.75,
+      1.1
+     ],
+     "durasi": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.6,
+     1.25,
+     1.7
+    ],
+    "target": [
+     -1.75,
+     0.95,
+     1.3
+    ],
+    "lensa": 28,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "dialog": [
+    {
+     "id": "d02",
+     "tokoh": "NARATOR",
+     "teks": "Gue Raka. Dua puluh tahun. [casual] Uang saku gue sebulan cuma satu juta dua ratus ribu. Kamar ini tiga ratus lima puluh ribu doang. Ke kampus tinggal jalan lima menit. Jendelanya ngadep kebon pisang. Sinyal cuma satu garis.",
+     "t": -12.2
+    }
+   ],
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "telepon",
+     "t": 0.0,
+     "tangan": "ka",
+     "lihat": true,
+     "durasi": 0.4,
+     "tahan": 1.9,
+     "tangan_di": [
+      0.28,
+      -0.5,
+      1.36
+     ]
+    }
+   ],
+   "ekspresi": [
+    {
+     "tokoh": "RAKA",
+     "t": 0.6,
+     "ekspresi": "curiga"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -2.3,
+     -0.3,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     1.15,
+     1.0
+    ],
+    "lensa": 22,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "dialog": [
+    {
+     "id": "d03",
+     "tokoh": "NARATOR",
+     "teks": "[dismissive] Kursi goyang? Ah, paling lantainya miring.",
+     "jeda": 0.6
+    }
+   ],
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "toleh",
+     "t": 0.1,
+     "ke": [
+      -2.05,
+      1.6
+     ],
+     "durasi": 0.5
+    },
+    {
+     "tokoh": "RAKA",
+     "jenis": "angkat_bahu",
+     "t": 2.0
+    }
+   ],
+   "ekspresi": [
+    {
+     "tokoh": "RAKA",
+     "t": 0.0,
+     "ekspresi": "curiga"
+    },
+    {
+     "tokoh": "RAKA",
+     "t": 1.8,
+     "ekspresi": "senyum"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.1,
+     "file": "aset/sfx/kursi.mp3",
+     "db": -12
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     2.4,
+     2.1,
+     1.75
+    ],
+    "target": "RAKA",
+    "lensa": 20,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "lacak": "RAKA",
+    "redam": 0.3
+   },
+   "durasi": 4.4,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "jalan",
+     "t": 0.0,
+     "ke": [
+      1.6,
+      0.4
+     ]
+    },
+    {
+     "tokoh": "RAKA",
+     "jenis": "duduk",
+     "t": 3.2,
+     "di": [
+      1.6,
+      -0.08
+     ],
+     "hadap": [
+      1.6,
+      2.5
+     ],
+     "durasi": 0.9
+    }
+   ],
+   "ekspresi": [
+    {
+     "tokoh": "RAKA",
+     "t": 0.0,
+     "ekspresi": "datar"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 3.8,
+     "file": "aset/sfx/kasur.mp3",
+     "db": -10
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     1.5,
+     1.15,
+     1.25
+    ],
+    "target": [
+     1.65,
+     -0.05,
+     1.08
+    ],
+    "lensa": 28,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 3.0,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "telepon",
+     "t": 0.3,
+     "tangan": "ka",
+     "lihat": true,
+     "durasi": 0.5,
+     "tahan": 6.2,
+     "tangan_di": [
+      0.12,
+      -0.34,
+      1.02
+     ],
+     "lewat_shot": true
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     1.52,
+     0.55,
+     1.3
+    ],
+    "target": [
+     1.72,
+     0.26,
+     1.02
+    ],
+    "lensa": 45,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     1.56,
+     0.5,
+     1.26
+    ]
+   },
+   "durasi": 3.5
+  },
+  {
+   "id": "s14",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.2,
+     1.75,
+     1.55
+    ],
+    "target": [
+     1.6,
+     -0.08,
+     1.0
+    ],
+    "lensa": 22,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "dialog": [
+    {
+     "id": "d04",
+     "tokoh": "NARATOR",
+     "teks": "[pause] Anehnya, ibu kos gak nanya nama gue. KTP juga gak diminta. Langsung kasih kunci. Gantungan kuncinya dari kayu, ada tulisan kecil gitu. Gue belum sempet baca. [short pause] Keburu hujan.",
+     "t": -10.1
+    }
+   ],
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "toleh",
+     "t": 1.3,
+     "ke": [
+      -2.7,
+      1.2
+     ],
+     "durasi": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "t": 1.0,
+     "file": "aset/sfx/angin_tipis.mp3",
+     "db": -10
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     2.45,
+     -2.45,
+     2.6
+    ],
+    "target": [
+     -0.3,
+     1.0,
+     0.8
+    ],
+    "lensa": 16,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     2.3,
+     -2.0,
+     2.6
+    ]
+   },
+   "durasi": 2.4,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "berdiri",
+     "t": 0.0,
+     "durasi": 0.8,
+     "antisipasi": 0.2
+    },
+    {
+     "tokoh": "RAKA",
+     "jenis": "jalan",
+     "t": 0.9,
+     "ke": [
+      -0.1,
+      1.15
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     1.6,
+     0.1,
+     1.25
+    ],
+    "target": [
+     2.7,
+     -0.9,
+     1.2
+    ],
+    "lensa": 32,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     1.75,
+     -0.1,
+     1.2
+    ]
+   },
+   "dialog": [
+    {
+     "id": "d05",
+     "tokoh": "NARATOR",
+     "teks": "[pause] Kamarnya penuh barang jadul. Pertama, ranjang kayu item. Kepalanya ada ukiran mawar.",
+     "t": -2.4
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     0.95,
+     1.4,
+     1.5
+    ],
+    "target": [
+     -0.1,
+     1.55,
+     1.15
+    ],
+    "lensa": 24,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "dialog": [
+    {
+     "id": "d06",
+     "tokoh": "NARATOR",
+     "teks": "Kedua, lemari tua. Kekunci, kuncinya gak ada."
+    }
+   ],
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "hadap",
+     "t": 0.0,
+     "ke": [
+      -0.1,
+      2.5
+     ],
+     "durasi": 0.4
+    },
+    {
+     "tokoh": "RAKA",
+     "jenis": "telepon",
+     "t": 1.4,
+     "tangan": "ka",
+     "durasi": 0.4,
+     "tahan": 1.6,
+     "tangan_di": [
+      0.02,
+      -0.45,
+      1.05
+     ]
+    },
+    {
+     "tokoh": "RAKA",
+     "jenis": "angkat_bahu",
+     "t": 3.7
+    }
+   ],
+   "ekspresi": [
+    {
+     "tokoh": "RAKA",
+     "t": 2.6,
+     "ekspresi": "curiga"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 1.8,
+     "file": "aset/sfx/lemari_derit.mp3",
+     "db": -8
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.75,
+     -0.3,
+     1.1
+    ],
+    "target": [
+     -2.3,
+     0.08,
+     0.95
+    ],
+    "lensa": 40,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 2.9,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "jalan",
+     "t": 0.2,
+     "ke": [
+      -1.5,
+      0.3
+     ]
+    },
+    {
+     "tokoh": "RAKA",
+     "jenis": "hadap",
+     "t": 2.45,
+     "ke": [
+      -2.75,
+      0.3
+     ],
+     "durasi": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -2.35,
+     -0.55,
+     1.45
+    ],
+    "target": "RAKA.mata",
+    "lensa": 28,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "dialog": [
+    {
+     "id": "d07",
+     "tokoh": "NARATOR",
+     "teks": "Ketiga, tempat lilin cabang empat. [short pause] Tapi lilinnya selalu tinggal tiga.",
+     "t": -2.9
+    }
+   ],
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "lihat",
+     "t": 0.2,
+     "arah": "bawah"
+    }
+   ],
+   "ekspresi": [
+    {
+     "tokoh": "RAKA",
+     "t": 0.6,
+     "ekspresi": "curiga"
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.2,
+     1.6,
+     1.5
+    ],
+    "target": "RAKA.mata",
+    "lensa": 30,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 2.6,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "toleh",
+     "t": 0.3,
+     "ke": [
+      -2.05,
+      1.6
+     ],
+     "durasi": 0.6
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -2.5,
+     2.4,
+     1.25
+    ],
+    "target": [
+     1.4,
+     -0.7,
+     0.6
+    ],
+    "lensa": 24,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "dialog": [
+    {
+     "id": "d08",
+     "tokoh": "NARATOR",
+     "teks": "Keempat, kursi goyang di pojok. [quietly] Ngadep ke ranjang.",
+     "t": -2.6
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     0.2,
+     -2.3,
+     1.7
+    ],
+    "target": "RAKA",
+    "lensa": 20,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "lacak": "RAKA",
+    "redam": 0.3
+   },
+   "durasi": 2.6,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "jalan",
+     "t": 0.0,
+     "ke": [
+      1.6,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.85,
+     0.95,
+     1.05
+    ],
+    "target": [
+     -2.3,
+     0.6,
+     0.92
+    ],
+    "lensa": 45,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     -1.95,
+     0.85,
+     1.02
+    ]
+   },
+   "durasi": 4.2,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "duduk",
+     "t": 0.9,
+     "di": [
+      1.6,
+      -0.08
+     ],
+     "hadap": [
+      1.6,
+      2.5
+     ],
+     "durasi": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.15,
+     0.75,
+     0.5
+    ],
+    "target": [
+     -2.05,
+     1.6,
+     0.5
+    ],
+    "lensa": 30,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 2.4
+  },
+  {
+   "id": "s25",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     1.25,
+     0.75,
+     1.5
+    ],
+    "target": [
+     1.6,
+     2.75,
+     1.1
+    ],
+    "lensa": 28,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     1.4,
+     1.35,
+     1.4
+    ]
+   },
+   "dialog": [
+    {
+     "id": "d09",
+     "tokoh": "NARATOR",
+     "teks": "[pause] Ibu kos cuma ngasih tiga aturan. [serious] Lentera harus udah nyala sebelum jam 23.47. Kursi goyangnya gak boleh dipindah. Kalau ada yang ngetuk tiga kali, [short pause] jangan dijawab.",
+     "t": -9.2
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -2.5,
+     2.4,
+     1.2
+    ],
+    "target": [
+     1.5,
+     0.0,
+     0.85
+    ],
+    "lensa": 22,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     -2.45,
+     2.3,
+     1.18
+    ]
+   },
+   "durasi": 5.6,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "telepon",
+     "t": 0.3,
+     "tangan": "ka",
+     "lihat": true,
+     "durasi": 0.5,
+     "tahan": 4.4,
+     "tangan_di": [
+      0.12,
+      -0.34,
+      1.02
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     0.55,
+     1.35,
+     1.35
+    ],
+    "target": [
+     1.95,
+     -0.35,
+     0.9
+    ],
+    "lensa": 24,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 3.8,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "toleh",
+     "t": 0.6,
+     "ke": [
+      2.75,
+      -0.6
+     ],
+     "durasi": 0.4,
+     "kaget": true
+    }
+   ],
+   "ekspresi": [
+    {
+     "tokoh": "RAKA",
+     "t": 0.6,
+     "ekspresi": "kaget"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.3,
+     "file": "aset/sfx/ketuk_pelan.mp3",
+     "db": -4
+    },
+    {
+     "t": 1.4,
+     "file": "aset/sfx/ketuk_pelan_2.mp3",
+     "db": -4
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     1.6,
+     0.75,
+     1.1
+    ],
+    "target": "RAKA.mata",
+    "lensa": 32,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 1.9,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "angkat_bahu",
+     "t": 0.4
+    }
+   ],
+   "ekspresi": [
+    {
+     "tokoh": "RAKA",
+     "t": 0.3,
+     "ekspresi": "senyum"
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     0.35,
+     -0.5,
+     1.15
+    ],
+    "target": [
+     0.1,
+     0.0,
+     2.25
+    ],
+    "lensa": 30,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 3.9,
+   "dialog": [
+    {
+     "id": "d10",
+     "tokoh": "NARATOR",
+     "teks": "[relaxed] Seminggu pertama, aman-aman aja. Ya kursinya emang goyang pelan tiap malem. Dua kali dinding gue diketuk. Padahal kamar sebelah kosong. [dismissive] Gue pikir tikus. [casual] Tidur pake headset, beres.",
+     "t": -11.3
+    }
+   ],
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "berdiri",
+     "t": 0.6,
+     "durasi": 0.8
+    },
+    {
+     "tokoh": "RAKA",
+     "jenis": "jalan",
+     "t": 1.5,
+     "ke": [
+      -1.25,
+      0.95
+     ]
+    }
+   ],
+   "ekspresi": [
+    {
+     "tokoh": "RAKA",
+     "t": 0.4,
+     "ekspresi": "datar"
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.08,
+     2.35,
+     0.75
+    ],
+    "target": [
+     -1.52,
+     1.2,
+     0.65
+    ],
+    "lensa": 16,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "dialog": [
+    {
+     "id": "d11",
+     "tokoh": "NARATOR",
+     "teks": "[pause] Hari kedelapan, gue nyapu kolong kursi itu."
+    }
+   ],
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "hadap",
+     "t": 1.1,
+     "ke": [
+      -2.05,
+      1.6
+     ],
+     "durasi": 0.4
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.3,
+     0.3,
+     1.35
+    ],
+    "target": [
+     -1.05,
+     0.88,
+     1.28
+    ],
+    "lensa": 28,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 3.4,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "hadap",
+     "t": 0.3,
+     "ke": [
+      1.0,
+      0.95
+     ],
+     "durasi": 0.6
+    },
+    {
+     "tokoh": "RAKA",
+     "jenis": "telepon",
+     "t": 0.6,
+     "tangan": "ka",
+     "lihat": true,
+     "durasi": 0.5,
+     "tahan": 24.7,
+     "tangan_di": [
+      0.16,
+      -0.3,
+      1.22
+     ],
+     "lewat_shot": true
+    }
+   ],
+   "ekspresi": [
+    {
+     "tokoh": "RAKA",
+     "t": 0.5,
+     "ekspresi": "curiga"
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.5,
+     1.2,
+     1.4
+    ],
+    "target": "RAKA.mata",
+    "lensa": 40,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 2.7,
+   "ekspresi": [
+    {
+     "tokoh": "RAKA",
+     "t": 1.9,
+     "ekspresi": "kaget"
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.04,
+     0.85,
+     1.34
+    ],
+    "target": [
+     -0.878,
+     0.81,
+     1.165
+    ],
+    "lensa": 35,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     -1.0,
+     0.84,
+     1.296
+    ]
+   },
+   "durasi": 4.6
+  },
+  {
+   "id": "s34",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.936,
+     0.858,
+     1.259
+    ],
+    "target": [
+     -0.862,
+     0.84,
+     1.18
+    ],
+    "lensa": 35,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 3.4
+  },
+  {
+   "id": "s35",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.4,
+     1.3,
+     1.5
+    ],
+    "target": "RAKA.mata",
+    "lensa": 30,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     -0.55,
+     1.22,
+     1.5
+    ]
+   },
+   "dialog": [
+    {
+     "id": "d12",
+     "tokoh": "NARATOR",
+     "teks": "[curious] Ada kartu mahasiswa. Laminasinya udah kuning. [long pause] [whispers] Fotonya... gue. [nervous] Rambutnya gue. Tahi lalat di dagu kiri, gue banget. NIM-nya 86-0714. [short pause] Angkatan 1986.",
+     "t": -14.1
+    }
+   ],
+   "ekspresi": [
+    {
+     "tokoh": "RAKA",
+     "t": 0.0,
+     "ekspresi": "takut"
+    }
+   ],
+   "sfx": [
+    {
+     "t": 0.2,
+     "file": "aset/sfx/jantung.mp3",
+     "db": -10
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.35,
+     1.3,
+     1.45
+    ],
+    "target": "RAKA.mata",
+    "lensa": 28,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 4.8,
+   "ekspresi": [
+    {
+     "tokoh": "RAKA",
+     "t": 0.2,
+     "ekspresi": "senyum"
+    },
+    {
+     "tokoh": "RAKA",
+     "t": 4.0,
+     "ekspresi": "takut"
+    }
+   ]
+  },
+  {
+   "id": "s37",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.4,
+     -0.6,
+     1.5
+    ],
+    "target": [
+     -1.85,
+     0.45,
+     1.0
+    ],
+    "lensa": 24,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 5.4,
+   "aksi": [
+    {
+     "tokoh": "RAKA",
+     "jenis": "jalan",
+     "t": 0.3,
+     "ke": [
+      -1.5,
+      0.3
+     ]
+    },
+    {
+     "tokoh": "RAKA",
+     "jenis": "hadap",
+     "t": 2.0,
+     "ke": [
+      -2.75,
+      0.3
+     ],
+     "durasi": 0.4
+    },
+    {
+     "tokoh": "RAKA",
+     "jenis": "telepon",
+     "t": 3.6,
+     "tangan": "ka",
+     "durasi": 0.5,
+     "tahan": 0.8,
+     "tangan_di": [
+      0.15,
+      -0.42,
+      0.82
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "t": 4.0,
+     "file": "aset/sfx/kertas_tarik.mp3",
+     "db": -8
+    }
+   ]
+  },
+  {
+   "id": "s38",
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.15,
+     2.5,
+     1.4
+    ],
+    "target": [
+     -1.95,
+     1.2,
+     0.75
+    ],
+    "lensa": 18,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "durasi": 6.0,
+   "dialog": [
+    {
+     "id": "d13",
+     "tokoh": "NARATOR",
+     "teks": "[nervous laugh] Gue pikir, oh, mungkin bokap waktu muda. [pause] Tapi bokap gue gak pernah kuliah. [quietly] Bokap juga gak punya tahi lalat. [tense] Kartunya gue umpetin di laci. Gak cerita ke siapa-siapa.",
+     "t": -10.2
+    }
+   ],
+   "sfx": [
+    {
+     "t": 2.2,
+     "file": "aset/sfx/kursi.mp3",
+     "db": -8
+    },
+    {
+     "t": 4.0,
+     "file": "aset/sfx/kursi.mp3",
+     "db": -9
+    }
+   ]
+  }
+ ],
+ "musik": {
+  "file": "kerja/musik/backsound.mp3"
+ },
+ "kamar7": {
+  "tampil": {
+   "hp": [
+    [
+     [
+      "s09",
+      0.0
+     ],
+     [
+      "s09",
+      2.3
+     ]
+    ],
+    [
+     [
+      "s26",
+      0.3
+     ],
+     [
+      "s26",
+      5.4
+     ]
+    ]
+   ],
+   "kunci": [
+    [
+     [
+      "s12",
+      0.3
+     ],
+     [
+      "s14",
+      0.6
+     ]
+    ]
+   ],
+   "kartu": [
+    [
+     [
+      "s31",
+      0.6
+     ],
+     [
+      "s37",
+      4.3
+     ]
+    ]
+   ]
+  },
+  "senter": [],
+  "goyang": [
+   {
+    "dari": [
+     "s01",
+     0.0
+    ],
+    "sampai": [
+     "s02",
+     3.0
+    ],
+    "amp": 6,
+    "periode": 1.7,
+    "naik": 0.1
+   },
+   {
+    "dari": [
+     "s10",
+     0.0
+    ],
+    "sampai": [
+     "s10",
+     2.2
+    ],
+    "amp": 3,
+    "periode": 1.8
+   },
+   {
+    "dari": [
+     "s26",
+     0.5
+    ],
+    "sampai": [
+     "s26",
+     5.6
+    ],
+    "amp": 4,
+    "periode": 1.9
+   },
+   {
+    "dari": [
+     "s38",
+     2.0
+    ],
+    "sampai": [
+     "s38",
+     6.0
+    ],
+    "amp": 5,
+    "periode": 1.8,
+    "naik": 1.5,
+    "turun": 0.05
+   }
+  ]
+ }
+}

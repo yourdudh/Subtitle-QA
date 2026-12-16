@@ -1,0 +1,92 @@
+{
+ "inventaris": {
+  "mesh": 124,
+  "kurva": 2,
+  "kosong": 41,
+  "kamera": 38,
+  "lampu": 74
+ },
+ "baseline": {
+  "RAKA": {
+   "tinggi_m": 1.791,
+   "skala_akar": 1.0,
+   "yaw_awal": 0.0
+  }
+ },
+ "frame_disampel": 1585,
+ "langkah": 2,
+ "telapak_meluncur_maks_cm": {
+  "RAKA": 11.4
+ },
+ "telapak_tembus_lantai_maks_cm": {
+  "RAKA": 4.2
+ },
+ "lompat_hadap_maks_derajat_per_frame": {
+  "RAKA": 15.7
+ },
+ "temuan": [
+  {
+   "tokoh": "RAKA",
+   "jenis": "telapak meluncur saat menapak",
+   "shot": "s11",
+   "frame_awal": 769,
+   "frame_akhir": 775,
+   "jumlah": 6,
+   "contoh": "ki bergeser 4.7 cm sejak frame 767"
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "telapak menembus lantai",
+   "shot": "s15",
+   "frame_awal": 1059,
+   "frame_akhir": 1081,
+   "jumlah": 11,
+   "contoh": "ka min_z=-0.039"
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "telapak meluncur saat menapak",
+   "shot": "s15",
+   "frame_awal": 1059,
+   "frame_akhir": 1061,
+   "jumlah": 3,
+   "contoh": "ka bergeser 7.0 cm sejak frame 1057"
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "telapak meluncur saat menapak",
+   "shot": "s23",
+   "frame_awal": 1677,
+   "frame_akhir": 1685,
+   "jumlah": 6,
+   "contoh": "ka bergeser 4.3 cm sejak frame 1673"
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "telapak menembus lantai",
+   "shot": "s23",
+   "frame_awal": 1681,
+   "frame_akhir": 1681,
+   "jumlah": 1,
+   "contoh": "ki min_z=-0.022"
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "telapak menembus lantai",
+   "shot": "s29",
+   "frame_awal": 2203,
+   "frame_akhir": 2209,
+   "jumlah": 5,
+   "contoh": "ka min_z=-0.025"
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "telapak meluncur saat menapak",
+   "shot": "s29",
+   "frame_awal": 2203,
+   "frame_akhir": 2207,
+   "jumlah": 4,
+   "contoh": "ka bergeser 7.0 cm sejak frame 2201"
+  }
+ ]
+}

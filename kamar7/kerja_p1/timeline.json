@@ -1,0 +1,9154 @@
+{
+ "judul": "Kamar 7 - Part 1",
+ "format": "9:16",
+ "bahasa": "id",
+ "fps": 24,
+ "mulut_maju": 2,
+ "set": {
+  "jenis": "ruang",
+  "suasana": "NIGHT",
+  "kabut": "cepat",
+  "eksposur": 0.35,
+  "warna_dinding": "#6B6250"
+ },
+ "tokoh": [
+  {
+   "id": "RAKA",
+   "nama": "Raka",
+   "rig": "r6",
+   "kulit": "#D9B9A3",
+   "rambut": "emo",
+   "warna_rambut": "#100C0D",
+   "rambut_opsi": {
+    "poni": 1.0,
+    "volume": 1.05,
+    "lenting": 1.15
+   },
+   "remaja": {
+    "atasan": {
+     "jenis": "kaus_panjang",
+     "warna": "#3E4A3C"
+    },
+    "bawahan": {
+     "jenis": "panjang",
+     "warna": "#1B1A1D",
+     "sabuk": true
+    },
+    "sepatu": {
+     "warna": "#141416",
+     "sol": "#ECEAE4"
+    }
+   },
+   "posisi": [
+    1.6,
+    2.15
+   ],
+   "hadap": [
+    1.6,
+    -2.0
+   ],
+   "pose": "berdiri",
+   "ekspresi": "datar",
+   "warna_sub": "#FFFFFF",
+   "gaya": [
+    {
+     "t": 0,
+     "durasi": 0.1,
+     "sendi": {}
+    },
+    {
+     "shot": "s30",
+     "t": 1.5,
+     "durasi": 0.6,
+     "sendi": {
+      "dada": {
+       "bungkuk": 55
+      },
+      "kepala": {
+       "angguk": 30
+      }
+     }
+    },
+    {
+     "shot": "s31",
+     "t": 0.0,
+     "durasi": 0.5,
+     "sendi": {}
+    }
+   ]
+  },
+  {
+   "id": "NARATOR",
+   "nama": "Narator",
+   "narator": true,
+   "warna_sub": "#FFFFFF"
+  }
+ ],
+ "benda": [],
+ "musik": {
+  "file": "kerja/musik/backsound.mp3"
+ },
+ "kamar7": {
+  "tampil": {
+   "hp": [
+    [
+     [
+      "s09",
+      0.0
+     ],
+     [
+      "s09",
+      2.3
+     ]
+    ],
+    [
+     [
+      "s26",
+      0.3
+     ],
+     [
+      "s26",
+      5.4
+     ]
+    ]
+   ],
+   "kunci": [
+    [
+     [
+      "s12",
+      0.3
+     ],
+     [
+      "s14",
+      0.6
+     ]
+    ]
+   ],
+   "kartu": [
+    [
+     [
+      "s31",
+      0.6
+     ],
+     [
+      "s37",
+      4.3
+     ]
+    ]
+   ]
+  },
+  "senter": [],
+  "goyang": [
+   {
+    "dari": [
+     "s01",
+     0.0
+    ],
+    "sampai": [
+     "s02",
+     3.0
+    ],
+    "amp": 6,
+    "periode": 1.7,
+    "naik": 0.1
+   },
+   {
+    "dari": [
+     "s10",
+     0.0
+    ],
+    "sampai": [
+     "s10",
+     2.2
+    ],
+    "amp": 3,
+    "periode": 1.8
+   },
+   {
+    "dari": [
+     "s26",
+     0.5
+    ],
+    "sampai": [
+     "s26",
+     5.6
+    ],
+    "amp": 4,
+    "periode": 1.9
+   },
+   {
+    "dari": [
+     "s38",
+     2.0
+    ],
+    "sampai": [
+     "s38",
+     6.0
+    ],
+    "amp": 5,
+    "periode": 1.8,
+    "naik": 1.5,
+    "turun": 0.05
+   }
+  ]
+ },
+ "shot": [
+  {
+   "id": "s01",
+   "mulai": 0.0,
+   "akhir": 3.0,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.0,
+     0.55,
+     0.8
+    ],
+    "target": [
+     -2.05,
+     1.6,
+     0.55
+    ],
+    "lensa": 32,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     -1.2,
+     0.78,
+     0.76
+    ]
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s02",
+   "mulai": 3.0,
+   "akhir": 6.0,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     2.35,
+     -2.35,
+     2.5
+    ],
+    "target": [
+     0.3,
+     1.6,
+     0.8
+    ],
+    "lensa": 16,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     2.2,
+     -2.2,
+     2.35
+    ]
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s03",
+   "mulai": 6.0,
+   "akhir": 9.458,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     0.35,
+     -0.55,
+     1.3
+    ],
+    "target": "RAKA",
+    "lensa": 26,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "lacak": "RAKA",
+    "redam": 0.3
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s04",
+   "mulai": 9.458,
+   "akhir": 11.75,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     0.67,
+     0.12,
+     1.48
+    ],
+    "target": "RAKA.mata",
+    "lensa": 35,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s05",
+   "mulai": 11.75,
+   "akhir": 15.042,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     0.55,
+     -0.45,
+     1.35
+    ],
+    "target": [
+     0.85,
+     0.85,
+     1.25
+    ],
+    "lensa": 26,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s06",
+   "mulai": 15.042,
+   "akhir": 17.625,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     1.75,
+     0.55,
+     1.62
+    ],
+    "target": [
+     -2.0,
+     0.9,
+     1.1
+    ],
+    "lensa": 20,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s07",
+   "mulai": 17.625,
+   "akhir": 19.625,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.3,
+     -1.2,
+     1.45
+    ],
+    "target": "RAKA",
+    "lensa": 22,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "lacak": "RAKA",
+    "redam": 0.3
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s08",
+   "mulai": 19.625,
+   "akhir": 21.625,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -2.3,
+     0.25,
+     1.55
+    ],
+    "target": "RAKA.mata",
+    "lensa": 26,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s09",
+   "mulai": 21.625,
+   "akhir": 24.125,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.6,
+     1.25,
+     1.7
+    ],
+    "target": [
+     -1.75,
+     0.95,
+     1.3
+    ],
+    "lensa": 28,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s10",
+   "mulai": 24.125,
+   "akhir": 28.792,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -2.3,
+     -0.3,
+     1.5
+    ],
+    "target": [
+     -1.6,
+     1.15,
+     1.0
+    ],
+    "lensa": 22,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s11",
+   "mulai": 28.792,
+   "akhir": 33.208,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     2.4,
+     2.1,
+     1.75
+    ],
+    "target": "RAKA",
+    "lensa": 20,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "lacak": "RAKA",
+    "redam": 0.3
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s12",
+   "mulai": 33.208,
+   "akhir": 36.208,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     1.5,
+     1.15,
+     1.25
+    ],
+    "target": [
+     1.65,
+     -0.05,
+     1.08
+    ],
+    "lensa": 28,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s13",
+   "mulai": 36.208,
+   "akhir": 39.708,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     1.52,
+     0.55,
+     1.3
+    ],
+    "target": [
+     1.72,
+     0.26,
+     1.02
+    ],
+    "lensa": 45,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     1.56,
+     0.5,
+     1.26
+    ]
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s14",
+   "mulai": 39.708,
+   "akhir": 43.375,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.2,
+     1.75,
+     1.55
+    ],
+    "target": [
+     1.6,
+     -0.08,
+     1.0
+    ],
+    "lensa": 22,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s15",
+   "mulai": 43.375,
+   "akhir": 45.792,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     2.45,
+     -2.45,
+     2.6
+    ],
+    "target": [
+     -0.3,
+     1.0,
+     0.8
+    ],
+    "lensa": 16,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     2.3,
+     -2.0,
+     2.6
+    ]
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s16",
+   "mulai": 45.792,
+   "akhir": 50.292,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     1.6,
+     0.1,
+     1.25
+    ],
+    "target": [
+     2.7,
+     -0.9,
+     1.2
+    ],
+    "lensa": 32,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     1.75,
+     -0.1,
+     1.2
+    ]
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s17",
+   "mulai": 50.292,
+   "akhir": 55.25,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     0.95,
+     1.4,
+     1.5
+    ],
+    "target": [
+     -0.1,
+     1.55,
+     1.15
+    ],
+    "lensa": 24,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s18",
+   "mulai": 55.25,
+   "akhir": 58.292,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.75,
+     -0.3,
+     1.1
+    ],
+    "target": [
+     -2.3,
+     0.08,
+     0.95
+    ],
+    "lensa": 40,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s19",
+   "mulai": 58.292,
+   "akhir": 61.875,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -2.35,
+     -0.55,
+     1.45
+    ],
+    "target": "RAKA.mata",
+    "lensa": 28,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s20",
+   "mulai": 61.875,
+   "akhir": 64.458,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.2,
+     1.6,
+     1.5
+    ],
+    "target": "RAKA.mata",
+    "lensa": 30,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s21",
+   "mulai": 64.458,
+   "akhir": 66.25,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -2.5,
+     2.4,
+     1.25
+    ],
+    "target": [
+     1.4,
+     -0.7,
+     0.6
+    ],
+    "lensa": 24,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s22",
+   "mulai": 66.25,
+   "akhir": 68.833,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     0.2,
+     -2.3,
+     1.7
+    ],
+    "target": "RAKA",
+    "lensa": 20,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "lacak": "RAKA",
+    "redam": 0.3
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s23",
+   "mulai": 68.833,
+   "akhir": 73.042,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.85,
+     0.95,
+     1.05
+    ],
+    "target": [
+     -2.3,
+     0.6,
+     0.92
+    ],
+    "lensa": 45,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     -1.95,
+     0.85,
+     1.02
+    ]
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s24",
+   "mulai": 73.042,
+   "akhir": 75.458,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.15,
+     0.75,
+     0.5
+    ],
+    "target": [
+     -2.05,
+     1.6,
+     0.5
+    ],
+    "lensa": 30,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s25",
+   "mulai": 75.458,
+   "akhir": 79.375,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     1.25,
+     0.75,
+     1.5
+    ],
+    "target": [
+     1.6,
+     2.75,
+     1.1
+    ],
+    "lensa": 28,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     1.4,
+     1.35,
+     1.4
+    ]
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s26",
+   "mulai": 79.375,
+   "akhir": 84.958,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -2.5,
+     2.4,
+     1.2
+    ],
+    "target": [
+     1.5,
+     0.0,
+     0.85
+    ],
+    "lensa": 22,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     -2.45,
+     2.3,
+     1.18
+    ]
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s27",
+   "mulai": 84.958,
+   "akhir": 88.75,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     0.55,
+     1.35,
+     1.35
+    ],
+    "target": [
+     1.95,
+     -0.35,
+     0.9
+    ],
+    "lensa": 24,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s28",
+   "mulai": 88.75,
+   "akhir": 90.667,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     1.6,
+     0.75,
+     1.1
+    ],
+    "target": "RAKA.mata",
+    "lensa": 32,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s29",
+   "mulai": 90.667,
+   "akhir": 94.583,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     0.35,
+     -0.5,
+     1.15
+    ],
+    "target": [
+     0.1,
+     0.0,
+     2.25
+    ],
+    "lensa": 30,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s30",
+   "mulai": 94.583,
+   "akhir": 98.25,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.08,
+     2.35,
+     0.75
+    ],
+    "target": [
+     -1.52,
+     1.2,
+     0.65
+    ],
+    "lensa": 16,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s31",
+   "mulai": 98.25,
+   "akhir": 101.667,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.3,
+     0.3,
+     1.35
+    ],
+    "target": [
+     -1.05,
+     0.88,
+     1.28
+    ],
+    "lensa": 28,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s32",
+   "mulai": 101.667,
+   "akhir": 104.375,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.5,
+     1.2,
+     1.4
+    ],
+    "target": "RAKA.mata",
+    "lensa": 40,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s33",
+   "mulai": 104.375,
+   "akhir": 108.958,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.04,
+     0.85,
+     1.34
+    ],
+    "target": [
+     -0.878,
+     0.81,
+     1.165
+    ],
+    "lensa": 35,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     -1.0,
+     0.84,
+     1.296
+    ]
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s34",
+   "mulai": 108.958,
+   "akhir": 112.375,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.936,
+     0.858,
+     1.259
+    ],
+    "target": [
+     -0.862,
+     0.84,
+     1.18
+    ],
+    "lensa": 35,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s35",
+   "mulai": 112.375,
+   "akhir": 115.792,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.4,
+     1.3,
+     1.5
+    ],
+    "target": "RAKA.mata",
+    "lensa": 30,
+    "goyang": 0.4,
+    "bebas_halangan": false,
+    "posisi_akhir": [
+     -0.55,
+     1.22,
+     1.5
+    ]
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s36",
+   "mulai": 115.792,
+   "akhir": 120.583,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.35,
+     1.3,
+     1.45
+    ],
+    "target": "RAKA.mata",
+    "lensa": 28,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s37",
+   "mulai": 120.583,
+   "akhir": 126.0,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -0.4,
+     -0.6,
+     1.5
+    ],
+    "target": [
+     -1.85,
+     0.45,
+     1.0
+    ],
+    "lensa": 24,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  },
+  {
+   "id": "s38",
+   "mulai": 126.0,
+   "akhir": 132.0,
+   "kamera": {
+    "jenis": "manual",
+    "posisi": [
+     -1.15,
+     2.5,
+     1.4
+    ],
+    "target": [
+     -1.95,
+     1.2,
+     0.75
+    ],
+    "lensa": 18,
+    "goyang": 0.4,
+    "bebas_halangan": false
+   },
+   "transisi": "potong",
+   "grade": null,
+   "judul": null
+  }
+ ],
+ "aksi": [
+  {
+   "tokoh": "NARATOR",
+   "jenis": "bicara",
+   "t": 0.0,
+   "akhir": 9.091,
+   "id": "d01",
+   "otomatis": true,
+   "kuat": 1.0,
+   "tanpa_tangan": true
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "jalan",
+   "t": 6.0,
+   "ke": [
+    0.85,
+    0.85
+   ],
+   "kecepatan": 1.0
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "hadap",
+   "t": 7.7,
+   "ke": [
+    0.4,
+    -1.0
+   ],
+   "durasi": 0.5
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "toleh",
+   "t": 12.05,
+   "ke": [
+    -1.6,
+    -1.4
+   ],
+   "durasi": 0.5
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "toleh",
+   "t": 13.55,
+   "ke": [
+    2.4,
+    -0.6
+   ],
+   "durasi": 0.6
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "berbalik",
+   "t": 15.042,
+   "ke": [
+    -2.7,
+    1.0
+   ],
+   "durasi": 0.7
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "jalan",
+   "t": 17.625,
+   "ke": [
+    -1.2,
+    0.8
+   ]
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "hadap",
+   "t": 19.625,
+   "ke": [
+    -2.75,
+    1.1
+   ],
+   "durasi": 0.4
+  },
+  {
+   "tokoh": "NARATOR",
+   "jenis": "bicara",
+   "t": 9.425,
+   "akhir": 23.531,
+   "id": "d02",
+   "otomatis": true,
+   "kuat": 1.0,
+   "tanpa_tangan": true
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "telepon",
+   "t": 21.625,
+   "tangan": "ka",
+   "lihat": true,
+   "durasi": 0.4,
+   "tahan": 1.9,
+   "tangan_di": [
+    0.28,
+    -0.5,
+    1.36
+   ]
+  },
+  {
+   "tokoh": "NARATOR",
+   "jenis": "bicara",
+   "t": 24.975,
+   "akhir": 28.449,
+   "id": "d03",
+   "otomatis": true,
+   "kuat": 1.0,
+   "tanpa_tangan": true
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "toleh",
+   "t": 24.225,
+   "ke": [
+    -2.05,
+    1.6
+   ],
+   "durasi": 0.5
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "angkat_bahu",
+   "t": 26.125
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "jalan",
+   "t": 28.792,
+   "ke": [
+    1.6,
+    0.4
+   ]
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "duduk",
+   "t": 31.992,
+   "di": [
+    1.6,
+    -0.08
+   ],
+   "hadap": [
+    1.6,
+    2.5
+   ],
+   "durasi": 0.9
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "telepon",
+   "t": 33.508,
+   "tangan": "ka",
+   "lihat": true,
+   "durasi": 0.5,
+   "tahan": 6.2,
+   "tangan_di": [
+    0.12,
+    -0.34,
+    1.02
+   ],
+   "lewat_shot": true
+  },
+  {
+   "tokoh": "NARATOR",
+   "jenis": "bicara",
+   "t": 29.608,
+   "akhir": 43.009,
+   "id": "d04",
+   "otomatis": true,
+   "kuat": 1.0,
+   "tanpa_tangan": true
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "toleh",
+   "t": 41.008,
+   "ke": [
+    -2.7,
+    1.2
+   ],
+   "durasi": 0.7
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "berdiri",
+   "t": 43.375,
+   "durasi": 0.8,
+   "antisipasi": 0.2
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "jalan",
+   "t": 44.275,
+   "ke": [
+    -0.1,
+    1.15
+   ]
+  },
+  {
+   "tokoh": "NARATOR",
+   "jenis": "bicara",
+   "t": 43.392,
+   "akhir": 49.922,
+   "id": "d05",
+   "otomatis": true,
+   "kuat": 1.0,
+   "tanpa_tangan": true
+  },
+  {
+   "tokoh": "NARATOR",
+   "jenis": "bicara",
+   "t": 50.542,
+   "akhir": 54.904,
+   "id": "d06",
+   "otomatis": true,
+   "kuat": 1.0,
+   "tanpa_tangan": true
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "hadap",
+   "t": 50.292,
+   "ke": [
+    -0.1,
+    2.5
+   ],
+   "durasi": 0.4
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "telepon",
+   "t": 51.692,
+   "tangan": "ka",
+   "durasi": 0.4,
+   "tahan": 1.6,
+   "tangan_di": [
+    0.02,
+    -0.45,
+    1.05
+   ]
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "angkat_bahu",
+   "t": 53.992
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "jalan",
+   "t": 55.45,
+   "ke": [
+    -1.5,
+    0.3
+   ]
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "hadap",
+   "t": 57.7,
+   "ke": [
+    -2.75,
+    0.3
+   ],
+   "durasi": 0.4
+  },
+  {
+   "tokoh": "NARATOR",
+   "jenis": "bicara",
+   "t": 55.392,
+   "akhir": 61.504,
+   "id": "d07",
+   "otomatis": true,
+   "kuat": 1.0,
+   "tanpa_tangan": true
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "lihat",
+   "t": 58.492,
+   "arah": "bawah"
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "toleh",
+   "t": 62.175,
+   "ke": [
+    -2.05,
+    1.6
+   ],
+   "durasi": 0.6
+  },
+  {
+   "tokoh": "NARATOR",
+   "jenis": "bicara",
+   "t": 61.858,
+   "akhir": 65.907,
+   "id": "d08",
+   "otomatis": true,
+   "kuat": 1.0,
+   "tanpa_tangan": true
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "jalan",
+   "t": 66.25,
+   "ke": [
+    1.6,
+    0.4
+   ]
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "duduk",
+   "t": 69.733,
+   "di": [
+    1.6,
+    -0.08
+   ],
+   "hadap": [
+    1.6,
+    2.5
+   ],
+   "durasi": 0.9
+  },
+  {
+   "tokoh": "NARATOR",
+   "jenis": "bicara",
+   "t": 66.258,
+   "akhir": 79.006,
+   "id": "d09",
+   "otomatis": true,
+   "kuat": 1.0,
+   "tanpa_tangan": true
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "telepon",
+   "t": 79.675,
+   "tangan": "ka",
+   "lihat": true,
+   "durasi": 0.5,
+   "tahan": 4.4,
+   "tangan_di": [
+    0.12,
+    -0.34,
+    1.02
+   ]
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "toleh",
+   "t": 85.558,
+   "ke": [
+    2.75,
+    -0.6
+   ],
+   "durasi": 0.4,
+   "kaget": true
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "angkat_bahu",
+   "t": 89.15
+  },
+  {
+   "tokoh": "NARATOR",
+   "jenis": "bicara",
+   "t": 79.367,
+   "akhir": 92.611,
+   "id": "d10",
+   "otomatis": true,
+   "kuat": 1.0,
+   "tanpa_tangan": true
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "berdiri",
+   "t": 91.267,
+   "durasi": 0.8
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "jalan",
+   "t": 92.167,
+   "ke": [
+    -1.25,
+    0.95
+   ]
+  },
+  {
+   "tokoh": "NARATOR",
+   "jenis": "bicara",
+   "t": 94.833,
+   "akhir": 97.916,
+   "id": "d11",
+   "otomatis": true,
+   "kuat": 1.0,
+   "tanpa_tangan": true
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "hadap",
+   "t": 95.683,
+   "ke": [
+    -2.05,
+    1.6
+   ],
+   "durasi": 0.4
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "hadap",
+   "t": 98.55,
+   "ke": [
+    1.0,
+    0.95
+   ],
+   "durasi": 0.6
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "telepon",
+   "t": 98.85,
+   "tangan": "ka",
+   "lihat": true,
+   "durasi": 0.5,
+   "tahan": 24.7,
+   "tangan_di": [
+    0.16,
+    -0.3,
+    1.22
+   ],
+   "lewat_shot": true
+  },
+  {
+   "tokoh": "NARATOR",
+   "jenis": "bicara",
+   "t": 98.275,
+   "akhir": 115.437,
+   "id": "d12",
+   "otomatis": true,
+   "kuat": 1.0,
+   "tanpa_tangan": true
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "jalan",
+   "t": 120.883,
+   "ke": [
+    -1.5,
+    0.3
+   ]
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "hadap",
+   "t": 122.583,
+   "ke": [
+    -2.75,
+    0.3
+   ],
+   "durasi": 0.4
+  },
+  {
+   "tokoh": "RAKA",
+   "jenis": "telepon",
+   "t": 124.183,
+   "tangan": "ka",
+   "durasi": 0.5,
+   "tahan": 0.8,
+   "tangan_di": [
+    0.15,
+    -0.42,
+    0.82
+   ]
+  },
+  {
+   "tokoh": "NARATOR",
+   "jenis": "bicara",
+   "t": 115.8,
+   "akhir": 129.358,
+   "id": "d13",
+   "otomatis": true,
+   "kuat": 1.0,
+   "tanpa_tangan": true
+  }
+ ],
+ "dialog": [
+  {
+   "id": "d01",
+   "tokoh": "NARATOR",
+   "teks": "Kursi goyang di kamar tujuh itu gerak sendiri. Udah tiga puluh sembilan tahun, kata ibu kosnya. Dan gue tetep ambil kamarnya.",
+   "teks_tts": "[casual] Kursi goyang di kamar tujuh itu gerak sendiri. [matter-of-fact] Udah tiga puluh sembilan tahun, kata ibu kosnya. [chuckles] Dan gue tetep ambil kamarnya.",
+   "mulai": 0.0,
+   "akhir": 9.091,
+   "ekspresi": null,
+   "tebakan": false,
+   "audio": "kerja_p1/dialog/d01.mp3",
+   "mulut": [
+    [
+     0.0,
+     0
+    ],
+    [
+     0.125,
+     1
+    ],
+    [
+     0.25,
+     0
+    ],
+    [
+     0.333,
+     1
+    ],
+    [
+     0.458,
+     2
+    ],
+    [
+     0.625,
+     1
+    ],
+    [
+     0.667,
+     2
+    ],
+    [
+     0.75,
+     1
+    ],
+    [
+     0.792,
+     0
+    ],
+    [
+     0.833,
+     1
+    ],
+    [
+     0.875,
+     2
+    ],
+    [
+     1.0,
+     1
+    ],
+    [
+     1.083,
+     0
+    ],
+    [
+     1.125,
+     1
+    ],
+    [
+     1.167,
+     2
+    ],
+    [
+     1.208,
+     1
+    ],
+    [
+     1.375,
+     0
+    ],
+    [
+     1.417,
+     1
+    ],
+    [
+     1.5,
+     0
+    ],
+    [
+     1.625,
+     2
+    ],
+    [
+     1.708,
+     1
+    ],
+    [
+     1.875,
+     0
+    ],
+    [
+     2.0,
+     1
+    ],
+    [
+     2.167,
+     0
+    ],
+    [
+     2.208,
+     1
+    ],
+    [
+     2.292,
+     2
+    ],
+    [
+     2.375,
+     1
+    ],
+    [
+     2.417,
+     2
+    ],
+    [
+     2.542,
+     0
+    ],
+    [
+     3.083,
+     1
+    ],
+    [
+     3.125,
+     2
+    ],
+    [
+     3.167,
+     1
+    ],
+    [
+     3.333,
+     0
+    ],
+    [
+     3.375,
+     2
+    ],
+    [
+     3.417,
+     1
+    ],
+    [
+     3.458,
+     2
+    ],
+    [
+     3.542,
+     0
+    ],
+    [
+     3.583,
+     1
+    ],
+    [
+     3.625,
+     2
+    ],
+    [
+     3.708,
+     1
+    ],
+    [
+     3.75,
+     0
+    ],
+    [
+     3.792,
+     2
+    ],
+    [
+     3.958,
+     1
+    ],
+    [
+     4.0,
+     2
+    ],
+    [
+     4.042,
+     1
+    ],
+    [
+     4.208,
+     0
+    ],
+    [
+     4.25,
+     1
+    ],
+    [
+     4.375,
+     0
+    ],
+    [
+     4.417,
+     1
+    ],
+    [
+     4.458,
+     2
+    ],
+    [
+     4.625,
+     1
+    ],
+    [
+     4.708,
+     0
+    ],
+    [
+     4.917,
+     1
+    ],
+    [
+     5.0,
+     0
+    ],
+    [
+     5.042,
+     1
+    ],
+    [
+     5.125,
+     2
+    ],
+    [
+     5.25,
+     1
+    ],
+    [
+     5.292,
+     0
+    ],
+    [
+     5.333,
+     1
+    ],
+    [
+     5.458,
+     0
+    ],
+    [
+     5.542,
+     2
+    ],
+    [
+     5.583,
+     1
+    ],
+    [
+     5.667,
+     0
+    ],
+    [
+     6.208,
+     2
+    ],
+    [
+     6.25,
+     1
+    ],
+    [
+     6.292,
+     0
+    ],
+    [
+     6.583,
+     1
+    ],
+    [
+     6.667,
+     0
+    ],
+    [
+     6.75,
+     1
+    ],
+    [
+     6.833,
+     2
+    ],
+    [
+     7.0,
+     1
+    ],
+    [
+     7.083,
+     2
+    ],
+    [
+     7.25,
+     1
+    ],
+    [
+     7.292,
+     2
+    ],
+    [
+     7.375,
+     1
+    ],
+    [
+     7.458,
+     0
+    ],
+    [
+     7.542,
+     1
+    ],
+    [
+     7.667,
+     0
+    ],
+    [
+     7.75,
+     1
+    ],
+    [
+     7.792,
+     2
+    ],
+    [
+     7.833,
+     1
+    ],
+    [
+     7.875,
+     0
+    ],
+    [
+     7.917,
+     1
+    ],
+    [
+     8.0,
+     2
+    ],
+    [
+     8.167,
+     1
+    ],
+    [
+     8.25,
+     2
+    ],
+    [
+     8.417,
+     1
+    ],
+    [
+     8.583,
+     0
+    ],
+    [
+     8.625,
+     1
+    ],
+    [
+     8.708,
+     0
+    ],
+    [
+     9.083,
+     0
+    ]
+   ],
+   "amplop": [
+    0.0,
+    0.0,
+    0.042,
+    0.111,
+    0.325,
+    0.193,
+    0.096,
+    0.068,
+    0.432,
+    0.308,
+    0.143,
+    0.458,
+    0.565,
+    0.543,
+    0.538,
+    0.485,
+    0.541,
+    0.601,
+    0.349,
+    0.087,
+    0.308,
+    0.551,
+    0.693,
+    0.527,
+    0.395,
+    0.107,
+    0.01,
+    0.39,
+    0.528,
+    0.156,
+    0.135,
+    0.259,
+    0.204,
+    0.363,
+    0.307,
+    0.204,
+    0.036,
+    0.003,
+    0.047,
+    0.559,
+    0.67,
+    0.35,
+    0.193,
+    0.436,
+    0.224,
+    0.106,
+    0.054,
+    0.064,
+    0.126,
+    0.283,
+    0.295,
+    0.318,
+    0.29,
+    0.321,
+    0.425,
+    0.484,
+    0.485,
+    0.242,
+    0.682,
+    0.813,
+    0.477,
+    0.093,
+    0.005,
+    0.011,
+    0.014,
+    0.007,
+    0.004,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.11,
+    0.484,
+    0.403,
+    0.415,
+    0.268,
+    0.182,
+    0.029,
+    0.649,
+    0.235,
+    0.57,
+    0.519,
+    0.098,
+    0.338,
+    0.829,
+    0.691,
+    0.121,
+    0.049,
+    0.524,
+    0.501,
+    0.599,
+    0.656,
+    0.561,
+    0.544,
+    0.429,
+    0.16,
+    0.19,
+    0.321,
+    0.372,
+    0.388,
+    0.279,
+    0.113,
+    0.045,
+    0.378,
+    0.935,
+    0.818,
+    1.0,
+    0.823,
+    0.611,
+    0.11,
+    0.012,
+    0.005,
+    0.008,
+    0.01,
+    0.028,
+    0.274,
+    0.153,
+    0.054,
+    0.354,
+    0.416,
+    0.457,
+    0.483,
+    0.486,
+    0.163,
+    0.027,
+    0.352,
+    0.398,
+    0.141,
+    0.037,
+    0.023,
+    0.501,
+    0.365,
+    0.226,
+    0.088,
+    0.022,
+    0.01,
+    0.004,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.014,
+    0.046,
+    0.04,
+    0.039,
+    0.036,
+    0.903,
+    0.106,
+    0.012,
+    0.012,
+    0.003,
+    0.024,
+    0.046,
+    0.072,
+    0.088,
+    0.103,
+    0.1,
+    0.037,
+    0.001,
+    0.367,
+    0.338,
+    0.546,
+    0.552,
+    0.796,
+    0.582,
+    0.572,
+    0.232,
+    0.48,
+    0.644,
+    0.559,
+    0.526,
+    0.515,
+    0.532,
+    0.465,
+    0.422,
+    0.248,
+    0.009,
+    0.015,
+    0.41,
+    0.34,
+    0.114,
+    0.001,
+    0.0,
+    0.122,
+    0.596,
+    0.308,
+    0.068,
+    0.151,
+    0.364,
+    0.772,
+    0.68,
+    0.497,
+    0.485,
+    0.185,
+    0.289,
+    0.472,
+    0.637,
+    0.744,
+    0.457,
+    0.3,
+    0.139,
+    0.197,
+    0.376,
+    0.249,
+    0.16,
+    0.127,
+    0.019,
+    0.01,
+    0.003,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "d02",
+   "tokoh": "NARATOR",
+   "teks": "Gue Raka. Dua puluh tahun. Uang saku gue sebulan cuma satu juta dua ratus ribu. Kamar ini tiga ratus lima puluh ribu doang. Ke kampus tinggal jalan lima menit. Jendelanya ngadep kebon pisang. Sinyal cuma satu garis.",
+   "teks_tts": "Gue Raka. Dua puluh tahun. [casual] Uang saku gue sebulan cuma satu juta dua ratus ribu. Kamar ini tiga ratus lima puluh ribu doang. Ke kampus tinggal jalan lima menit. Jendelanya ngadep kebon pisang. Sinyal cuma satu garis.",
+   "mulai": 9.425,
+   "akhir": 23.531,
+   "ekspresi": null,
+   "tebakan": false,
+   "audio": "kerja_p1/dialog/d02.mp3",
+   "mulut": [
+    [
+     9.425,
+     0
+    ],
+    [
+     9.467,
+     1
+    ],
+    [
+     9.55,
+     2
+    ],
+    [
+     9.717,
+     1
+    ],
+    [
+     9.842,
+     0
+    ],
+    [
+     9.967,
+     1
+    ],
+    [
+     10.05,
+     0
+    ],
+    [
+     10.425,
+     1
+    ],
+    [
+     10.508,
+     2
+    ],
+    [
+     10.592,
+     1
+    ],
+    [
+     10.633,
+     0
+    ],
+    [
+     10.675,
+     1
+    ],
+    [
+     10.717,
+     2
+    ],
+    [
+     10.758,
+     1
+    ],
+    [
+     10.842,
+     0
+    ],
+    [
+     10.883,
+     1
+    ],
+    [
+     11.008,
+     0
+    ],
+    [
+     11.092,
+     1
+    ],
+    [
+     11.175,
+     2
+    ],
+    [
+     11.217,
+     1
+    ],
+    [
+     11.258,
+     0
+    ],
+    [
+     11.633,
+     1
+    ],
+    [
+     11.8,
+     2
+    ],
+    [
+     11.842,
+     1
+    ],
+    [
+     11.883,
+     0
+    ],
+    [
+     11.925,
+     1
+    ],
+    [
+     12.008,
+     0
+    ],
+    [
+     12.05,
+     1
+    ],
+    [
+     12.092,
+     2
+    ],
+    [
+     12.175,
+     1
+    ],
+    [
+     12.258,
+     2
+    ],
+    [
+     12.3,
+     1
+    ],
+    [
+     12.342,
+     2
+    ],
+    [
+     12.425,
+     0
+    ],
+    [
+     12.467,
+     1
+    ],
+    [
+     12.508,
+     2
+    ],
+    [
+     12.55,
+     1
+    ],
+    [
+     12.633,
+     2
+    ],
+    [
+     12.758,
+     1
+    ],
+    [
+     12.842,
+     2
+    ],
+    [
+     13.008,
+     1
+    ],
+    [
+     13.05,
+     0
+    ],
+    [
+     13.092,
+     1
+    ],
+    [
+     13.217,
+     2
+    ],
+    [
+     13.3,
+     1
+    ],
+    [
+     13.467,
+     0
+    ],
+    [
+     13.508,
+     1
+    ],
+    [
+     13.592,
+     0
+    ],
+    [
+     13.675,
+     2
+    ],
+    [
+     13.717,
+     1
+    ],
+    [
+     13.842,
+     0
+    ],
+    [
+     13.883,
+     1
+    ],
+    [
+     14.008,
+     2
+    ],
+    [
+     14.05,
+     1
+    ],
+    [
+     14.217,
+     0
+    ],
+    [
+     14.258,
+     1
+    ],
+    [
+     14.342,
+     0
+    ],
+    [
+     14.425,
+     1
+    ],
+    [
+     14.592,
+     0
+    ],
+    [
+     14.633,
+     1
+    ],
+    [
+     14.8,
+     0
+    ],
+    [
+     15.217,
+     1
+    ],
+    [
+     15.383,
+     0
+    ],
+    [
+     15.425,
+     1
+    ],
+    [
+     15.592,
+     0
+    ],
+    [
+     15.633,
+     2
+    ],
+    [
+     15.8,
+     1
+    ],
+    [
+     15.842,
+     2
+    ],
+    [
+     15.883,
+     1
+    ],
+    [
+     15.967,
+     2
+    ],
+    [
+     16.008,
+     1
+    ],
+    [
+     16.175,
+     0
+    ],
+    [
+     16.258,
+     1
+    ],
+    [
+     16.3,
+     0
+    ],
+    [
+     16.383,
+     1
+    ],
+    [
+     16.425,
+     2
+    ],
+    [
+     16.508,
+     1
+    ],
+    [
+     16.592,
+     0
+    ],
+    [
+     16.633,
+     1
+    ],
+    [
+     16.675,
+     2
+    ],
+    [
+     16.717,
+     1
+    ],
+    [
+     16.842,
+     2
+    ],
+    [
+     16.883,
+     1
+    ],
+    [
+     16.967,
+     2
+    ],
+    [
+     17.008,
+     1
+    ],
+    [
+     17.175,
+     0
+    ],
+    [
+     17.217,
+     1
+    ],
+    [
+     17.258,
+     2
+    ],
+    [
+     17.3,
+     1
+    ],
+    [
+     17.383,
+     2
+    ],
+    [
+     17.467,
+     1
+    ],
+    [
+     17.508,
+     0
+    ],
+    [
+     17.8,
+     1
+    ],
+    [
+     17.967,
+     0
+    ],
+    [
+     18.008,
+     1
+    ],
+    [
+     18.092,
+     0
+    ],
+    [
+     18.175,
+     2
+    ],
+    [
+     18.3,
+     0
+    ],
+    [
+     18.425,
+     1
+    ],
+    [
+     18.467,
+     2
+    ],
+    [
+     18.508,
+     1
+    ],
+    [
+     18.592,
+     2
+    ],
+    [
+     18.675,
+     1
+    ],
+    [
+     18.842,
+     2
+    ],
+    [
+     19.008,
+     1
+    ],
+    [
+     19.05,
+     2
+    ],
+    [
+     19.133,
+     1
+    ],
+    [
+     19.217,
+     2
+    ],
+    [
+     19.342,
+     1
+    ],
+    [
+     19.425,
+     0
+    ],
+    [
+     19.717,
+     1
+    ],
+    [
+     19.758,
+     2
+    ],
+    [
+     19.925,
+     1
+    ],
+    [
+     20.092,
+     0
+    ],
+    [
+     20.133,
+     2
+    ],
+    [
+     20.217,
+     1
+    ],
+    [
+     20.342,
+     2
+    ],
+    [
+     20.508,
+     1
+    ],
+    [
+     20.675,
+     0
+    ],
+    [
+     20.758,
+     1
+    ],
+    [
+     20.842,
+     2
+    ],
+    [
+     20.967,
+     1
+    ],
+    [
+     21.133,
+     0
+    ],
+    [
+     21.217,
+     1
+    ],
+    [
+     21.383,
+     0
+    ],
+    [
+     21.425,
+     1
+    ],
+    [
+     21.467,
+     0
+    ],
+    [
+     21.842,
+     1
+    ],
+    [
+     21.883,
+     2
+    ],
+    [
+     21.925,
+     1
+    ],
+    [
+     21.967,
+     2
+    ],
+    [
+     22.05,
+     1
+    ],
+    [
+     22.217,
+     0
+    ],
+    [
+     22.258,
+     1
+    ],
+    [
+     22.3,
+     0
+    ],
+    [
+     22.342,
+     1
+    ],
+    [
+     22.425,
+     2
+    ],
+    [
+     22.467,
+     1
+    ],
+    [
+     22.592,
+     0
+    ],
+    [
+     22.633,
+     1
+    ],
+    [
+     22.8,
+     0
+    ],
+    [
+     22.842,
+     1
+    ],
+    [
+     23.008,
+     0
+    ],
+    [
+     23.05,
+     1
+    ],
+    [
+     23.217,
+     0
+    ],
+    [
+     23.55,
+     0
+    ]
+   ],
+   "amplop": [
+    0.012,
+    0.203,
+    0.205,
+    0.732,
+    0.687,
+    0.54,
+    0.488,
+    0.538,
+    0.429,
+    0.259,
+    0.029,
+    0.002,
+    0.111,
+    0.307,
+    0.223,
+    0.118,
+    0.065,
+    0.025,
+    0.009,
+    0.005,
+    0.005,
+    0.005,
+    0.005,
+    0.012,
+    0.125,
+    0.285,
+    0.627,
+    0.524,
+    0.222,
+    0.008,
+    0.442,
+    0.593,
+    0.196,
+    0.132,
+    0.023,
+    0.26,
+    0.285,
+    0.226,
+    0.075,
+    0.108,
+    0.351,
+    0.421,
+    0.504,
+    0.426,
+    0.099,
+    0.013,
+    0.004,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.21,
+    0.436,
+    0.409,
+    0.385,
+    0.479,
+    0.295,
+    0.034,
+    0.448,
+    0.358,
+    0.043,
+    0.21,
+    0.701,
+    0.472,
+    0.228,
+    0.226,
+    0.492,
+    0.44,
+    0.494,
+    0.581,
+    0.074,
+    0.257,
+    0.495,
+    0.392,
+    0.353,
+    0.563,
+    0.569,
+    0.562,
+    0.409,
+    0.412,
+    0.472,
+    0.914,
+    0.968,
+    1.0,
+    0.354,
+    0.033,
+    0.343,
+    0.352,
+    0.4,
+    0.511,
+    0.506,
+    0.444,
+    0.402,
+    0.374,
+    0.35,
+    0.088,
+    0.159,
+    0.357,
+    0.09,
+    0.036,
+    0.474,
+    0.195,
+    0.255,
+    0.429,
+    0.077,
+    0.284,
+    0.356,
+    0.244,
+    0.478,
+    0.417,
+    0.319,
+    0.267,
+    0.306,
+    0.047,
+    0.185,
+    0.167,
+    0.03,
+    0.091,
+    0.181,
+    0.356,
+    0.329,
+    0.36,
+    0.337,
+    0.156,
+    0.119,
+    0.237,
+    0.196,
+    0.085,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.033,
+    0.168,
+    0.239,
+    0.309,
+    0.318,
+    0.293,
+    0.271,
+    0.135,
+    0.208,
+    0.447,
+    0.339,
+    0.453,
+    0.643,
+    0.599,
+    0.483,
+    0.68,
+    0.529,
+    0.218,
+    0.327,
+    0.487,
+    0.138,
+    0.417,
+    0.408,
+    0.308,
+    0.328,
+    0.038,
+    0.27,
+    0.095,
+    0.03,
+    0.355,
+    0.468,
+    0.536,
+    0.429,
+    0.295,
+    0.017,
+    0.45,
+    0.571,
+    0.238,
+    0.208,
+    0.394,
+    0.558,
+    0.267,
+    0.391,
+    0.543,
+    0.221,
+    0.43,
+    0.296,
+    0.388,
+    0.443,
+    0.441,
+    0.456,
+    0.443,
+    0.442,
+    0.467,
+    0.538,
+    0.249,
+    0.012,
+    0.003,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.017,
+    0.306,
+    0.162,
+    0.135,
+    0.409,
+    0.407,
+    0.375,
+    0.303,
+    0.099,
+    0.036,
+    0.585,
+    0.675,
+    0.553,
+    0.115,
+    0.039,
+    0.002,
+    0.366,
+    0.516,
+    0.445,
+    0.428,
+    0.466,
+    0.491,
+    0.279,
+    0.362,
+    0.406,
+    0.404,
+    0.491,
+    0.631,
+    0.678,
+    0.517,
+    0.41,
+    0.491,
+    0.45,
+    0.281,
+    0.327,
+    0.576,
+    0.594,
+    0.507,
+    0.415,
+    0.148,
+    0.007,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.063,
+    0.167,
+    0.533,
+    0.703,
+    0.66,
+    0.553,
+    0.391,
+    0.369,
+    0.344,
+    0.275,
+    0.29,
+    0.524,
+    0.562,
+    0.37,
+    0.353,
+    0.441,
+    0.482,
+    0.504,
+    0.579,
+    0.464,
+    0.415,
+    0.427,
+    0.289,
+    0.229,
+    0.006,
+    0.026,
+    0.361,
+    0.26,
+    0.485,
+    0.481,
+    0.482,
+    0.122,
+    0.256,
+    0.394,
+    0.315,
+    0.071,
+    0.067,
+    0.2,
+    0.278,
+    0.325,
+    0.349,
+    0.382,
+    0.231,
+    0.074,
+    0.007,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.005,
+    0.032,
+    0.04,
+    0.382,
+    0.457,
+    0.446,
+    0.551,
+    0.476,
+    0.335,
+    0.223,
+    0.264,
+    0.319,
+    0.374,
+    0.249,
+    0.074,
+    0.413,
+    0.365,
+    0.53,
+    0.226,
+    0.174,
+    0.36,
+    0.072,
+    0.274,
+    0.328,
+    0.272,
+    0.346,
+    0.274,
+    0.292,
+    0.252,
+    0.248,
+    0.198,
+    0.23,
+    0.384,
+    0.408,
+    0.382,
+    0.199,
+    0.04,
+    0.041,
+    0.029,
+    0.023,
+    0.01,
+    0.002,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "d03",
+   "tokoh": "NARATOR",
+   "teks": "Kursi goyang? Ah, paling lantainya miring.",
+   "teks_tts": "[dismissive] Kursi goyang? Ah, paling lantainya miring.",
+   "mulai": 24.975,
+   "akhir": 28.449,
+   "ekspresi": null,
+   "tebakan": false,
+   "audio": "kerja_p1/dialog/d03.mp3",
+   "mulut": [
+    [
+     24.975,
+     0
+    ],
+    [
+     25.1,
+     1
+    ],
+    [
+     25.142,
+     2
+    ],
+    [
+     25.183,
+     1
+    ],
+    [
+     25.267,
+     0
+    ],
+    [
+     25.308,
+     2
+    ],
+    [
+     25.392,
+     1
+    ],
+    [
+     25.517,
+     2
+    ],
+    [
+     25.558,
+     1
+    ],
+    [
+     25.642,
+     2
+    ],
+    [
+     25.808,
+     1
+    ],
+    [
+     25.85,
+     2
+    ],
+    [
+     25.975,
+     1
+    ],
+    [
+     26.058,
+     0
+    ],
+    [
+     26.433,
+     1
+    ],
+    [
+     26.517,
+     2
+    ],
+    [
+     26.558,
+     1
+    ],
+    [
+     26.683,
+     0
+    ],
+    [
+     27.017,
+     1
+    ],
+    [
+     27.142,
+     2
+    ],
+    [
+     27.308,
+     1
+    ],
+    [
+     27.35,
+     2
+    ],
+    [
+     27.392,
+     1
+    ],
+    [
+     27.475,
+     2
+    ],
+    [
+     27.642,
+     1
+    ],
+    [
+     27.683,
+     2
+    ],
+    [
+     27.85,
+     1
+    ],
+    [
+     27.892,
+     2
+    ],
+    [
+     27.933,
+     1
+    ],
+    [
+     28.017,
+     2
+    ],
+    [
+     28.058,
+     1
+    ],
+    [
+     28.225,
+     0
+    ],
+    [
+     28.433,
+     0
+    ]
+   ],
+   "amplop": [
+    0.0,
+    0.0,
+    0.027,
+    0.258,
+    0.502,
+    0.248,
+    0.175,
+    0.102,
+    0.503,
+    0.585,
+    0.192,
+    0.151,
+    0.327,
+    0.738,
+    0.387,
+    0.308,
+    0.499,
+    0.537,
+    0.907,
+    1.0,
+    0.723,
+    0.547,
+    0.531,
+    0.526,
+    0.381,
+    0.212,
+    0.009,
+    0.006,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.002,
+    0.102,
+    0.192,
+    0.378,
+    0.598,
+    0.364,
+    0.262,
+    0.157,
+    0.08,
+    0.05,
+    0.024,
+    0.016,
+    0.012,
+    0.01,
+    0.004,
+    0.092,
+    0.325,
+    0.305,
+    0.398,
+    0.616,
+    0.626,
+    0.697,
+    0.624,
+    0.756,
+    0.646,
+    0.432,
+    0.352,
+    0.56,
+    0.657,
+    0.628,
+    0.609,
+    0.561,
+    0.547,
+    0.484,
+    0.752,
+    0.818,
+    0.76,
+    0.608,
+    0.379,
+    0.416,
+    0.598,
+    0.427,
+    0.319,
+    0.268,
+    0.248,
+    0.099,
+    0.012,
+    0.002,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "d04",
+   "tokoh": "NARATOR",
+   "teks": "Anehnya, ibu kos gak nanya nama gue. KTP juga gak diminta. Langsung kasih kunci. Gantungan kuncinya dari kayu, ada tulisan kecil gitu. Gue belum sempet baca. Keburu hujan.",
+   "teks_tts": "[pause] Anehnya, ibu kos gak nanya nama gue. KTP juga gak diminta. Langsung kasih kunci. Gantungan kuncinya dari kayu, ada tulisan kecil gitu. Gue belum sempet baca. [short pause] Keburu hujan.",
+   "mulai": 29.608,
+   "akhir": 43.009,
+   "ekspresi": null,
+   "tebakan": false,
+   "audio": "kerja_p1/dialog/d04.mp3",
+   "mulut": [
+    [
+     29.608,
+     0
+    ],
+    [
+     29.775,
+     1
+    ],
+    [
+     29.9,
+     2
+    ],
+    [
+     30.025,
+     1
+    ],
+    [
+     30.108,
+     0
+    ],
+    [
+     30.191,
+     1
+    ],
+    [
+     30.233,
+     2
+    ],
+    [
+     30.275,
+     1
+    ],
+    [
+     30.316,
+     2
+    ],
+    [
+     30.483,
+     1
+    ],
+    [
+     30.65,
+     0
+    ],
+    [
+     30.9,
+     1
+    ],
+    [
+     30.941,
+     2
+    ],
+    [
+     30.983,
+     1
+    ],
+    [
+     31.15,
+     0
+    ],
+    [
+     31.233,
+     2
+    ],
+    [
+     31.316,
+     0
+    ],
+    [
+     31.4,
+     2
+    ],
+    [
+     31.441,
+     1
+    ],
+    [
+     31.608,
+     2
+    ],
+    [
+     31.775,
+     1
+    ],
+    [
+     31.816,
+     2
+    ],
+    [
+     31.858,
+     1
+    ],
+    [
+     31.9,
+     2
+    ],
+    [
+     31.983,
+     1
+    ],
+    [
+     32.025,
+     2
+    ],
+    [
+     32.066,
+     1
+    ],
+    [
+     32.233,
+     2
+    ],
+    [
+     32.316,
+     1
+    ],
+    [
+     32.441,
+     0
+    ],
+    [
+     33.066,
+     1
+    ],
+    [
+     33.15,
+     0
+    ],
+    [
+     33.191,
+     1
+    ],
+    [
+     33.316,
+     0
+    ],
+    [
+     33.358,
+     1
+    ],
+    [
+     33.4,
+     2
+    ],
+    [
+     33.566,
+     1
+    ],
+    [
+     33.608,
+     2
+    ],
+    [
+     33.775,
+     1
+    ],
+    [
+     33.858,
+     2
+    ],
+    [
+     33.941,
+     1
+    ],
+    [
+     33.983,
+     2
+    ],
+    [
+     34.108,
+     1
+    ],
+    [
+     34.191,
+     0
+    ],
+    [
+     34.233,
+     1
+    ],
+    [
+     34.316,
+     0
+    ],
+    [
+     34.858,
+     1
+    ],
+    [
+     35.025,
+     2
+    ],
+    [
+     35.066,
+     1
+    ],
+    [
+     35.108,
+     0
+    ],
+    [
+     35.191,
+     2
+    ],
+    [
+     35.316,
+     1
+    ],
+    [
+     35.441,
+     0
+    ],
+    [
+     35.483,
+     1
+    ],
+    [
+     35.525,
+     0
+    ],
+    [
+     35.608,
+     2
+    ],
+    [
+     35.733,
+     0
+    ],
+    [
+     35.816,
+     1
+    ],
+    [
+     35.9,
+     0
+    ],
+    [
+     36.441,
+     1
+    ],
+    [
+     36.483,
+     2
+    ],
+    [
+     36.525,
+     1
+    ],
+    [
+     36.691,
+     0
+    ],
+    [
+     36.733,
+     2
+    ],
+    [
+     36.775,
+     1
+    ],
+    [
+     36.816,
+     0
+    ],
+    [
+     36.858,
+     1
+    ],
+    [
+     36.983,
+     0
+    ],
+    [
+     37.025,
+     1
+    ],
+    [
+     37.108,
+     2
+    ],
+    [
+     37.275,
+     1
+    ],
+    [
+     37.4,
+     0
+    ],
+    [
+     37.483,
+     1
+    ],
+    [
+     37.608,
+     2
+    ],
+    [
+     37.775,
+     1
+    ],
+    [
+     37.816,
+     0
+    ],
+    [
+     38.15,
+     1
+    ],
+    [
+     38.316,
+     0
+    ],
+    [
+     38.358,
+     1
+    ],
+    [
+     38.483,
+     0
+    ],
+    [
+     38.525,
+     1
+    ],
+    [
+     38.65,
+     0
+    ],
+    [
+     38.691,
+     1
+    ],
+    [
+     38.733,
+     0
+    ],
+    [
+     38.816,
+     1
+    ],
+    [
+     38.941,
+     0
+    ],
+    [
+     38.983,
+     1
+    ],
+    [
+     39.066,
+     0
+    ],
+    [
+     39.15,
+     1
+    ],
+    [
+     39.275,
+     0
+    ],
+    [
+     39.816,
+     1
+    ],
+    [
+     39.858,
+     2
+    ],
+    [
+     39.9,
+     1
+    ],
+    [
+     40.025,
+     2
+    ],
+    [
+     40.066,
+     1
+    ],
+    [
+     40.15,
+     0
+    ],
+    [
+     40.191,
+     1
+    ],
+    [
+     40.316,
+     0
+    ],
+    [
+     40.358,
+     1
+    ],
+    [
+     40.525,
+     0
+    ],
+    [
+     40.65,
+     1
+    ],
+    [
+     40.733,
+     0
+    ],
+    [
+     41.941,
+     1
+    ],
+    [
+     42.108,
+     0
+    ],
+    [
+     42.15,
+     2
+    ],
+    [
+     42.191,
+     1
+    ],
+    [
+     42.316,
+     2
+    ],
+    [
+     42.358,
+     1
+    ],
+    [
+     42.441,
+     0
+    ],
+    [
+     42.483,
+     1
+    ],
+    [
+     42.525,
+     2
+    ],
+    [
+     42.566,
+     1
+    ],
+    [
+     42.691,
+     0
+    ],
+    [
+     42.983,
+     0
+    ]
+   ],
+   "amplop": [
+    0.0,
+    0.0,
+    0.001,
+    0.002,
+    0.149,
+    0.233,
+    0.258,
+    0.456,
+    0.577,
+    0.526,
+    0.377,
+    0.137,
+    0.097,
+    0.089,
+    0.266,
+    0.475,
+    0.448,
+    0.541,
+    0.596,
+    0.635,
+    0.628,
+    0.513,
+    0.445,
+    0.373,
+    0.194,
+    0.059,
+    0.008,
+    0.001,
+    0.001,
+    0.001,
+    0.002,
+    0.172,
+    0.527,
+    0.369,
+    0.121,
+    0.421,
+    0.382,
+    0.02,
+    0.039,
+    0.45,
+    0.517,
+    0.039,
+    0.052,
+    0.584,
+    0.344,
+    0.171,
+    0.129,
+    0.441,
+    0.46,
+    0.511,
+    0.621,
+    0.601,
+    0.55,
+    0.694,
+    0.448,
+    0.656,
+    0.702,
+    0.418,
+    0.52,
+    0.194,
+    0.101,
+    0.273,
+    0.429,
+    0.494,
+    0.456,
+    0.394,
+    0.345,
+    0.117,
+    0.018,
+    0.005,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.021,
+    0.239,
+    0.2,
+    0.011,
+    0.283,
+    0.397,
+    0.251,
+    0.006,
+    0.339,
+    0.6,
+    0.553,
+    0.581,
+    0.591,
+    0.173,
+    0.52,
+    0.511,
+    0.607,
+    0.56,
+    0.425,
+    0.248,
+    0.552,
+    0.607,
+    0.323,
+    0.501,
+    0.702,
+    0.691,
+    0.292,
+    0.158,
+    0.021,
+    0.255,
+    0.175,
+    0.023,
+    0.01,
+    0.002,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.003,
+    0.198,
+    0.267,
+    0.26,
+    0.405,
+    0.526,
+    0.384,
+    0.036,
+    0.038,
+    0.606,
+    1.0,
+    0.829,
+    0.166,
+    0.311,
+    0.113,
+    0.025,
+    0.264,
+    0.071,
+    0.035,
+    0.461,
+    0.56,
+    0.463,
+    0.041,
+    0.026,
+    0.295,
+    0.123,
+    0.019,
+    0.003,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.244,
+    0.454,
+    0.43,
+    0.258,
+    0.243,
+    0.307,
+    0.429,
+    0.466,
+    0.363,
+    0.07,
+    0.363,
+    0.42,
+    0.276,
+    0.04,
+    0.314,
+    0.329,
+    0.534,
+    0.611,
+    0.699,
+    0.601,
+    0.489,
+    0.258,
+    0.421,
+    0.085,
+    0.054,
+    0.298,
+    0.334,
+    0.346,
+    0.475,
+    0.546,
+    0.593,
+    0.481,
+    0.208,
+    0.04,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.204,
+    0.234,
+    0.265,
+    0.27,
+    0.027,
+    0.376,
+    0.386,
+    0.315,
+    0.033,
+    0.289,
+    0.377,
+    0.26,
+    0.078,
+    0.193,
+    0.017,
+    0.041,
+    0.388,
+    0.314,
+    0.269,
+    0.092,
+    0.286,
+    0.354,
+    0.039,
+    0.021,
+    0.322,
+    0.318,
+    0.194,
+    0.045,
+    0.007,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.081,
+    0.267,
+    0.468,
+    0.374,
+    0.155,
+    0.441,
+    0.48,
+    0.432,
+    0.102,
+    0.027,
+    0.409,
+    0.221,
+    0.223,
+    0.028,
+    0.22,
+    0.442,
+    0.191,
+    0.2,
+    0.108,
+    0.003,
+    0.023,
+    0.163,
+    0.16,
+    0.042,
+    0.001,
+    0.02,
+    0.015,
+    0.009,
+    0.007,
+    0.004,
+    0.003,
+    0.002,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.006,
+    0.023,
+    0.034,
+    0.035,
+    0.03,
+    0.025,
+    0.019,
+    0.036,
+    0.176,
+    0.251,
+    0.206,
+    0.439,
+    0.311,
+    0.526,
+    0.179,
+    0.229,
+    0.429,
+    0.458,
+    0.391,
+    0.116,
+    0.066,
+    0.339,
+    0.472,
+    0.359,
+    0.353,
+    0.226,
+    0.069,
+    0.013,
+    0.006,
+    0.003,
+    0.001,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "d05",
+   "tokoh": "NARATOR",
+   "teks": "Kamarnya penuh barang jadul. Pertama, ranjang kayu item. Kepalanya ada ukiran mawar.",
+   "teks_tts": "[pause] Kamarnya penuh barang jadul. Pertama, ranjang kayu item. Kepalanya ada ukiran mawar.",
+   "mulai": 43.392,
+   "akhir": 49.922,
+   "ekspresi": null,
+   "tebakan": false,
+   "audio": "kerja_p1/dialog/d05.mp3",
+   "mulut": [
+    [
+     43.392,
+     0
+    ],
+    [
+     43.517,
+     1
+    ],
+    [
+     43.684,
+     0
+    ],
+    [
+     43.725,
+     1
+    ],
+    [
+     43.892,
+     2
+    ],
+    [
+     44.059,
+     1
+    ],
+    [
+     44.1,
+     0
+    ],
+    [
+     44.225,
+     1
+    ],
+    [
+     44.35,
+     2
+    ],
+    [
+     44.475,
+     1
+    ],
+    [
+     44.642,
+     0
+    ],
+    [
+     44.684,
+     1
+    ],
+    [
+     44.85,
+     0
+    ],
+    [
+     44.892,
+     1
+    ],
+    [
+     45.059,
+     0
+    ],
+    [
+     45.1,
+     1
+    ],
+    [
+     45.225,
+     0
+    ],
+    [
+     45.809,
+     1
+    ],
+    [
+     45.975,
+     0
+    ],
+    [
+     46.017,
+     1
+    ],
+    [
+     46.184,
+     0
+    ],
+    [
+     46.225,
+     2
+    ],
+    [
+     46.392,
+     1
+    ],
+    [
+     46.434,
+     0
+    ],
+    [
+     46.6,
+     1
+    ],
+    [
+     46.684,
+     2
+    ],
+    [
+     46.725,
+     1
+    ],
+    [
+     46.892,
+     0
+    ],
+    [
+     46.934,
+     1
+    ],
+    [
+     46.975,
+     0
+    ],
+    [
+     47.017,
+     1
+    ],
+    [
+     47.184,
+     0
+    ],
+    [
+     47.225,
+     1
+    ],
+    [
+     47.267,
+     0
+    ],
+    [
+     47.35,
+     1
+    ],
+    [
+     47.517,
+     0
+    ],
+    [
+     48.059,
+     1
+    ],
+    [
+     48.1,
+     0
+    ],
+    [
+     48.142,
+     1
+    ],
+    [
+     48.309,
+     0
+    ],
+    [
+     48.35,
+     1
+    ],
+    [
+     48.434,
+     2
+    ],
+    [
+     48.6,
+     1
+    ],
+    [
+     48.684,
+     0
+    ],
+    [
+     48.725,
+     1
+    ],
+    [
+     48.892,
+     0
+    ],
+    [
+     48.934,
+     1
+    ],
+    [
+     48.975,
+     0
+    ],
+    [
+     49.059,
+     1
+    ],
+    [
+     49.225,
+     0
+    ],
+    [
+     49.267,
+     1
+    ],
+    [
+     49.434,
+     0
+    ],
+    [
+     49.475,
+     1
+    ],
+    [
+     49.6,
+     0
+    ],
+    [
+     49.892,
+     0
+    ]
+   ],
+   "amplop": [
+    0.0,
+    0.001,
+    0.037,
+    0.205,
+    0.278,
+    0.334,
+    0.363,
+    0.373,
+    0.32,
+    0.198,
+    0.225,
+    0.427,
+    0.693,
+    0.679,
+    0.696,
+    0.485,
+    0.1,
+    0.004,
+    0.002,
+    0.001,
+    0.125,
+    0.148,
+    0.319,
+    0.468,
+    0.831,
+    1.0,
+    0.434,
+    0.116,
+    0.174,
+    0.236,
+    0.279,
+    0.226,
+    0.241,
+    0.358,
+    0.359,
+    0.257,
+    0.146,
+    0.274,
+    0.203,
+    0.174,
+    0.132,
+    0.155,
+    0.183,
+    0.103,
+    0.056,
+    0.035,
+    0.009,
+    0.007,
+    0.005,
+    0.004,
+    0.002,
+    0.002,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.003,
+    0.002,
+    0.144,
+    0.159,
+    0.108,
+    0.149,
+    0.293,
+    0.316,
+    0.414,
+    0.282,
+    0.31,
+    0.384,
+    0.466,
+    0.508,
+    0.484,
+    0.531,
+    0.43,
+    0.023,
+    0.019,
+    0.013,
+    0.027,
+    0.157,
+    0.321,
+    0.472,
+    0.435,
+    0.314,
+    0.184,
+    0.379,
+    0.393,
+    0.243,
+    0.076,
+    0.288,
+    0.349,
+    0.354,
+    0.162,
+    0.215,
+    0.323,
+    0.037,
+    0.001,
+    0.148,
+    0.305,
+    0.433,
+    0.146,
+    0.081,
+    0.004,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.095,
+    0.145,
+    0.007,
+    0.233,
+    0.212,
+    0.21,
+    0.209,
+    0.191,
+    0.2,
+    0.386,
+    0.502,
+    0.564,
+    0.579,
+    0.564,
+    0.433,
+    0.185,
+    0.092,
+    0.184,
+    0.206,
+    0.176,
+    0.142,
+    0.242,
+    0.155,
+    0.006,
+    0.034,
+    0.243,
+    0.141,
+    0.259,
+    0.295,
+    0.262,
+    0.261,
+    0.189,
+    0.164,
+    0.209,
+    0.21,
+    0.152,
+    0.197,
+    0.186,
+    0.083,
+    0.042,
+    0.007,
+    0.006,
+    0.003,
+    0.001,
+    0.0
+   ]
+  },
+  {
+   "id": "d06",
+   "tokoh": "NARATOR",
+   "teks": "Kedua, lemari tua. Kekunci, kuncinya gak ada.",
+   "teks_tts": "Kedua, lemari tua. Kekunci, kuncinya gak ada.",
+   "mulai": 50.542,
+   "akhir": 54.904,
+   "ekspresi": null,
+   "tebakan": false,
+   "audio": "kerja_p1/dialog/d06.mp3",
+   "mulut": [
+    [
+     50.542,
+     0
+    ],
+    [
+     50.625,
+     2
+    ],
+    [
+     50.667,
+     1
+    ],
+    [
+     50.75,
+     2
+    ],
+    [
+     50.917,
+     1
+    ],
+    [
+     51.084,
+     2
+    ],
+    [
+     51.125,
+     1
+    ],
+    [
+     51.167,
+     0
+    ],
+    [
+     51.417,
+     1
+    ],
+    [
+     51.459,
+     2
+    ],
+    [
+     51.625,
+     1
+    ],
+    [
+     51.709,
+     2
+    ],
+    [
+     51.75,
+     1
+    ],
+    [
+     51.792,
+     0
+    ],
+    [
+     51.875,
+     2
+    ],
+    [
+     52.042,
+     1
+    ],
+    [
+     52.125,
+     0
+    ],
+    [
+     52.75,
+     1
+    ],
+    [
+     52.834,
+     0
+    ],
+    [
+     52.875,
+     1
+    ],
+    [
+     52.917,
+     2
+    ],
+    [
+     53.084,
+     0
+    ],
+    [
+     53.167,
+     1
+    ],
+    [
+     53.209,
+     2
+    ],
+    [
+     53.334,
+     1
+    ],
+    [
+     53.375,
+     0
+    ],
+    [
+     53.709,
+     1
+    ],
+    [
+     53.834,
+     0
+    ],
+    [
+     53.875,
+     1
+    ],
+    [
+     53.917,
+     2
+    ],
+    [
+     54.0,
+     1
+    ],
+    [
+     54.042,
+     2
+    ],
+    [
+     54.125,
+     1
+    ],
+    [
+     54.292,
+     0
+    ],
+    [
+     54.334,
+     1
+    ],
+    [
+     54.5,
+     0
+    ],
+    [
+     54.542,
+     1
+    ],
+    [
+     54.625,
+     0
+    ],
+    [
+     54.875,
+     0
+    ]
+   ],
+   "amplop": [
+    0.0,
+    0.032,
+    0.471,
+    0.216,
+    0.233,
+    0.729,
+    0.601,
+    0.659,
+    0.72,
+    0.435,
+    0.322,
+    0.338,
+    0.436,
+    0.513,
+    0.196,
+    0.012,
+    0.006,
+    0.003,
+    0.002,
+    0.002,
+    0.003,
+    0.342,
+    0.54,
+    0.474,
+    0.565,
+    0.559,
+    0.501,
+    0.297,
+    0.52,
+    0.359,
+    0.011,
+    0.005,
+    0.465,
+    0.509,
+    0.521,
+    0.528,
+    0.312,
+    0.147,
+    0.047,
+    0.016,
+    0.008,
+    0.005,
+    0.004,
+    0.002,
+    0.002,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.02,
+    0.356,
+    0.144,
+    0.015,
+    0.416,
+    0.798,
+    0.938,
+    1.0,
+    0.811,
+    0.089,
+    0.044,
+    0.38,
+    0.605,
+    0.74,
+    0.753,
+    0.189,
+    0.024,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.002,
+    0.033,
+    0.19,
+    0.237,
+    0.233,
+    0.055,
+    0.277,
+    0.875,
+    0.911,
+    0.356,
+    0.597,
+    0.744,
+    0.441,
+    0.328,
+    0.172,
+    0.249,
+    0.197,
+    0.252,
+    0.354,
+    0.39,
+    0.24,
+    0.429,
+    0.308,
+    0.16,
+    0.044,
+    0.002,
+    0.014,
+    0.011,
+    0.002,
+    0.0
+   ]
+  },
+  {
+   "id": "d07",
+   "tokoh": "NARATOR",
+   "teks": "Ketiga, tempat lilin cabang empat. Tapi lilinnya selalu tinggal tiga.",
+   "teks_tts": "Ketiga, tempat lilin cabang empat. [short pause] Tapi lilinnya selalu tinggal tiga.",
+   "mulai": 55.392,
+   "akhir": 61.504,
+   "ekspresi": null,
+   "tebakan": false,
+   "audio": "kerja_p1/dialog/d07.mp3",
+   "mulut": [
+    [
+     55.392,
+     0
+    ],
+    [
+     55.434,
+     1
+    ],
+    [
+     55.517,
+     0
+    ],
+    [
+     55.559,
+     2
+    ],
+    [
+     55.684,
+     1
+    ],
+    [
+     55.725,
+     2
+    ],
+    [
+     55.85,
+     1
+    ],
+    [
+     55.975,
+     0
+    ],
+    [
+     56.309,
+     1
+    ],
+    [
+     56.35,
+     2
+    ],
+    [
+     56.392,
+     1
+    ],
+    [
+     56.434,
+     0
+    ],
+    [
+     56.475,
+     1
+    ],
+    [
+     56.6,
+     0
+    ],
+    [
+     56.642,
+     1
+    ],
+    [
+     56.684,
+     2
+    ],
+    [
+     56.85,
+     1
+    ],
+    [
+     57.017,
+     0
+    ],
+    [
+     57.059,
+     1
+    ],
+    [
+     57.225,
+     0
+    ],
+    [
+     57.267,
+     1
+    ],
+    [
+     57.392,
+     0
+    ],
+    [
+     57.434,
+     1
+    ],
+    [
+     57.6,
+     0
+    ],
+    [
+     57.642,
+     1
+    ],
+    [
+     57.767,
+     0
+    ],
+    [
+     59.1,
+     1
+    ],
+    [
+     59.225,
+     0
+    ],
+    [
+     59.35,
+     1
+    ],
+    [
+     59.392,
+     2
+    ],
+    [
+     59.559,
+     1
+    ],
+    [
+     59.6,
+     2
+    ],
+    [
+     59.684,
+     1
+    ],
+    [
+     59.809,
+     2
+    ],
+    [
+     59.975,
+     1
+    ],
+    [
+     60.017,
+     2
+    ],
+    [
+     60.184,
+     0
+    ],
+    [
+     60.225,
+     1
+    ],
+    [
+     60.392,
+     0
+    ],
+    [
+     60.434,
+     1
+    ],
+    [
+     60.475,
+     0
+    ],
+    [
+     60.517,
+     1
+    ],
+    [
+     60.559,
+     2
+    ],
+    [
+     60.725,
+     1
+    ],
+    [
+     60.809,
+     0
+    ],
+    [
+     60.85,
+     2
+    ],
+    [
+     60.934,
+     1
+    ],
+    [
+     61.059,
+     2
+    ],
+    [
+     61.1,
+     1
+    ],
+    [
+     61.225,
+     0
+    ],
+    [
+     61.517,
+     0
+    ]
+   ],
+   "amplop": [
+    0.001,
+    0.352,
+    0.279,
+    0.016,
+    0.906,
+    1.0,
+    0.469,
+    0.187,
+    0.633,
+    0.525,
+    0.479,
+    0.445,
+    0.297,
+    0.377,
+    0.078,
+    0.006,
+    0.005,
+    0.003,
+    0.002,
+    0.004,
+    0.0,
+    0.014,
+    0.409,
+    0.532,
+    0.364,
+    0.079,
+    0.261,
+    0.387,
+    0.32,
+    0.037,
+    0.421,
+    0.5,
+    0.576,
+    0.542,
+    0.525,
+    0.52,
+    0.448,
+    0.441,
+    0.237,
+    0.034,
+    0.317,
+    0.335,
+    0.262,
+    0.153,
+    0.3,
+    0.365,
+    0.425,
+    0.332,
+    0.01,
+    0.105,
+    0.241,
+    0.287,
+    0.129,
+    0.002,
+    0.289,
+    0.226,
+    0.114,
+    0.005,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.008,
+    0.005,
+    0.005,
+    0.004,
+    0.003,
+    0.003,
+    0.003,
+    0.003,
+    0.003,
+    0.002,
+    0.002,
+    0.001,
+    0.002,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.018,
+    0.254,
+    0.239,
+    0.212,
+    0.048,
+    0.002,
+    0.0,
+    0.385,
+    0.77,
+    0.587,
+    0.607,
+    0.735,
+    0.806,
+    0.773,
+    0.543,
+    0.264,
+    0.211,
+    0.442,
+    0.652,
+    0.652,
+    0.537,
+    0.833,
+    0.569,
+    0.451,
+    0.556,
+    0.727,
+    0.563,
+    0.052,
+    0.116,
+    0.406,
+    0.281,
+    0.362,
+    0.419,
+    0.4,
+    0.044,
+    0.418,
+    0.535,
+    0.5,
+    0.502,
+    0.472,
+    0.37,
+    0.107,
+    0.022,
+    0.514,
+    0.541,
+    0.304,
+    0.238,
+    0.149,
+    0.471,
+    0.398,
+    0.36,
+    0.193,
+    0.069,
+    0.014,
+    0.007,
+    0.005,
+    0.001,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "d08",
+   "tokoh": "NARATOR",
+   "teks": "Keempat, kursi goyang di pojok. Ngadep ke ranjang.",
+   "teks_tts": "Keempat, kursi goyang di pojok. [quietly] Ngadep ke ranjang.",
+   "mulai": 61.858,
+   "akhir": 65.907,
+   "ekspresi": null,
+   "tebakan": false,
+   "audio": "kerja_p1/dialog/d08.mp3",
+   "mulut": [
+    [
+     61.858,
+     0
+    ],
+    [
+     61.941,
+     2
+    ],
+    [
+     61.983,
+     1
+    ],
+    [
+     62.066,
+     2
+    ],
+    [
+     62.15,
+     1
+    ],
+    [
+     62.233,
+     2
+    ],
+    [
+     62.4,
+     0
+    ],
+    [
+     62.858,
+     2
+    ],
+    [
+     62.941,
+     1
+    ],
+    [
+     63.025,
+     0
+    ],
+    [
+     63.108,
+     2
+    ],
+    [
+     63.233,
+     1
+    ],
+    [
+     63.275,
+     2
+    ],
+    [
+     63.441,
+     1
+    ],
+    [
+     63.483,
+     2
+    ],
+    [
+     63.65,
+     1
+    ],
+    [
+     63.691,
+     2
+    ],
+    [
+     63.733,
+     0
+    ],
+    [
+     63.816,
+     2
+    ],
+    [
+     63.941,
+     1
+    ],
+    [
+     63.983,
+     0
+    ],
+    [
+     64.025,
+     2
+    ],
+    [
+     64.066,
+     1
+    ],
+    [
+     64.108,
+     0
+    ],
+    [
+     64.733,
+     1
+    ],
+    [
+     64.775,
+     0
+    ],
+    [
+     64.858,
+     1
+    ],
+    [
+     64.9,
+     0
+    ],
+    [
+     65.108,
+     1
+    ],
+    [
+     65.15,
+     0
+    ],
+    [
+     65.9,
+     0
+    ]
+   ],
+   "amplop": [
+    0.0,
+    0.038,
+    0.471,
+    0.286,
+    0.419,
+    0.894,
+    0.764,
+    0.348,
+    0.16,
+    0.488,
+    0.453,
+    0.555,
+    0.638,
+    0.047,
+    0.005,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.046,
+    0.645,
+    0.836,
+    0.401,
+    0.172,
+    0.063,
+    0.05,
+    1.0,
+    0.795,
+    0.499,
+    0.366,
+    0.802,
+    0.822,
+    0.803,
+    0.977,
+    0.816,
+    0.599,
+    0.559,
+    0.564,
+    0.572,
+    0.381,
+    0.637,
+    0.065,
+    0.02,
+    0.482,
+    0.644,
+    0.62,
+    0.23,
+    0.081,
+    0.491,
+    0.26,
+    0.013,
+    0.003,
+    0.001,
+    0.0,
+    0.034,
+    0.008,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.004,
+    0.015,
+    0.058,
+    0.106,
+    0.095,
+    0.014,
+    0.198,
+    0.065,
+    0.003,
+    0.024,
+    0.077,
+    0.054,
+    0.124,
+    0.07,
+    0.079,
+    0.046,
+    0.036,
+    0.027,
+    0.026,
+    0.056,
+    0.043,
+    0.051,
+    0.046,
+    0.033,
+    0.024,
+    0.016,
+    0.014,
+    0.011,
+    0.007,
+    0.001,
+    0.0
+   ]
+  },
+  {
+   "id": "d09",
+   "tokoh": "NARATOR",
+   "teks": "Ibu kos cuma ngasih tiga aturan. Lentera harus udah nyala sebelum jam 23.47. Kursi goyangnya gak boleh dipindah. Kalau ada yang ngetuk tiga kali, jangan dijawab.",
+   "teks_tts": "[pause] Ibu kos cuma ngasih tiga aturan. [serious] Lentera harus udah nyala sebelum jam 23.47. Kursi goyangnya gak boleh dipindah. Kalau ada yang ngetuk tiga kali, [short pause] jangan dijawab.",
+   "mulai": 66.258,
+   "akhir": 79.006,
+   "ekspresi": null,
+   "tebakan": false,
+   "audio": "kerja_p1/dialog/d09.mp3",
+   "mulut": [
+    [
+     66.258,
+     0
+    ],
+    [
+     66.341,
+     1
+    ],
+    [
+     66.383,
+     2
+    ],
+    [
+     66.466,
+     1
+    ],
+    [
+     66.508,
+     2
+    ],
+    [
+     66.591,
+     1
+    ],
+    [
+     66.633,
+     0
+    ],
+    [
+     66.716,
+     2
+    ],
+    [
+     66.841,
+     1
+    ],
+    [
+     66.883,
+     0
+    ],
+    [
+     67.008,
+     2
+    ],
+    [
+     67.175,
+     1
+    ],
+    [
+     67.216,
+     2
+    ],
+    [
+     67.3,
+     1
+    ],
+    [
+     67.341,
+     0
+    ],
+    [
+     67.425,
+     1
+    ],
+    [
+     67.508,
+     0
+    ],
+    [
+     67.675,
+     2
+    ],
+    [
+     67.716,
+     1
+    ],
+    [
+     67.841,
+     2
+    ],
+    [
+     67.925,
+     1
+    ],
+    [
+     68.05,
+     0
+    ],
+    [
+     68.133,
+     1
+    ],
+    [
+     68.3,
+     0
+    ],
+    [
+     68.341,
+     1
+    ],
+    [
+     68.383,
+     0
+    ],
+    [
+     69.05,
+     2
+    ],
+    [
+     69.216,
+     1
+    ],
+    [
+     69.258,
+     2
+    ],
+    [
+     69.341,
+     1
+    ],
+    [
+     69.425,
+     2
+    ],
+    [
+     69.508,
+     1
+    ],
+    [
+     69.675,
+     0
+    ],
+    [
+     69.8,
+     1
+    ],
+    [
+     69.925,
+     2
+    ],
+    [
+     69.966,
+     1
+    ],
+    [
+     70.091,
+     2
+    ],
+    [
+     70.258,
+     1
+    ],
+    [
+     70.3,
+     2
+    ],
+    [
+     70.341,
+     1
+    ],
+    [
+     70.466,
+     0
+    ],
+    [
+     70.55,
+     1
+    ],
+    [
+     70.675,
+     2
+    ],
+    [
+     70.841,
+     1
+    ],
+    [
+     70.883,
+     2
+    ],
+    [
+     71.05,
+     1
+    ],
+    [
+     71.133,
+     2
+    ],
+    [
+     71.216,
+     1
+    ],
+    [
+     71.258,
+     0
+    ],
+    [
+     71.341,
+     2
+    ],
+    [
+     71.425,
+     1
+    ],
+    [
+     71.466,
+     0
+    ],
+    [
+     71.55,
+     1
+    ],
+    [
+     71.591,
+     2
+    ],
+    [
+     71.633,
+     1
+    ],
+    [
+     71.675,
+     0
+    ],
+    [
+     71.716,
+     1
+    ],
+    [
+     71.758,
+     2
+    ],
+    [
+     71.8,
+     1
+    ],
+    [
+     71.966,
+     0
+    ],
+    [
+     72.091,
+     1
+    ],
+    [
+     72.216,
+     0
+    ],
+    [
+     72.3,
+     1
+    ],
+    [
+     72.383,
+     0
+    ],
+    [
+     72.466,
+     1
+    ],
+    [
+     72.55,
+     0
+    ],
+    [
+     73.258,
+     2
+    ],
+    [
+     73.3,
+     1
+    ],
+    [
+     73.383,
+     0
+    ],
+    [
+     73.425,
+     1
+    ],
+    [
+     73.466,
+     2
+    ],
+    [
+     73.508,
+     1
+    ],
+    [
+     73.55,
+     2
+    ],
+    [
+     73.716,
+     1
+    ],
+    [
+     73.758,
+     2
+    ],
+    [
+     73.925,
+     1
+    ],
+    [
+     73.966,
+     2
+    ],
+    [
+     74.091,
+     1
+    ],
+    [
+     74.133,
+     0
+    ],
+    [
+     74.216,
+     1
+    ],
+    [
+     74.258,
+     2
+    ],
+    [
+     74.3,
+     1
+    ],
+    [
+     74.466,
+     2
+    ],
+    [
+     74.591,
+     1
+    ],
+    [
+     74.716,
+     2
+    ],
+    [
+     74.758,
+     0
+    ],
+    [
+     74.8,
+     1
+    ],
+    [
+     74.841,
+     2
+    ],
+    [
+     74.925,
+     1
+    ],
+    [
+     75.008,
+     0
+    ],
+    [
+     75.716,
+     1
+    ],
+    [
+     75.883,
+     0
+    ],
+    [
+     75.966,
+     1
+    ],
+    [
+     76.133,
+     2
+    ],
+    [
+     76.3,
+     1
+    ],
+    [
+     76.341,
+     2
+    ],
+    [
+     76.383,
+     1
+    ],
+    [
+     76.425,
+     0
+    ],
+    [
+     76.466,
+     1
+    ],
+    [
+     76.508,
+     0
+    ],
+    [
+     76.591,
+     1
+    ],
+    [
+     76.716,
+     2
+    ],
+    [
+     76.758,
+     1
+    ],
+    [
+     76.8,
+     0
+    ],
+    [
+     76.841,
+     1
+    ],
+    [
+     77.008,
+     2
+    ],
+    [
+     77.133,
+     1
+    ],
+    [
+     77.258,
+     0
+    ],
+    [
+     78.091,
+     1
+    ],
+    [
+     78.175,
+     2
+    ],
+    [
+     78.216,
+     1
+    ],
+    [
+     78.383,
+     0
+    ],
+    [
+     78.425,
+     1
+    ],
+    [
+     78.466,
+     0
+    ],
+    [
+     78.508,
+     1
+    ],
+    [
+     78.633,
+     0
+    ],
+    [
+     79.008,
+     0
+    ]
+   ],
+   "amplop": [
+    0.0,
+    0.0,
+    0.254,
+    0.642,
+    0.537,
+    0.263,
+    0.649,
+    0.834,
+    0.106,
+    0.006,
+    0.026,
+    0.579,
+    0.936,
+    1.0,
+    0.215,
+    0.07,
+    0.008,
+    0.095,
+    0.685,
+    0.509,
+    0.57,
+    0.702,
+    0.646,
+    0.679,
+    0.564,
+    0.208,
+    0.055,
+    0.088,
+    0.416,
+    0.169,
+    0.033,
+    0.003,
+    0.002,
+    0.076,
+    0.531,
+    0.298,
+    0.116,
+    0.111,
+    0.526,
+    0.513,
+    0.157,
+    0.238,
+    0.387,
+    0.091,
+    0.024,
+    0.393,
+    0.369,
+    0.185,
+    0.23,
+    0.142,
+    0.128,
+    0.063,
+    0.021,
+    0.011,
+    0.008,
+    0.005,
+    0.004,
+    0.003,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.082,
+    0.547,
+    0.54,
+    0.587,
+    0.569,
+    0.315,
+    0.525,
+    0.52,
+    0.345,
+    0.417,
+    0.506,
+    0.494,
+    0.273,
+    0.21,
+    0.402,
+    0.367,
+    0.274,
+    0.099,
+    0.067,
+    0.248,
+    0.372,
+    0.365,
+    0.488,
+    0.234,
+    0.233,
+    0.404,
+    0.762,
+    0.627,
+    0.619,
+    0.552,
+    0.527,
+    0.531,
+    0.436,
+    0.368,
+    0.222,
+    0.05,
+    0.058,
+    0.421,
+    0.235,
+    0.439,
+    0.626,
+    0.865,
+    0.97,
+    0.579,
+    0.123,
+    0.535,
+    0.577,
+    0.765,
+    0.581,
+    0.137,
+    0.386,
+    0.633,
+    0.53,
+    0.313,
+    0.011,
+    0.018,
+    0.583,
+    0.501,
+    0.196,
+    0.071,
+    0.001,
+    0.113,
+    0.708,
+    0.298,
+    0.099,
+    0.329,
+    0.487,
+    0.222,
+    0.328,
+    0.332,
+    0.192,
+    0.414,
+    0.054,
+    0.006,
+    0.206,
+    0.355,
+    0.14,
+    0.065,
+    0.04,
+    0.397,
+    0.297,
+    0.081,
+    0.02,
+    0.166,
+    0.104,
+    0.028,
+    0.012,
+    0.009,
+    0.004,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.022,
+    0.486,
+    0.339,
+    0.128,
+    0.071,
+    0.402,
+    0.493,
+    0.122,
+    0.721,
+    0.657,
+    0.684,
+    0.607,
+    0.652,
+    0.838,
+    0.889,
+    0.785,
+    0.805,
+    0.586,
+    0.455,
+    0.48,
+    0.543,
+    0.244,
+    0.027,
+    0.024,
+    0.285,
+    0.477,
+    0.282,
+    0.16,
+    0.216,
+    0.41,
+    0.628,
+    0.59,
+    0.602,
+    0.279,
+    0.231,
+    0.177,
+    0.584,
+    0.075,
+    0.218,
+    0.538,
+    0.528,
+    0.368,
+    0.133,
+    0.066,
+    0.033,
+    0.022,
+    0.008,
+    0.004,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.04,
+    0.236,
+    0.35,
+    0.351,
+    0.349,
+    0.078,
+    0.078,
+    0.307,
+    0.361,
+    0.233,
+    0.418,
+    0.534,
+    0.541,
+    0.502,
+    0.53,
+    0.524,
+    0.59,
+    0.181,
+    0.033,
+    0.315,
+    0.034,
+    0.003,
+    0.394,
+    0.336,
+    0.296,
+    0.497,
+    0.334,
+    0.02,
+    0.169,
+    0.332,
+    0.326,
+    0.372,
+    0.476,
+    0.631,
+    0.594,
+    0.331,
+    0.201,
+    0.187,
+    0.027,
+    0.016,
+    0.009,
+    0.006,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.004,
+    0.133,
+    0.223,
+    0.469,
+    0.321,
+    0.26,
+    0.32,
+    0.312,
+    0.266,
+    0.213,
+    0.061,
+    0.378,
+    0.143,
+    0.108,
+    0.069,
+    0.055,
+    0.024,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "d10",
+   "tokoh": "NARATOR",
+   "teks": "Seminggu pertama, aman-aman aja. Ya kursinya emang goyang pelan tiap malem. Dua kali dinding gue diketuk. Padahal kamar sebelah kosong. Gue pikir tikus. Tidur pake headset, beres.",
+   "teks_tts": "[relaxed] Seminggu pertama, aman-aman aja. Ya kursinya emang goyang pelan tiap malem. Dua kali dinding gue diketuk. Padahal kamar sebelah kosong. [dismissive] Gue pikir tikus. [casual] Tidur pake headset, beres.",
+   "mulai": 79.367,
+   "akhir": 92.611,
+   "ekspresi": null,
+   "tebakan": false,
+   "audio": "kerja_p1/dialog/d10.mp3",
+   "mulut": [
+    [
+     79.367,
+     0
+    ],
+    [
+     79.534,
+     2
+    ],
+    [
+     79.7,
+     1
+    ],
+    [
+     79.742,
+     2
+    ],
+    [
+     79.825,
+     1
+    ],
+    [
+     79.867,
+     2
+    ],
+    [
+     79.909,
+     1
+    ],
+    [
+     80.034,
+     2
+    ],
+    [
+     80.2,
+     1
+    ],
+    [
+     80.242,
+     2
+    ],
+    [
+     80.409,
+     1
+    ],
+    [
+     80.45,
+     2
+    ],
+    [
+     80.617,
+     1
+    ],
+    [
+     80.659,
+     0
+    ],
+    [
+     80.825,
+     1
+    ],
+    [
+     80.909,
+     2
+    ],
+    [
+     81.075,
+     1
+    ],
+    [
+     81.159,
+     2
+    ],
+    [
+     81.2,
+     1
+    ],
+    [
+     81.367,
+     0
+    ],
+    [
+     81.409,
+     1
+    ],
+    [
+     81.575,
+     0
+    ],
+    [
+     81.617,
+     1
+    ],
+    [
+     81.784,
+     0
+    ],
+    [
+     82.284,
+     1
+    ],
+    [
+     82.45,
+     0
+    ],
+    [
+     82.492,
+     1
+    ],
+    [
+     82.659,
+     0
+    ],
+    [
+     82.7,
+     1
+    ],
+    [
+     82.825,
+     0
+    ],
+    [
+     82.909,
+     1
+    ],
+    [
+     82.95,
+     2
+    ],
+    [
+     82.992,
+     1
+    ],
+    [
+     83.159,
+     0
+    ],
+    [
+     83.2,
+     1
+    ],
+    [
+     83.242,
+     2
+    ],
+    [
+     83.367,
+     1
+    ],
+    [
+     83.409,
+     2
+    ],
+    [
+     83.492,
+     1
+    ],
+    [
+     83.534,
+     2
+    ],
+    [
+     83.575,
+     1
+    ],
+    [
+     83.617,
+     0
+    ],
+    [
+     83.659,
+     1
+    ],
+    [
+     83.825,
+     0
+    ],
+    [
+     83.867,
+     1
+    ],
+    [
+     84.034,
+     0
+    ],
+    [
+     84.075,
+     1
+    ],
+    [
+     84.159,
+     0
+    ],
+    [
+     84.2,
+     1
+    ],
+    [
+     84.367,
+     0
+    ],
+    [
+     84.409,
+     1
+    ],
+    [
+     84.575,
+     0
+    ],
+    [
+     84.617,
+     1
+    ],
+    [
+     84.7,
+     0
+    ],
+    [
+     85.117,
+     1
+    ],
+    [
+     85.284,
+     0
+    ],
+    [
+     85.367,
+     1
+    ],
+    [
+     85.534,
+     0
+    ],
+    [
+     85.575,
+     2
+    ],
+    [
+     85.659,
+     1
+    ],
+    [
+     85.7,
+     2
+    ],
+    [
+     85.742,
+     1
+    ],
+    [
+     85.784,
+     2
+    ],
+    [
+     85.909,
+     1
+    ],
+    [
+     86.034,
+     2
+    ],
+    [
+     86.117,
+     1
+    ],
+    [
+     86.2,
+     0
+    ],
+    [
+     86.242,
+     1
+    ],
+    [
+     86.284,
+     0
+    ],
+    [
+     86.409,
+     1
+    ],
+    [
+     86.45,
+     2
+    ],
+    [
+     86.492,
+     1
+    ],
+    [
+     86.534,
+     0
+    ],
+    [
+     87.034,
+     1
+    ],
+    [
+     87.2,
+     0
+    ],
+    [
+     87.325,
+     1
+    ],
+    [
+     87.492,
+     0
+    ],
+    [
+     87.534,
+     1
+    ],
+    [
+     87.575,
+     0
+    ],
+    [
+     87.617,
+     1
+    ],
+    [
+     87.7,
+     2
+    ],
+    [
+     87.784,
+     1
+    ],
+    [
+     87.825,
+     0
+    ],
+    [
+     87.867,
+     1
+    ],
+    [
+     88.034,
+     0
+    ],
+    [
+     88.075,
+     1
+    ],
+    [
+     88.117,
+     0
+    ],
+    [
+     88.2,
+     1
+    ],
+    [
+     88.367,
+     0
+    ],
+    [
+     88.492,
+     1
+    ],
+    [
+     88.659,
+     0
+    ],
+    [
+     89.075,
+     1
+    ],
+    [
+     89.242,
+     0
+    ],
+    [
+     89.325,
+     1
+    ],
+    [
+     89.409,
+     0
+    ],
+    [
+     89.45,
+     1
+    ],
+    [
+     89.492,
+     2
+    ],
+    [
+     89.534,
+     1
+    ],
+    [
+     89.617,
+     0
+    ],
+    [
+     89.659,
+     1
+    ],
+    [
+     89.825,
+     0
+    ],
+    [
+     89.992,
+     2
+    ],
+    [
+     90.075,
+     1
+    ],
+    [
+     90.117,
+     0
+    ],
+    [
+     90.659,
+     1
+    ],
+    [
+     90.784,
+     2
+    ],
+    [
+     90.825,
+     1
+    ],
+    [
+     90.867,
+     0
+    ],
+    [
+     90.909,
+     1
+    ],
+    [
+     90.992,
+     0
+    ],
+    [
+     91.034,
+     1
+    ],
+    [
+     91.2,
+     0
+    ],
+    [
+     91.367,
+     1
+    ],
+    [
+     91.409,
+     2
+    ],
+    [
+     91.492,
+     1
+    ],
+    [
+     91.534,
+     0
+    ],
+    [
+     91.784,
+     1
+    ],
+    [
+     91.95,
+     0
+    ],
+    [
+     91.992,
+     1
+    ],
+    [
+     92.159,
+     0
+    ],
+    [
+     92.2,
+     1
+    ],
+    [
+     92.242,
+     0
+    ],
+    [
+     92.617,
+     0
+    ]
+   ],
+   "amplop": [
+    0.0,
+    0.005,
+    0.02,
+    0.058,
+    0.473,
+    0.521,
+    0.556,
+    0.606,
+    0.556,
+    0.632,
+    0.477,
+    0.125,
+    0.486,
+    0.447,
+    0.141,
+    0.183,
+    0.506,
+    0.515,
+    0.549,
+    0.741,
+    1.0,
+    0.98,
+    0.698,
+    0.65,
+    0.686,
+    0.736,
+    0.792,
+    0.862,
+    0.954,
+    0.805,
+    0.202,
+    0.035,
+    0.028,
+    0.025,
+    0.053,
+    0.155,
+    0.297,
+    0.621,
+    0.777,
+    0.457,
+    0.563,
+    0.437,
+    0.44,
+    0.632,
+    0.286,
+    0.3,
+    0.209,
+    0.154,
+    0.146,
+    0.267,
+    0.372,
+    0.261,
+    0.101,
+    0.294,
+    0.387,
+    0.197,
+    0.162,
+    0.218,
+    0.22,
+    0.09,
+    0.025,
+    0.018,
+    0.01,
+    0.008,
+    0.005,
+    0.003,
+    0.003,
+    0.003,
+    0.002,
+    0.003,
+    0.186,
+    0.22,
+    0.283,
+    0.386,
+    0.398,
+    0.406,
+    0.418,
+    0.358,
+    0.148,
+    0.01,
+    0.197,
+    0.438,
+    0.135,
+    0.083,
+    0.031,
+    0.44,
+    0.544,
+    0.35,
+    0.289,
+    0.267,
+    0.262,
+    0.315,
+    0.381,
+    0.471,
+    0.453,
+    0.453,
+    0.351,
+    0.517,
+    0.517,
+    0.422,
+    0.479,
+    0.345,
+    0.087,
+    0.108,
+    0.29,
+    0.262,
+    0.254,
+    0.276,
+    0.272,
+    0.269,
+    0.35,
+    0.238,
+    0.145,
+    0.373,
+    0.218,
+    0.046,
+    0.236,
+    0.293,
+    0.323,
+    0.263,
+    0.258,
+    0.264,
+    0.248,
+    0.318,
+    0.305,
+    0.316,
+    0.377,
+    0.263,
+    0.049,
+    0.006,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.013,
+    0.207,
+    0.424,
+    0.435,
+    0.444,
+    0.175,
+    0.01,
+    0.138,
+    0.243,
+    0.299,
+    0.352,
+    0.363,
+    0.556,
+    0.709,
+    0.337,
+    0.487,
+    0.416,
+    0.457,
+    0.549,
+    0.534,
+    0.392,
+    0.364,
+    0.314,
+    0.581,
+    0.507,
+    0.305,
+    0.336,
+    0.032,
+    0.357,
+    0.067,
+    0.003,
+    0.001,
+    0.178,
+    0.733,
+    0.196,
+    0.003,
+    0.001,
+    0.036,
+    0.009,
+    0.005,
+    0.003,
+    0.002,
+    0.002,
+    0.002,
+    0.002,
+    0.004,
+    0.036,
+    0.136,
+    0.188,
+    0.307,
+    0.214,
+    0.147,
+    0.092,
+    0.078,
+    0.277,
+    0.344,
+    0.444,
+    0.448,
+    0.304,
+    0.134,
+    0.016,
+    0.122,
+    0.376,
+    0.714,
+    0.61,
+    0.132,
+    0.04,
+    0.114,
+    0.331,
+    0.392,
+    0.321,
+    0.328,
+    0.179,
+    0.017,
+    0.011,
+    0.222,
+    0.331,
+    0.38,
+    0.229,
+    0.04,
+    0.034,
+    0.031,
+    0.226,
+    0.208,
+    0.184,
+    0.136,
+    0.067,
+    0.014,
+    0.003,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.009,
+    0.215,
+    0.274,
+    0.221,
+    0.2,
+    0.134,
+    0.025,
+    0.364,
+    0.219,
+    0.025,
+    0.191,
+    0.688,
+    0.3,
+    0.147,
+    0.004,
+    0.182,
+    0.335,
+    0.393,
+    0.34,
+    0.054,
+    0.002,
+    0.0,
+    0.046,
+    0.492,
+    0.486,
+    0.247,
+    0.048,
+    0.04,
+    0.032,
+    0.019,
+    0.015,
+    0.007,
+    0.002,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.014,
+    0.4,
+    0.45,
+    0.381,
+    0.586,
+    0.291,
+    0.063,
+    0.43,
+    0.229,
+    0.034,
+    0.29,
+    0.271,
+    0.157,
+    0.376,
+    0.32,
+    0.089,
+    0.027,
+    0.055,
+    0.386,
+    0.546,
+    0.47,
+    0.187,
+    0.003,
+    0.012,
+    0.033,
+    0.007,
+    0.006,
+    0.011,
+    0.154,
+    0.133,
+    0.138,
+    0.205,
+    0.316,
+    0.232,
+    0.304,
+    0.323,
+    0.29,
+    0.266,
+    0.222,
+    0.042,
+    0.042,
+    0.035,
+    0.031,
+    0.018,
+    0.008,
+    0.002,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "d11",
+   "tokoh": "NARATOR",
+   "teks": "Hari kedelapan, gue nyapu kolong kursi itu.",
+   "teks_tts": "[pause] Hari kedelapan, gue nyapu kolong kursi itu.",
+   "mulai": 94.833,
+   "akhir": 97.916,
+   "ekspresi": null,
+   "tebakan": false,
+   "audio": "kerja_p1/dialog/d11.mp3",
+   "mulut": [
+    [
+     94.833,
+     0
+    ],
+    [
+     95.041,
+     1
+    ],
+    [
+     95.083,
+     2
+    ],
+    [
+     95.125,
+     1
+    ],
+    [
+     95.166,
+     2
+    ],
+    [
+     95.208,
+     1
+    ],
+    [
+     95.25,
+     0
+    ],
+    [
+     95.291,
+     2
+    ],
+    [
+     95.333,
+     1
+    ],
+    [
+     95.375,
+     2
+    ],
+    [
+     95.458,
+     1
+    ],
+    [
+     95.583,
+     0
+    ],
+    [
+     95.666,
+     2
+    ],
+    [
+     95.833,
+     1
+    ],
+    [
+     95.875,
+     2
+    ],
+    [
+     96.0,
+     0
+    ],
+    [
+     96.208,
+     1
+    ],
+    [
+     96.333,
+     2
+    ],
+    [
+     96.5,
+     1
+    ],
+    [
+     96.541,
+     2
+    ],
+    [
+     96.583,
+     1
+    ],
+    [
+     96.625,
+     0
+    ],
+    [
+     96.708,
+     2
+    ],
+    [
+     96.75,
+     0
+    ],
+    [
+     96.833,
+     1
+    ],
+    [
+     96.875,
+     2
+    ],
+    [
+     97.041,
+     1
+    ],
+    [
+     97.166,
+     0
+    ],
+    [
+     97.25,
+     1
+    ],
+    [
+     97.375,
+     2
+    ],
+    [
+     97.416,
+     0
+    ],
+    [
+     97.541,
+     1
+    ],
+    [
+     97.625,
+     0
+    ],
+    [
+     97.916,
+     0
+    ]
+   ],
+   "amplop": [
+    0.0,
+    0.0,
+    0.0,
+    0.006,
+    0.042,
+    0.288,
+    0.468,
+    0.357,
+    0.646,
+    0.405,
+    0.025,
+    0.625,
+    0.311,
+    0.535,
+    0.56,
+    0.424,
+    0.39,
+    0.227,
+    0.003,
+    0.011,
+    0.454,
+    0.535,
+    0.684,
+    0.947,
+    1.0,
+    0.901,
+    0.901,
+    0.501,
+    0.055,
+    0.037,
+    0.028,
+    0.022,
+    0.021,
+    0.274,
+    0.351,
+    0.228,
+    0.627,
+    0.739,
+    0.745,
+    0.815,
+    0.568,
+    0.462,
+    0.445,
+    0.109,
+    0.009,
+    0.464,
+    0.122,
+    0.023,
+    0.341,
+    0.536,
+    0.556,
+    0.606,
+    0.56,
+    0.166,
+    0.328,
+    0.312,
+    0.09,
+    0.037,
+    0.197,
+    0.3,
+    0.336,
+    0.475,
+    0.076,
+    0.003,
+    0.05,
+    0.323,
+    0.208,
+    0.1,
+    0.059,
+    0.014,
+    0.008,
+    0.003,
+    0.001,
+    0.0
+   ]
+  },
+  {
+   "id": "d12",
+   "tokoh": "NARATOR",
+   "teks": "Ada kartu mahasiswa. Laminasinya udah kuning. Fotonya... gue. Rambutnya gue. Tahi lalat di dagu kiri, gue banget. NIM-nya 86-0714. Angkatan 1986.",
+   "teks_tts": "[curious] Ada kartu mahasiswa. Laminasinya udah kuning. [long pause] [whispers] Fotonya... gue. [nervous] Rambutnya gue. Tahi lalat di dagu kiri, gue banget. NIM-nya 86-0714. [short pause] Angkatan 1986.",
+   "mulai": 98.275,
+   "akhir": 115.437,
+   "ekspresi": null,
+   "tebakan": false,
+   "audio": "kerja_p1/dialog/d12.mp3",
+   "mulut": [
+    [
+     98.275,
+     0
+    ],
+    [
+     98.4,
+     1
+    ],
+    [
+     98.483,
+     0
+    ],
+    [
+     98.525,
+     1
+    ],
+    [
+     98.608,
+     0
+    ],
+    [
+     98.65,
+     1
+    ],
+    [
+     98.775,
+     0
+    ],
+    [
+     98.858,
+     1
+    ],
+    [
+     99.025,
+     0
+    ],
+    [
+     99.067,
+     1
+    ],
+    [
+     99.108,
+     0
+    ],
+    [
+     99.233,
+     2
+    ],
+    [
+     99.317,
+     1
+    ],
+    [
+     99.358,
+     0
+    ],
+    [
+     99.483,
+     1
+    ],
+    [
+     99.608,
+     0
+    ],
+    [
+     100.192,
+     1
+    ],
+    [
+     100.317,
+     2
+    ],
+    [
+     100.483,
+     1
+    ],
+    [
+     100.567,
+     0
+    ],
+    [
+     100.608,
+     1
+    ],
+    [
+     100.692,
+     2
+    ],
+    [
+     100.858,
+     1
+    ],
+    [
+     100.983,
+     0
+    ],
+    [
+     101.108,
+     2
+    ],
+    [
+     101.275,
+     1
+    ],
+    [
+     101.317,
+     2
+    ],
+    [
+     101.483,
+     0
+    ],
+    [
+     104.9,
+     1
+    ],
+    [
+     105.025,
+     2
+    ],
+    [
+     105.108,
+     1
+    ],
+    [
+     105.233,
+     2
+    ],
+    [
+     105.275,
+     1
+    ],
+    [
+     105.317,
+     2
+    ],
+    [
+     105.358,
+     1
+    ],
+    [
+     105.525,
+     0
+    ],
+    [
+     105.567,
+     1
+    ],
+    [
+     105.692,
+     0
+    ],
+    [
+     106.483,
+     1
+    ],
+    [
+     106.65,
+     0
+    ],
+    [
+     106.692,
+     1
+    ],
+    [
+     106.858,
+     0
+    ],
+    [
+     106.9,
+     1
+    ],
+    [
+     106.942,
+     2
+    ],
+    [
+     106.983,
+     1
+    ],
+    [
+     107.067,
+     2
+    ],
+    [
+     107.108,
+     0
+    ],
+    [
+     107.15,
+     2
+    ],
+    [
+     107.192,
+     1
+    ],
+    [
+     107.233,
+     0
+    ],
+    [
+     107.317,
+     1
+    ],
+    [
+     107.483,
+     2
+    ],
+    [
+     107.608,
+     1
+    ],
+    [
+     107.733,
+     0
+    ],
+    [
+     107.983,
+     1
+    ],
+    [
+     108.108,
+     2
+    ],
+    [
+     108.233,
+     1
+    ],
+    [
+     108.4,
+     0
+    ],
+    [
+     108.442,
+     2
+    ],
+    [
+     108.567,
+     0
+    ],
+    [
+     109.317,
+     1
+    ],
+    [
+     109.358,
+     2
+    ],
+    [
+     109.525,
+     1
+    ],
+    [
+     109.567,
+     2
+    ],
+    [
+     109.733,
+     1
+    ],
+    [
+     109.775,
+     2
+    ],
+    [
+     109.942,
+     1
+    ],
+    [
+     110.025,
+     2
+    ],
+    [
+     110.067,
+     1
+    ],
+    [
+     110.15,
+     0
+    ],
+    [
+     110.192,
+     1
+    ],
+    [
+     110.358,
+     2
+    ],
+    [
+     110.442,
+     1
+    ],
+    [
+     110.567,
+     2
+    ],
+    [
+     110.733,
+     1
+    ],
+    [
+     110.775,
+     0
+    ],
+    [
+     110.858,
+     1
+    ],
+    [
+     110.942,
+     2
+    ],
+    [
+     111.067,
+     1
+    ],
+    [
+     111.108,
+     0
+    ],
+    [
+     111.15,
+     1
+    ],
+    [
+     111.192,
+     2
+    ],
+    [
+     111.233,
+     1
+    ],
+    [
+     111.275,
+     0
+    ],
+    [
+     111.358,
+     1
+    ],
+    [
+     111.4,
+     2
+    ],
+    [
+     111.483,
+     1
+    ],
+    [
+     111.525,
+     0
+    ],
+    [
+     111.567,
+     1
+    ],
+    [
+     111.65,
+     0
+    ],
+    [
+     111.733,
+     1
+    ],
+    [
+     111.9,
+     0
+    ],
+    [
+     111.942,
+     1
+    ],
+    [
+     112.025,
+     0
+    ],
+    [
+     112.9,
+     1
+    ],
+    [
+     112.942,
+     2
+    ],
+    [
+     112.983,
+     1
+    ],
+    [
+     113.15,
+     0
+    ],
+    [
+     113.192,
+     1
+    ],
+    [
+     113.233,
+     2
+    ],
+    [
+     113.358,
+     1
+    ],
+    [
+     113.4,
+     0
+    ],
+    [
+     113.442,
+     1
+    ],
+    [
+     113.525,
+     2
+    ],
+    [
+     113.567,
+     1
+    ],
+    [
+     113.65,
+     2
+    ],
+    [
+     113.733,
+     0
+    ],
+    [
+     113.775,
+     1
+    ],
+    [
+     113.858,
+     2
+    ],
+    [
+     114.025,
+     1
+    ],
+    [
+     114.192,
+     0
+    ],
+    [
+     114.233,
+     1
+    ],
+    [
+     114.317,
+     0
+    ],
+    [
+     114.4,
+     1
+    ],
+    [
+     114.483,
+     2
+    ],
+    [
+     114.525,
+     1
+    ],
+    [
+     114.567,
+     0
+    ],
+    [
+     114.608,
+     1
+    ],
+    [
+     114.65,
+     2
+    ],
+    [
+     114.733,
+     1
+    ],
+    [
+     114.9,
+     0
+    ],
+    [
+     114.942,
+     1
+    ],
+    [
+     114.983,
+     2
+    ],
+    [
+     115.067,
+     1
+    ],
+    [
+     115.192,
+     0
+    ],
+    [
+     115.442,
+     0
+    ]
+   ],
+   "amplop": [
+    0.0,
+    0.0,
+    0.087,
+    0.233,
+    0.18,
+    0.091,
+    0.25,
+    0.143,
+    0.016,
+    0.132,
+    0.232,
+    0.148,
+    0.031,
+    0.048,
+    0.369,
+    0.288,
+    0.311,
+    0.191,
+    0.164,
+    0.17,
+    0.084,
+    0.046,
+    0.037,
+    0.599,
+    0.591,
+    0.206,
+    0.077,
+    0.026,
+    0.023,
+    0.127,
+    0.302,
+    0.201,
+    0.079,
+    0.029,
+    0.014,
+    0.01,
+    0.006,
+    0.003,
+    0.002,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.103,
+    0.377,
+    0.384,
+    0.531,
+    0.698,
+    0.554,
+    0.614,
+    0.491,
+    0.155,
+    0.044,
+    0.413,
+    0.447,
+    0.765,
+    0.891,
+    0.853,
+    0.869,
+    0.5,
+    0.411,
+    0.125,
+    0.041,
+    0.002,
+    0.015,
+    0.451,
+    0.656,
+    0.924,
+    1.0,
+    0.922,
+    0.851,
+    0.791,
+    0.871,
+    0.586,
+    0.067,
+    0.006,
+    0.003,
+    0.002,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.004,
+    0.013,
+    0.031,
+    0.032,
+    0.039,
+    0.029,
+    0.025,
+    0.073,
+    0.037,
+    0.03,
+    0.023,
+    0.016,
+    0.024,
+    0.04,
+    0.053,
+    0.053,
+    0.049,
+    0.047,
+    0.036,
+    0.029,
+    0.015,
+    0.006,
+    0.003,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.052,
+    0.031,
+    0.03,
+    0.025,
+    0.021,
+    0.018,
+    0.019,
+    0.016,
+    0.012,
+    0.012,
+    0.011,
+    0.009,
+    0.005,
+    0.003,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.007,
+    0.017,
+    0.025,
+    0.029,
+    0.036,
+    0.034,
+    0.035,
+    0.045,
+    0.068,
+    0.136,
+    0.273,
+    0.277,
+    0.451,
+    0.52,
+    0.242,
+    0.141,
+    0.286,
+    0.563,
+    0.38,
+    0.459,
+    0.142,
+    0.173,
+    0.337,
+    0.426,
+    0.421,
+    0.342,
+    0.248,
+    0.168,
+    0.08,
+    0.039,
+    0.016,
+    0.003,
+    0.003,
+    0.014,
+    0.023,
+    0.026,
+    0.022,
+    0.019,
+    0.014,
+    0.013,
+    0.008,
+    0.008,
+    0.006,
+    0.002,
+    0.003,
+    0.0,
+    0.024,
+    0.286,
+    0.331,
+    0.417,
+    0.283,
+    0.338,
+    0.33,
+    0.359,
+    0.373,
+    0.297,
+    0.104,
+    0.435,
+    0.573,
+    0.141,
+    0.433,
+    0.483,
+    0.095,
+    0.539,
+    0.376,
+    0.016,
+    0.041,
+    0.245,
+    0.445,
+    0.404,
+    0.349,
+    0.639,
+    0.608,
+    0.555,
+    0.422,
+    0.334,
+    0.103,
+    0.021,
+    0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.002,
+    0.315,
+    0.238,
+    0.219,
+    0.688,
+    0.717,
+    0.64,
+    0.168,
+    0.348,
+    0.302,
+    0.239,
+    0.329,
+    0.553,
+    0.728,
+    0.681,
+    0.062,
+    0.005,
+    0.043,
+    0.028,
+    0.016,
+    0.007,
+    0.001,
+    0.005,
+    0.008,
+    0.009,
+    0.01,
+    0.008,
+    0.007,
+    0.006,
+    0.005,
+    0.004,
+    0.001,
+    0.002,
+    0.29,
+    0.48,
+    0.65,
+    0.585,
+    0.535,
+    0.505,
+    0.546,
+    0.573,
+    0.609,
+    0.634,
+    0.657,
+    0.662,
+    0.634,
+    0.588,
+    0.645,
+    0.28,
+    0.398,
+    0.479,
+    0.353,
+    0.141,
+    0.093,
+    0.42,
+    0.329,
+    0.278,
+    0.334,
+    0.511,
+    0.492,
+    0.439,
+    0.381,
+    0.33,
+    0.465,
+    0.783,
+    0.961,
+    0.94,
+    0.519,
+    0.024,
+    0.033,
+    0.281,
+    0.328,
+    0.476,
+    0.516,
+    0.458,
+    0.219,
+    0.005,
+    0.302,
+    0.466,
+    0.391,
+    0.098,
+    0.062,
+    0.238,
+    0.598,
+    0.527,
+    0.273,
+    0.038,
+    0.131,
+    0.275,
+    0.064,
+    0.042,
+    0.217,
+    0.297,
+    0.438,
+    0.292,
+    0.042,
+    0.191,
+    0.173,
+    0.058,
+    0.001,
+    0.003,
+    0.007,
+    0.007,
+    0.003,
+    0.004,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.001,
+    0.367,
+    0.517,
+    0.342,
+    0.166,
+    0.35,
+    0.27,
+    0.012,
+    0.352,
+    0.499,
+    0.687,
+    0.898,
+    0.396,
+    0.04,
+    0.335,
+    0.349,
+    0.615,
+    0.334,
+    0.254,
+    0.672,
+    0.471,
+    0.062,
+    0.342,
+    0.406,
+    0.451,
+    0.53,
+    0.478,
+    0.483,
+    0.253,
+    0.422,
+    0.389,
+    0.118,
+    0.017,
+    0.4,
+    0.257,
+    0.056,
+    0.014,
+    0.154,
+    0.307,
+    0.452,
+    0.398,
+    0.09,
+    0.276,
+    0.48,
+    0.666,
+    0.356,
+    0.205,
+    0.446,
+    0.349,
+    0.286,
+    0.243,
+    0.493,
+    0.514,
+    0.303,
+    0.207,
+    0.13,
+    0.089,
+    0.033,
+    0.008,
+    0.005,
+    0.001,
+    0.0
+   ]
+  },
+  {
+   "id": "d13",
+   "tokoh": "NARATOR",
+   "teks": "Gue pikir, oh, mungkin bokap waktu muda. Tapi bokap gue gak pernah kuliah. Bokap juga gak punya tahi lalat. Kartunya gue umpetin di laci. Gak cerita ke siapa-siapa.",
+   "teks_tts": "[nervous laugh] Gue pikir, oh, mungkin bokap waktu muda. [pause] Tapi bokap gue gak pernah kuliah. [quietly] Bokap juga gak punya tahi lalat. [tense] Kartunya gue umpetin di laci. Gak cerita ke siapa-siapa.",
+   "mulai": 115.8,
+   "akhir": 129.358,
+   "ekspresi": null,
+   "tebakan": false,
+   "audio": "kerja_p1/dialog/d13.mp3",
+   "mulut": [
+    [
+     115.8,
+     0
+    ],
+    [
+     115.842,
+     1
+    ],
+    [
+     115.925,
+     0
+    ],
+    [
+     116.05,
+     1
+    ],
+    [
+     116.092,
+     2
+    ],
+    [
+     116.133,
+     1
+    ],
+    [
+     116.175,
+     0
+    ],
+    [
+     116.258,
+     1
+    ],
+    [
+     116.3,
+     0
+    ],
+    [
+     116.842,
+     1
+    ],
+    [
+     116.925,
+     2
+    ],
+    [
+     117.008,
+     1
+    ],
+    [
+     117.05,
+     0
+    ],
+    [
+     117.092,
+     2
+    ],
+    [
+     117.175,
+     1
+    ],
+    [
+     117.217,
+     0
+    ],
+    [
+     117.258,
+     1
+    ],
+    [
+     117.3,
+     2
+    ],
+    [
+     117.467,
+     1
+    ],
+    [
+     117.633,
+     0
+    ],
+    [
+     117.925,
+     1
+    ],
+    [
+     117.967,
+     2
+    ],
+    [
+     118.05,
+     1
+    ],
+    [
+     118.175,
+     0
+    ],
+    [
+     118.508,
+     1
+    ],
+    [
+     118.55,
+     2
+    ],
+    [
+     118.717,
+     0
+    ],
+    [
+     118.8,
+     1
+    ],
+    [
+     118.842,
+     2
+    ],
+    [
+     119.008,
+     1
+    ],
+    [
+     119.092,
+     2
+    ],
+    [
+     119.133,
+     1
+    ],
+    [
+     119.175,
+     0
+    ],
+    [
+     119.258,
+     1
+    ],
+    [
+     119.342,
+     0
+    ],
+    [
+     119.383,
+     1
+    ],
+    [
+     119.467,
+     0
+    ],
+    [
+     119.55,
+     1
+    ],
+    [
+     119.592,
+     2
+    ],
+    [
+     119.758,
+     1
+    ],
+    [
+     119.925,
+     2
+    ],
+    [
+     119.967,
+     1
+    ],
+    [
+     120.092,
+     0
+    ],
+    [
+     121.175,
+     1
+    ],
+    [
+     121.3,
+     0
+    ],
+    [
+     121.383,
+     2
+    ],
+    [
+     121.55,
+     1
+    ],
+    [
+     121.633,
+     2
+    ],
+    [
+     121.675,
+     1
+    ],
+    [
+     121.842,
+     2
+    ],
+    [
+     121.925,
+     0
+    ],
+    [
+     121.967,
+     1
+    ],
+    [
+     122.008,
+     2
+    ],
+    [
+     122.05,
+     1
+    ],
+    [
+     122.175,
+     2
+    ],
+    [
+     122.342,
+     1
+    ],
+    [
+     122.425,
+     0
+    ],
+    [
+     122.467,
+     1
+    ],
+    [
+     122.508,
+     2
+    ],
+    [
+     122.592,
+     1
+    ],
+    [
+     122.675,
+     0
+    ],
+    [
+     122.717,
+     1
+    ],
+    [
+     122.758,
+     2
+    ],
+    [
+     122.883,
+     1
+    ],
+    [
+     122.967,
+     2
+    ],
+    [
+     123.008,
+     1
+    ],
+    [
+     123.133,
+     0
+    ],
+    [
+     123.883,
+     1
+    ],
+    [
+     123.967,
+     0
+    ],
+    [
+     124.092,
+     1
+    ],
+    [
+     124.133,
+     0
+    ],
+    [
+     124.258,
+     1
+    ],
+    [
+     124.342,
+     0
+    ],
+    [
+     124.383,
+     1
+    ],
+    [
+     124.55,
+     0
+    ],
+    [
+     124.633,
+     1
+    ],
+    [
+     124.8,
+     0
+    ],
+    [
+     124.883,
+     1
+    ],
+    [
+     125.008,
+     0
+    ],
+    [
+     125.092,
+     1
+    ],
+    [
+     125.133,
+     0
+    ],
+    [
+     126.217,
+     2
+    ],
+    [
+     126.258,
+     1
+    ],
+    [
+     126.342,
+     0
+    ],
+    [
+     126.383,
+     1
+    ],
+    [
+     126.55,
+     2
+    ],
+    [
+     126.633,
+     1
+    ],
+    [
+     126.675,
+     2
+    ],
+    [
+     126.758,
+     1
+    ],
+    [
+     126.8,
+     2
+    ],
+    [
+     126.842,
+     1
+    ],
+    [
+     127.008,
+     0
+    ],
+    [
+     127.05,
+     2
+    ],
+    [
+     127.133,
+     1
+    ],
+    [
+     127.175,
+     2
+    ],
+    [
+     127.3,
+     1
+    ],
+    [
+     127.383,
+     0
+    ],
+    [
+     127.467,
+     1
+    ],
+    [
+     127.55,
+     0
+    ],
+    [
+     127.967,
+     2
+    ],
+    [
+     128.092,
+     1
+    ],
+    [
+     128.133,
+     0
+    ],
+    [
+     128.217,
+     2
+    ],
+    [
+     128.258,
+     1
+    ],
+    [
+     128.3,
+     2
+    ],
+    [
+     128.383,
+     0
+    ],
+    [
+     128.425,
+     2
+    ],
+    [
+     128.508,
+     0
+    ],
+    [
+     128.55,
+     1
+    ],
+    [
+     128.675,
+     2
+    ],
+    [
+     128.717,
+     0
+    ],
+    [
+     128.758,
+     1
+    ],
+    [
+     128.925,
+     0
+    ],
+    [
+     129.008,
+     1
+    ],
+    [
+     129.092,
+     0
+    ],
+    [
+     129.342,
+     0
+    ]
+   ],
+   "amplop": [
+    0.039,
+    0.255,
+    0.114,
+    0.096,
+    0.077,
+    0.073,
+    0.202,
+    0.815,
+    0.127,
+    0.058,
+    0.057,
+    0.415,
+    0.05,
+    0.019,
+    0.008,
+    0.009,
+    0.034,
+    0.032,
+    0.033,
+    0.03,
+    0.024,
+    0.018,
+    0.016,
+    0.004,
+    0.0,
+    0.387,
+    0.31,
+    0.821,
+    0.755,
+    0.301,
+    0.036,
+    0.679,
+    0.721,
+    0.162,
+    0.02,
+    0.222,
+    0.831,
+    0.831,
+    0.604,
+    0.539,
+    0.45,
+    0.391,
+    0.258,
+    0.132,
+    0.023,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.091,
+    0.34,
+    0.535,
+    0.575,
+    0.392,
+    0.277,
+    0.159,
+    0.063,
+    0.034,
+    0.029,
+    0.024,
+    0.015,
+    0.013,
+    0.019,
+    0.012,
+    0.255,
+    0.476,
+    0.814,
+    1.0,
+    0.736,
+    0.025,
+    0.051,
+    0.424,
+    0.473,
+    0.733,
+    0.726,
+    0.672,
+    0.533,
+    0.272,
+    0.59,
+    0.311,
+    0.012,
+    0.047,
+    0.34,
+    0.179,
+    0.024,
+    0.377,
+    0.187,
+    0.028,
+    0.003,
+    0.394,
+    0.709,
+    0.916,
+    0.896,
+    0.623,
+    0.457,
+    0.381,
+    0.174,
+    0.24,
+    0.45,
+    0.43,
+    0.43,
+    0.262,
+    0.064,
+    0.015,
+    0.007,
+    0.003,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.036,
+    0.303,
+    0.316,
+    0.104,
+    0.003,
+    0.002,
+    0.676,
+    0.68,
+    0.735,
+    0.713,
+    0.585,
+    0.429,
+    0.599,
+    0.363,
+    0.223,
+    0.128,
+    0.261,
+    0.581,
+    0.463,
+    0.045,
+    0.444,
+    0.642,
+    0.131,
+    0.297,
+    0.342,
+    0.854,
+    0.604,
+    0.808,
+    0.63,
+    0.407,
+    0.23,
+    0.015,
+    0.377,
+    0.507,
+    0.813,
+    0.253,
+    0.156,
+    0.007,
+    0.104,
+    0.529,
+    0.5,
+    0.485,
+    0.4,
+    0.42,
+    0.513,
+    0.32,
+    0.227,
+    0.15,
+    0.037,
+    0.013,
+    0.008,
+    0.004,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.013,
+    0.025,
+    0.122,
+    0.154,
+    0.016,
+    0.011,
+    0.089,
+    0.217,
+    0.035,
+    0.006,
+    0.082,
+    0.253,
+    0.12,
+    0.089,
+    0.279,
+    0.181,
+    0.145,
+    0.115,
+    0.052,
+    0.043,
+    0.139,
+    0.261,
+    0.167,
+    0.128,
+    0.015,
+    0.063,
+    0.129,
+    0.121,
+    0.112,
+    0.056,
+    0.095,
+    0.119,
+    0.093,
+    0.081,
+    0.056,
+    0.028,
+    0.025,
+    0.05,
+    0.052,
+    0.021,
+    0.001,
+    0.001,
+    0.031,
+    0.01,
+    0.004,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.083,
+    0.46,
+    0.241,
+    0.263,
+    0.019,
+    0.407,
+    0.432,
+    0.35,
+    0.4,
+    0.642,
+    0.643,
+    0.14,
+    0.539,
+    0.969,
+    0.362,
+    0.636,
+    0.385,
+    0.257,
+    0.43,
+    0.296,
+    0.004,
+    0.63,
+    0.613,
+    0.449,
+    0.555,
+    0.474,
+    0.462,
+    0.339,
+    0.234,
+    0.012,
+    0.057,
+    0.181,
+    0.232,
+    0.022,
+    0.018,
+    0.011,
+    0.003,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.473,
+    0.704,
+    0.881,
+    0.167,
+    0.083,
+    0.056,
+    0.639,
+    0.442,
+    0.831,
+    0.505,
+    0.014,
+    0.758,
+    0.457,
+    0.062,
+    0.388,
+    0.104,
+    0.434,
+    0.464,
+    0.077,
+    0.366,
+    0.13,
+    0.137,
+    0.35,
+    0.282,
+    0.016,
+    0.163,
+    0.131,
+    0.047,
+    0.029,
+    0.013,
+    0.004,
+    0.001,
+    0.0
+   ]
+  }
+ ],
+ "efek": [],
+ "sfx": [
+  {
+   "t": 0.4,
+   "file": "aset/sfx/kursi.mp3",
+   "db": -9
+  },
+  {
+   "t": 24.225,
+   "file": "aset/sfx/kursi.mp3",
+   "db": -12
+  },
+  {
+   "t": 32.592,
+   "file": "aset/sfx/kasur.mp3",
+   "db": -10
+  },
+  {
+   "t": 40.708,
+   "file": "aset/sfx/angin_tipis.mp3",
+   "db": -10
+  },
+  {
+   "t": 52.092,
+   "file": "aset/sfx/lemari_derit.mp3",
+   "db": -8
+  },
+  {
+   "t": 85.258,
+   "file": "aset/sfx/ketuk_pelan.mp3",
+   "db": -4
+  },
+  {
+   "t": 86.358,
+   "file": "aset/sfx/ketuk_pelan_2.mp3",
+   "db": -4
+  },
+  {
+   "t": 112.575,
+   "file": "aset/sfx/jantung.mp3",
+   "db": -10
+  },
+  {
+   "t": 124.583,
+   "file": "aset/sfx/kertas_tarik.mp3",
+   "db": -8
+  },
+  {
+   "t": 128.2,
+   "file": "aset/sfx/kursi.mp3",
+   "db": -8
+  },
+  {
+   "t": 130.0,
+   "file": "aset/sfx/kursi.mp3",
+   "db": -9
+  }
+ ],
+ "ekspresi": [
+  {
+   "tokoh": "RAKA",
+   "t": 6.0,
+   "ekspresi": "senyum"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 9.458,
+   "ekspresi": "datar"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 22.225,
+   "ekspresi": "curiga"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 24.125,
+   "ekspresi": "curiga"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 25.925,
+   "ekspresi": "senyum"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 28.792,
+   "ekspresi": "datar"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 52.892,
+   "ekspresi": "curiga"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 58.892,
+   "ekspresi": "curiga"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 85.558,
+   "ekspresi": "kaget"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 89.05,
+   "ekspresi": "senyum"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 91.067,
+   "ekspresi": "datar"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 98.75,
+   "ekspresi": "curiga"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 103.567,
+   "ekspresi": "kaget"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 112.375,
+   "ekspresi": "takut"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 115.992,
+   "ekspresi": "senyum"
+  },
+  {
+   "tokoh": "RAKA",
+   "t": 119.792,
+   "ekspresi": "takut"
+  }
+ ],
+ "durasi": 132.0,
+ "total_frame": 3169
+}
