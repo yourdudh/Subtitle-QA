@@ -13,7 +13,8 @@ ap.add_argument("masuk", nargs="+")
 ap.add_argument("--out", required=True)
 ap.add_argument("--teks", default="@Kubo")
 ap.add_argument("--ukuran", type=float, default=0.035)
-ap.add_argument("--opasitas", type=float, default=0.45)
+ap.add_argument("--opasitas", type=float, default=0.25)
+ap.add_argument("--turun", type=float, default=0.08, help="geser ke bawah dari tengah, relatif tinggi frame")
 ap.add_argument("--font", default=os.path.join(os.path.dirname(__file__), "..", "aset", "fonts", "Inter-ExtraBold.otf"))
 A = ap.parse_args()
 os.makedirs(A.out, exist_ok=True)
@@ -24,9 +25,9 @@ for p in A.masuk:
     lap = Image.new("RGBA", im.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(lap)
     x0, y0, x1, y1 = d.textbbox((0, 0), A.teks, font=f)
-    x, y = (w - (x1 - x0)) / 2 - x0, (h - (y1 - y0)) / 2 - y0
+    x, y = (w - (x1 - x0)) / 2 - x0, (h - (y1 - y0)) / 2 - y0 + h * A.turun
     a = int(255 * A.opasitas)
-    d.text((x + 2, y + 2), A.teks, font=f, fill=(0, 0, 0, int(a * 0.6)))  # bayangan tipis supaya terbaca di latar terang
+    d.text((x + 2, y + 2), A.teks, font=f, fill=(0, 0, 0, int(a * 0.4)))  # bayangan tipis supaya terbaca di latar terang
     d.text((x, y), A.teks, font=f, fill=(255, 255, 255, a))
     hasil = Image.alpha_composite(im, lap).convert("RGB")
     tujuan = os.path.join(A.out, os.path.splitext(os.path.basename(p))[0] + ".png")
