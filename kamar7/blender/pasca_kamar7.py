@@ -128,8 +128,14 @@ bohlam = impor("sketchfab/bohlam_gantung/scene.gltf", "bohlam", (0.1, 0.0, 2.25)
 # benda di tangan: menumpang ke tangan kanan Raka (penumpang)
 kartu = impor("sketchfab/kartu_mahasiswa/scene.gltf", "kartu", (0.0, -0.03, -0.045), 0, panjang=0.086, induk="RAKA.r_tangan_ka", tengah=True)
 kartu.rotation_euler = (math.radians(70), 0, 0)  # dijepit jempol, muka kartu ke wajah
-hp = impor("sketchfab/hp/scene.gltf", "hp_raka", (0, -0.03, 0.02), 0, panjang=0.15, induk="RAKA.pegang_ka", tengah=True)
-hp.rotation_euler = (math.radians(75), 0, 0)
+hp = impor("sketchfab/hp/scene.gltf", "hp_raka", (0.0, -0.03, -0.05), 0, panjang=0.15, induk="RAKA.r_tangan_ka", tengah=True)
+hp.rotation_euler = (math.radians(75), 0, math.radians(180))  # layar menghadap Raka (dan kamera di belakangnya), lampu kilat ke kursi
+for o in hp.children_recursive:  # layar HP menyala supaya terbaca di gelap (tekstur emissive bawaan model)
+    if o.type == "MESH":
+        for m in o.data.materials:
+            for n in m.node_tree.nodes:
+                if n.type == "BSDF_PRINCIPLED" and "Emission Strength" in n.inputs:
+                    n.inputs["Emission Strength"].default_value = 6.0
 for o in list(bpy.data.objects):
     if o.name.startswith("hp") and o.parent is None and o.name != "hp_raka" and o.type != "LIGHT":
         pass  # benda hp bawaan mesin tidak dipakai di adegan ini
@@ -211,6 +217,9 @@ senter.data.spot_size = math.radians(80)
 senter.data.spot_blend = 0.95
 senter.parent = hp
 senter.location = (0, 0, 0)
+cahaya_layar = lampu("cahaya_layar_hp", "POINT", (0, 0, 0), 2.5, (0.85, 0.92, 1.0), 0.04)
+cahaya_layar.parent = hp
+cahaya_layar.location = (0, 0.04, 0)  # pendar layar ke tangan & dagu
 sasaran = bpy.data.objects.new("sasaran_senter", None)
 sc.collection.objects.link(sasaran)
 sasaran.location = (-2.05, 1.6, 0.55)  # kursi goyang
