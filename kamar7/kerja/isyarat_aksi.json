@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "t": 3.375,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 3.75,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ },
+ {
+  "t": 4.042,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4
+ }
+]

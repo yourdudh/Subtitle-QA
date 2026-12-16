@@ -74,8 +74,11 @@ if meja:
     meja.scale = (0.62, 0.75, 1.0)
 
 
+for o in [o for o in bpy.data.objects if o.name.startswith("debu")]:
+    o.hide_render = True  # bintik debu terbaca sebagai noise putih di plafon gelap
+
 # ───────────────────────── impor model ─────────────────────────
-def impor(rel, nama, loc, rot_z=0.0, tinggi=None, panjang=None, induk=None):
+def impor(rel, nama, loc, rot_z=0.0, tinggi=None, panjang=None, induk=None, tengah=False):
     path = os.path.join(ASET, rel)
     sebelum = set(bpy.data.objects)
     bpy.ops.import_scene.gltf(filepath=path)
@@ -95,7 +98,7 @@ def impor(rel, nama, loc, rot_z=0.0, tinggi=None, panjang=None, induk=None):
         s = tinggi / max(uk.z, 1e-6)
     elif panjang:
         s = panjang / max(uk.x, uk.y, uk.z, 1e-6)
-    pusat = Vector(((mn.x + mx.x) / 2, (mn.y + mx.y) / 2, mn.z))
+    pusat = Vector(((mn.x + mx.x) / 2, (mn.y + mx.y) / 2, (mn.z + mx.z) / 2 if tengah else mn.z))  # benda di tangan: titik tengah di telapak
     for o in baru:
         if o.parent is akar:
             o.location -= pusat
@@ -123,9 +126,9 @@ lilin = impor("models/candlestick_4/scene.gltf", "tempat_lilin", (-2.3, 0.08, 0.
 impor("sketchfab/pintu_tua/scene.gltf", "pintu_tua", (1.6, 2.55, 0), 0, tinggi=2.08)
 bohlam = impor("sketchfab/bohlam_gantung/scene.gltf", "bohlam", (0.1, 0.0, 2.25), 0, tinggi=0.8)
 # benda di tangan: menumpang ke tangan kanan Raka (penumpang)
-kartu = impor("sketchfab/kartu_mahasiswa/scene.gltf", "kartu", (0, -0.02, 0.0), 0, panjang=0.086, induk="RAKA.pegang_ka")
-kartu.rotation_euler = (math.radians(80), 0, 0)
-hp = impor("sketchfab/hp/scene.gltf", "hp_raka", (0, -0.02, 0.0), 0, panjang=0.15, induk="RAKA.pegang_ka")
+kartu = impor("sketchfab/kartu_mahasiswa/scene.gltf", "kartu", (0.0, -0.03, -0.045), 0, panjang=0.086, induk="RAKA.r_tangan_ka", tengah=True)
+kartu.rotation_euler = (math.radians(70), 0, 0)  # dijepit jempol, muka kartu ke wajah
+hp = impor("sketchfab/hp/scene.gltf", "hp_raka", (0, -0.03, 0.02), 0, panjang=0.15, induk="RAKA.pegang_ka", tengah=True)
 hp.rotation_euler = (math.radians(75), 0, 0)
 for o in list(bpy.data.objects):
     if o.name.startswith("hp") and o.parent is None and o.name != "hp_raka" and o.type != "LIGHT":
@@ -203,9 +206,9 @@ if not SKILL:  # Sun di arah matahari HDRI, masuk lewat jendela sebagai sorot ha
 lampu("prak_lentera", "POINT", lentera.location + Vector((0, 0, 0.17)), 25, (1.0, 0.58, 0.28), 0.03)
 lampu("prak_lilin", "POINT", lilin.location + Vector((0, 0, 0.36)), 20, (1.0, 0.55, 0.25), 0.02)
 lampu("prak_bohlam", "POINT", (0.1, 0.0, 1.55), 30, (1.0, 0.70, 0.45), 0.04)
-senter = lampu("senter_hp", "SPOT", (0, 0, 0), 180, (1.0, 0.93, 0.82), 0.01)
-senter.data.spot_size = math.radians(45)
-senter.data.spot_blend = 0.6
+senter = lampu("senter_hp", "SPOT", (0, 0, 0), 110, (1.0, 0.93, 0.82), 0.01)
+senter.data.spot_size = math.radians(80)
+senter.data.spot_blend = 0.95
 senter.parent = hp
 senter.location = (0, 0, 0)
 sasaran = bpy.data.objects.new("sasaran_senter", None)
@@ -266,7 +269,7 @@ for tid in TOKOH:
                ("fill", 135, 1.1, 0.1, 2, 0.9, (1.0, 0.85, 0.7)),    # 45 derajat sisi lain, lembut
                ("rim", 25, 0.8, 0.45, 9, 0.35, (1.0, 0.7, 0.42)))   # di belakang tokoh
         if SKILL:  # skill sudah punya rim biru per shot; tambah fill netral tipis saja supaya wajah tidak gelap
-            rig = (("fill", -45, 1.1, 0.15, 3, 0.9, (1.0, 0.97, 0.94)),)
+            rig = (("fill", -45, 1.1, 0.15, 1.2, 0.9, (1.0, 0.97, 0.94)),)
         for nama, deg, jarak, naik, watt, ukuran, warna in rig:
             pos = h + arah(deg) * -jarak if nama != "rim" else h + arah(deg) * jarak
             pos.z = h.z + naik
@@ -358,9 +361,12 @@ for ob, sid in ((kartu, "s02"), (hp, "s03")):
             for k in fc.keyframe_points:
                 k.interpolation = "CONSTANT"
 f0, f1 = sid_f["s03"]
-for f, v in ((0, 0.0), (f0, 180.0), (f1, 0.0)):
+for f, v in ((0, 0.0), (f0, 110.0), (f1, 0.0)):
     senter.data.energy = v
     senter.data.keyframe_insert("energy", frame=f)
+for fc in fcurves(senter.data.animation_data.action):
+    for k in fc.keyframe_points:
+        k.interpolation = "CONSTANT"  # nyala/mati, bukan memudar
 
 # ───────────────────────── kompositor (Blender 5: berakhir di Group Output) ─────────────────────────
 ng = None if SKILL else bpy.data.node_groups.new("warm_look", "CompositorNodeTree")
