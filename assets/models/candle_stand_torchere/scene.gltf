@@ -1,0 +1,332 @@
+{
+  "accessors": [
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 65533,
+      "max": [
+        -0.4365819990634918,
+        -0.003611000021919608,
+        0.2042050063610077
+      ],
+      "min": [
+        -0.9370089769363403,
+        -1.5466820001602173,
+        -0.28847798705101013
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 786396,
+      "componentType": 5126,
+      "count": 65533,
+      "max": [
+        0.9999849796295166,
+        0.9999967813491821,
+        0.9999504089355469
+      ],
+      "min": [
+        -0.999941349029541,
+        -0.9999995231628418,
+        -0.9999898672103882
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 65533,
+      "max": [
+        0.9999382495880127,
+        0.9999040365219116,
+        0.999976396560669,
+        1.0
+      ],
+      "min": [
+        -0.9998230934143066,
+        -0.9999990463256836,
+        -0.9998800158500671,
+        -1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 65533,
+      "max": [
+        0.849560022354126,
+        0.9992939829826355
+      ],
+      "min": [
+        0.0002519999979995191,
+        0.00025400001322850585
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5125,
+      "count": 151191,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 1572792,
+      "componentType": 5126,
+      "count": 40549,
+      "max": [
+        -0.38340699672698975,
+        -0.004511000122874975,
+        0.21873199939727783
+      ],
+      "min": [
+        -0.813103973865509,
+        -1.5487810373306274,
+        -0.216170996427536
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 2059380,
+      "componentType": 5126,
+      "count": 40549,
+      "max": [
+        0.999985933303833,
+        0.9999969005584717,
+        0.9999711513519287
+      ],
+      "min": [
+        -0.9997332692146301,
+        -0.9999955892562866,
+        -0.9999632835388184
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 1048528,
+      "componentType": 5126,
+      "count": 40549,
+      "max": [
+        0.9999876618385315,
+        0.9998254179954529,
+        0.9998732209205627,
+        1.0
+      ],
+      "min": [
+        -0.9999531507492065,
+        -0.9999985694885254,
+        -0.999932050704956,
+        -1.0
+      ],
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 524264,
+      "componentType": 5126,
+      "count": 40549,
+      "max": [
+        0.8026570081710815,
+        0.9997559785842896
+      ],
+      "min": [
+        0.00024399999529123306,
+        0.00024399999529123306
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 604764,
+      "componentType": 5125,
+      "count": 88809,
+      "type": "SCALAR"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "Cleveland Museum of Art (https://sketchfab.com/clevelandart)",
+      "license": "CC0-1.0 (http://creativecommons.org/publicdomain/zero/1.0/)",
+      "source": "https://sketchfab.com/3d-models/20182031-candle-stand-torchere-f228c7780e8749bf9755fa733c231fd5",
+      "title": "2018.203.1 Candle Stand (torchère)"
+    },
+    "generator": "Sketchfab-16.31.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 960000,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 848656,
+      "byteOffset": 960000,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 2545968,
+      "byteOffset": 1808656,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1697312,
+      "byteOffset": 4354624,
+      "byteStride": 16,
+      "name": "floatBufferViews",
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 6051936,
+      "uri": "scene.bin"
+    }
+  ],
+  "images": [
+    {
+      "uri": "textures/2018.203.1_Chippendale_Candle_Stand_Mats_baseColor.png"
+    },
+    {
+      "uri": "textures/2018.203.1_Chippendale_Candle_Stand_Mats_metallicRoughness.png"
+    },
+    {
+      "uri": "textures/2018.203.1_Chippendale_Candle_Stand_Mats_normal.png"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "2018.203.1_Chippendale_Candle_Stand_Mats",
+      "normalTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 1
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Object_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TANGENT": 2,
+            "TEXCOORD_0": 3
+          },
+          "indices": 4,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "Object_1",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 6,
+            "POSITION": 5,
+            "TANGENT": 7,
+            "TEXCOORD_0": 8
+          },
+          "indices": 9,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        0.38464775681495667,
+        -3.15983563095518e-16,
+        0.9230634570121765,
+        0.0,
+        2.7755575615628914e-16,
+        -1.0,
+        -5.551115123125783e-16,
+        0.0,
+        0.9230634570121765,
+        4.739870178160814e-16,
+        -0.38464775681495667,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2,
+        3
+      ],
+      "name": "2018.203.1 Chippendale Candle Stand.obj.cleaner.materialmerger.gles"
+    },
+    {
+      "mesh": 0,
+      "name": "Object_2"
+    },
+    {
+      "mesh": 1,
+      "name": "Object_3"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    },
+    {
+      "sampler": 0,
+      "source": 1
+    },
+    {
+      "sampler": 0,
+      "source": 2
+    }
+  ]
+}

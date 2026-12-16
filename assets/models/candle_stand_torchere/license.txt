@@ -1,0 +1,8 @@
+Model Information:
+* title:	2018.203.1 Candle Stand (torchère)
+* source:	https://sketchfab.com/3d-models/20182031-candle-stand-torchere-f228c7780e8749bf9755fa733c231fd5
+* author:	Cleveland Museum of Art (https://sketchfab.com/clevelandart)
+
+Model License:
+* license type:	CC0-1.0 (http://creativecommons.org/publicdomain/zero/1.0/)
+* requirements:	Credit is not mandatory. Commercial use is allowed.
