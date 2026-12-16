@@ -184,8 +184,66 @@ def kartu_raka():
 
 
 kartu = kartu_raka()
-kunci = impor("sketchfab/kunci_tua/scene.gltf", "kunci", (0.0, -0.03, -0.05), 0, panjang=0.075, induk="RAKA.r_tangan_ka", tengah=True)
+kunci = impor("sketchfab/kunci_tua/scene.gltf", "kunci", (0.0, -0.03, -0.05), 0, panjang=0.1, induk="RAKA.r_tangan_ka", tengah=True)
 kunci.rotation_euler = (math.radians(75), 0, math.radians(90))
+
+
+def gantungan_kayu(kunci):
+    """Gantungan kunci dari kayu (tulisan kecil "Raka. Kamar 7. 1986 / 2026"), tergantung dari ujung gagang kunci.
+    Ujung gagang (bagian lebar) ada di -X lokal kunci; ukuran ditulis dalam meter dunia lalu dibagi skala kunci."""
+    import bmesh
+    bpy.context.view_layer.update()
+    s = kunci.matrix_world.to_scale()[0] or 1.0
+    tekstur = TL.get("kamar7", {}).get("gantungan_tekstur", "gantungan_kayu.png")  # Part 1: versi kabur (belum terbaca)
+    img = bpy.data.images.load(os.path.join(os.path.dirname(os.path.abspath(A.timeline)), "..", "aset", "properti", tekstur))
+    m = bpy.data.materials.new("gantungan_kayu"); m.use_nodes = True
+    nt = m.node_tree; b = nt.nodes["Principled BSDF"]
+    tx = nt.nodes.new("ShaderNodeTexImage"); tx.image = img
+    nt.links.new(tx.outputs["Color"], b.inputs["Base Color"]); b.inputs["Roughness"].default_value = 0.65
+    nt.links.new(tx.outputs["Color"], b.inputs["Emission Color"]); b.inputs["Emission Strength"].default_value = 0.25
+    ml = bpy.data.materials.new("cincin_kunci"); ml.use_nodes = True
+    pl = ml.node_tree.nodes["Principled BSDF"]
+    pl.inputs["Base Color"].default_value = (0.55, 0.5, 0.42, 1); pl.inputs["Metallic"].default_value = 1.0; pl.inputs["Roughness"].default_value = 0.4
+    me = bpy.data.meshes.new("gantungan_badan"); bm = bmesh.new()
+    bmesh.ops.create_cube(bm, size=1.0)
+    uv = bm.loops.layers.uv.new()
+    for f in bm.faces:
+        cermin = f.normal.z < -0.5  # sisi belakang dicerminkan supaya tulisan tidak terbalik dari dua sisi
+        for l in f.loops:
+            l[uv].uv = ((0.5 - l.vert.co.x) if cermin else (l.vert.co.x + 0.5), l.vert.co.y + 0.5)
+    bm.to_mesh(me); bm.free(); me.materials.append(m)
+    ujung = -0.077  # ujung gagang kunci, lokal
+    # poros di cincin; sumbu +X poros selalu menunjuk ke bawah (damped track ke titik jauh di bawah) -> gantungan menjuntai
+    poros = bpy.data.objects.new("gantungan_poros", None); sc.collection.objects.link(poros)
+    poros.parent = kunci; poros.location = (ujung - 0.006 / s, 0, 0)
+    bawah = bpy.data.objects.new("gantungan_arah_bawah", None); sc.collection.objects.link(bawah)
+    bawah.location = (0, 0, -1000)
+    ct = poros.constraints.new("DAMPED_TRACK"); ct.target = bawah; ct.track_axis = "TRACK_X"
+    ob = bpy.data.objects.new("gantungan_kayu", me); sc.collection.objects.link(ob)
+    ob.parent = poros
+    panjang, lebar, tebal = 0.05, 0.024, 0.005
+    ob.scale = (panjang / s, lebar / s, tebal / s)
+    ob.location = ((0.006 + panjang / 2) / s, 0, 0)
+    ob.rotation_euler = (0, 0, math.radians(180))  # lubang gantungan (kanan gambar) di ujung atas dekat cincin
+    # cincin kecil (torus) di poros: menyambung gagang kunci dengan lubang gantungan
+    me2 = bpy.data.meshes.new("cincin_kunci"); bm = bmesh.new()
+    R, r, nU, nV = 0.5, 0.12, 16, 6
+    grid = [[bm.verts.new(((R + r * math.cos(v * 2 * math.pi / nV)) * math.cos(u * 2 * math.pi / nU),
+                           (R + r * math.cos(v * 2 * math.pi / nV)) * math.sin(u * 2 * math.pi / nU),
+                           r * math.sin(v * 2 * math.pi / nV))) for v in range(nV)] for u in range(nU)]
+    for u in range(nU):
+        for v in range(nV):
+            bm.faces.new((grid[u][v], grid[(u + 1) % nU][v], grid[(u + 1) % nU][(v + 1) % nV], grid[u][(v + 1) % nV]))
+    bm.to_mesh(me2); bm.free(); me2.materials.append(ml)
+    c = bpy.data.objects.new("cincin_kunci", me2); sc.collection.objects.link(c)
+    c.parent = poros
+    c.rotation_euler = (math.radians(90), 0, 0)
+    c.scale = (0.012 / s, 0.012 / s, 0.012 / s)
+    c.location = (0.002 / s, 0, 0)
+    log(f"gantungan kayu {panjang * 100:.0f}x{lebar * 100:.1f} cm di kunci (skala kunci {s:.3f})")
+
+
+gantungan_kayu(kunci)
 
 # tahi lalat di dagu kiri Raka (sama dengan foto di kartu 1986)
 def tahi_lalat():

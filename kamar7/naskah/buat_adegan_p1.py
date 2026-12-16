@@ -98,8 +98,8 @@ shot("s11", kam([2.4, 2.1, 1.75], "RAKA", 20, lacak="RAKA"), 4.4,
      aksi=[A("jalan", 0.0, ke=DEPAN_RANJANG), A("duduk", 3.2, di=DUDUK_RANJANG, hadap=[1.6, 2.5], durasi=0.9)],
      eks=[E(0.0, "datar")], sfx=[{"t": 3.8, "file": "aset/sfx/kasur.mp3", "db": -10}])
 shot("s12", kam([1.5, 1.15, 1.25], [1.65, -0.05, 1.08], 28), 3.0,
-     aksi=[A("telepon", 0.3, tangan="ka", lihat=True, durasi=0.5, tahan=6.2, tangan_di=[0.12, -0.34, 1.02], lewat_shot=True)])
-shot("s13", kam([1.52, 0.55, 1.3], [1.72, 0.26, 1.02], 45, akhir=[1.56, 0.5, 1.26]), 3.5)
+     aksi=[A("telepon", 0.3, tangan="ka", lihat=True, durasi=0.5, tahan=6.2, tangan_di=[0.12, -0.34, 1.22], lewat_shot=True)])
+shot("s13", kam([1.67, 0.62, 1.16], [1.68, 0.32, 1.115], 55, akhir=[1.672, 0.55, 1.14]), 3.5)
 shot("s14", kam([-1.2, 1.75, 1.55], [1.6, -0.08, 1.0], 22),
      dialog=[N("d04", naskah["d04"], t=-10.1)],
      aksi=[A("toleh", 1.3, ke=[-2.7, 1.2], durasi=0.7)],
@@ -185,6 +185,7 @@ adegan = {
     "benda": [], "shot": S,
     "musik": {"file": "kerja/musik/backsound.mp3"},
     "kamar7": {
+        "gantungan_tekstur": "gantungan_kayu_kabur.png",
         "tampil": {
             "hp": [[["s09", 0.0], ["s09", 2.3]], [["s26", 0.3], ["s26", 5.4]]],
             "kunci": [[["s12", 0.3], ["s14", 0.6]]],

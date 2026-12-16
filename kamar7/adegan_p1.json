@@ -552,7 +552,7 @@
      "tangan_di": [
       0.12,
       -0.34,
-      1.02
+      1.22
      ],
      "lewat_shot": true
     }
@@ -563,22 +563,22 @@
    "kamera": {
     "jenis": "manual",
     "posisi": [
-     1.52,
-     0.55,
-     1.3
+     1.67,
+     0.62,
+     1.16
     ],
     "target": [
-     1.72,
-     0.26,
-     1.02
+     1.68,
+     0.32,
+     1.115
     ],
-    "lensa": 45,
+    "lensa": 55,
     "goyang": 0.4,
     "bebas_halangan": false,
     "posisi_akhir": [
-     1.56,
-     0.5,
-     1.26
+     1.672,
+     0.55,
+     1.14
     ]
    },
    "durasi": 3.5
@@ -1541,6 +1541,7 @@
   "file": "kerja/musik/backsound.mp3"
  },
  "kamar7": {
+  "gantungan_tekstur": "gantungan_kayu_kabur.png",
   "tampil": {
    "hp": [
     [
