@@ -26,6 +26,12 @@ ap.add_argument("--mesin", default="eevee")
 ap.add_argument("--pratinjau", action="store_true")
 ap.add_argument("--simpan", default="")
 ap.add_argument("--cahaya", default="skill", choices=["skill", "hangat"])
+ap.add_argument("--persen", type=int, default=100)
+ap.add_argument("--sampel", type=int, default=16)
+ap.add_argument("--animasi", default="", help="mulai-akhir, render semua frame yang belum ada")
+ap.add_argument("--tanpa-rt", action="store_true")
+ap.add_argument("--tanpa-blur", action="store_true")
+ap.add_argument("--vol-tile", default="8")
 A = ap.parse_args(argv)
 ASET = os.path.abspath(A.aset)
 
@@ -123,7 +129,7 @@ impor(f"{PH}/GothicCabinet_01/GothicCabinet_01_1k.gltf", "lemari", (-0.1, 2.6, 0
 lentera = impor(f"{PH}/Lantern_01/Lantern_01_1k.gltf", "lentera", (-2.3, 0.6, 0.745), 20, tinggi=0.32)
 lilin = impor("models/candlestick_4/scene.gltf", "tempat_lilin", (-2.3, 0.08, 0.745), 0, tinggi=0.34)
 # Sketchfab CC-BY
-impor("sketchfab/pintu_tua/scene.gltf", "pintu_tua", (1.6, 2.55, 0), 0, tinggi=2.08)
+# pintu: dibuat di bawah (setelah bahan kayu ada), tertutup dan rata di dinding belakang
 bohlam = impor("sketchfab/bohlam_gantung/scene.gltf", "bohlam", (0.1, 0.0, 2.25), 0, tinggi=0.8)
 # benda di tangan: menumpang ke tangan kanan Raka (penumpang)
 kartu = impor("sketchfab/kartu_mahasiswa/scene.gltf", "kartu", (0.0, -0.03, -0.045), 0, panjang=0.086, induk="RAKA.r_tangan_ka", tengah=True)
@@ -170,6 +176,48 @@ for o in bpy.data.objects:
     elif o.name.startswith("ruang_dinding"):
         o.data.materials.clear(); o.data.materials.append(dinding)
 
+
+# ───────────────────────── pintu kamar 7: kusen + daun + gagang, rata dinding belakang ─────────────────────────
+def kotak(nama, pusat, ukuran, bahan):
+    me = bpy.data.meshes.new(nama)
+    import bmesh
+    bm = bmesh.new(); bmesh.ops.create_cube(bm, size=1.0); bm.to_mesh(me); bm.free()
+    ob = bpy.data.objects.new(nama, me); sc.collection.objects.link(ob)
+    ob.location = pusat; ob.scale = ukuran
+    me.materials.append(bahan)
+    return ob
+
+kayu_pintu = lantai.copy(); kayu_pintu.name = "ph_kayu_pintu"
+nt = kayu_pintu.node_tree
+bsdf = [n for n in nt.nodes if n.type == "BSDF_PRINCIPLED"][0]
+lk = [l for l in nt.links if l.to_socket == bsdf.inputs["Base Color"]]
+if lk:
+    gelap = nt.nodes.new("ShaderNodeMix"); gelap.data_type = "RGBA"; gelap.blend_type = "MULTIPLY"
+    gelap.inputs[0].default_value = 1.0
+    gelap.inputs[7].default_value = (0.78, 0.62, 0.5, 1)
+    nt.links.new(lk[0].from_socket, gelap.inputs[6]); nt.links.new(gelap.outputs[2], bsdf.inputs["Base Color"])
+logam = bpy.data.materials.new("logam_gagang"); logam.use_nodes = True
+lb = logam.node_tree.nodes["Principled BSDF"]
+lb.inputs["Base Color"].default_value = (0.32, 0.26, 0.17, 1); lb.inputs["Metallic"].default_value = 1.0; lb.inputs["Roughness"].default_value = 0.38
+gelap_m = bpy.data.materials.new("celah_gelap"); gelap_m.use_nodes = True
+gelap_m.node_tree.nodes["Principled BSDF"].inputs["Base Color"].default_value = (0.01, 0.01, 0.01, 1)
+
+PX, DY = 1.6, 2.75            # tengah pintu, muka dalam dinding belakang
+LB, TG = 0.86, 2.02           # lebar & tinggi daun
+kotak("pintu_celah", (PX, DY + 0.01, TG / 2 + 0.005), (LB + 0.02, 0.02, TG + 0.01), gelap_m)
+daun = kotak("pintu_daun", (PX, DY - 0.012, TG / 2 + 0.008), (LB, 0.045, TG), kayu_pintu)
+for nm, x in (("pintu_kusen_ki", PX - LB / 2 - 0.045), ("pintu_kusen_ka", PX + LB / 2 + 0.045)):
+    kotak(nm, (x, DY - 0.03, 1.06), (0.09, 0.07, 2.12), kayu_pintu)
+kotak("pintu_kusen_atas", (PX, DY - 0.03, TG + 0.06), (LB + 0.18, 0.07, 0.1), kayu_pintu)
+for i, z in enumerate((0.42, 1.0, 1.58)):            # panel timbul tipis supaya daun tidak polos
+    kotak(f"pintu_panel_{i}", (PX, DY - 0.037, z + 0.12), (LB - 0.22, 0.008, 0.46), kayu_pintu)
+GX, GZ = PX + LB / 2 - 0.09, 1.0                      # gagang di sisi kanan (dari dalam kamar)
+kotak("pintu_roset", (GX, DY - 0.04, GZ), (0.05, 0.012, 0.16), logam)
+bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=0.012, depth=0.06, location=(GX, DY - 0.07, GZ), rotation=(math.pi / 2, 0, 0))
+leher = bpy.context.active_object; leher.name = "pintu_gagang_leher"; leher.data.materials.append(logam)
+gagang = kotak("pintu_gagang", (GX - 0.055, DY - 0.1, GZ), (0.13, 0.022, 0.022), logam)
+log("pintu: daun tertutup + kusen + gagang di", (round(GX, 2), round(DY - 0.1, 2), GZ))
+
 # ───────────────────────── warm look ─────────────────────────
 w = bpy.data.worlds.new("puresky") if not SKILL else None
 if w:
@@ -212,6 +260,9 @@ if not SKILL:  # Sun di arah matahari HDRI, masuk lewat jendela sebagai sorot ha
 lampu("prak_lentera", "POINT", lentera.location + Vector((0, 0, 0.17)), 25, (1.0, 0.58, 0.28), 0.03)
 lampu("prak_lilin", "POINT", lilin.location + Vector((0, 0, 0.36)), 20, (1.0, 0.55, 0.25), 0.02)
 lampu("prak_bohlam", "POINT", (0.1, 0.0, 1.55), 30, (1.0, 0.70, 0.45), 0.04)
+# sapuan cahaya bulan redup ke pintu supaya daun, kusen & gagang terbaca di pojok gelap
+_lp = lampu("isi_pintu", "AREA", (0.85, 1.75, 2.7), 22, (0.62, 0.74, 1.0), 0.9)
+_lp.rotation_euler = (Vector((1.75, 2.75, 1.0)) - _lp.location).to_track_quat("-Z", "Y").to_euler()
 senter = lampu("senter_hp", "SPOT", (0, 0, 0), 110, (1.0, 0.93, 0.82), 0.01)
 senter.data.spot_size = math.radians(80)
 senter.data.spot_blend = 0.95
@@ -421,15 +472,19 @@ if eevee:
         r.resolution_percentage = 25; e.taa_render_samples = 2; e.use_raytracing = False; r.use_motion_blur = False
         e.volumetric_tile_size = "4"
     else:
-        r.resolution_percentage = 100; e.taa_render_samples = 16; e.use_raytracing = True
-        r.use_motion_blur = True; r.motion_blur_position = "START"
-        e.volumetric_tile_size = "8"; e.volumetric_samples = 64
+        r.resolution_percentage = A.persen; e.taa_render_samples = A.sampel; e.use_raytracing = not A.tanpa_rt
+        r.use_motion_blur = not A.tanpa_blur; r.motion_blur_position = "START"
+        e.volumetric_tile_size = A.vol_tile; e.volumetric_samples = 64 if A.vol_tile == "8" else 32
 else:
     r.engine = "CYCLES"
     sc.cycles.samples = 16 if A.pratinjau else 64
     sc.cycles.use_denoising = True
     r.resolution_percentage = 25 if A.pratinjau else 100
     r.use_motion_blur = not A.pratinjau; r.motion_blur_position = "START"
+# bayangan cuma untuk lampu yang membentuk ruang (bulan, isi ruang, praktis, senter); fill/rim tokoh & layar HP tanpa bayangan
+for o in sc.objects:
+    if o.type == "LIGHT" and o.name.startswith(("cahaya_layar", "rimb_", "fill_")):
+        o.data.use_shadow = False
 r.image_settings.file_format = "PNG"
 r.use_overwrite = False
 r.use_placeholder = True
@@ -450,3 +505,13 @@ for f in [int(x) for x in A.still.split(",") if x.strip()]:
         os.remove(r.filepath)
     bpy.ops.render.render(write_still=True)
     log("still", r.filepath)
+
+if A.animasi:
+    a, b = [int(x) for x in A.animasi.split("-")]
+    sc.frame_start, sc.frame_end = a, b
+    r.filepath = os.path.abspath(os.path.join(A.out, "f_"))
+    r.use_overwrite = False; r.use_placeholder = True
+    import time
+    t0 = time.time()
+    bpy.ops.render.render(animation=True)
+    log(f"animasi {a}-{b} selesai {time.time()-t0:.0f} dtk")

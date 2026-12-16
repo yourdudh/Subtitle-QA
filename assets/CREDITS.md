@@ -26,14 +26,14 @@ Lisensi: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/
 
 | Aset (folder) | Judul asli | Pembuat | Sumber |
 |---|---|---|---|
-| `sketchfab/pintu_tua` | Old Door | Game Ready Art (https://sketchfab.com/jesperbj) | https://sketchfab.com/3d-models/old-door-f2f77bd326c9486eaee65b87e84e9be9 |
+| `sketchfab/pintu_tua` | Old Door (diunduh, tidak dipakai di video Kamar 7: diganti pintu buatan sendiri) | Game Ready Art (https://sketchfab.com/jesperbj) | https://sketchfab.com/3d-models/old-door-f2f77bd326c9486eaee65b87e84e9be9 |
 | `sketchfab/bohlam_gantung` | Hanging Bulb Light | zelmore402 (https://sketchfab.com/zelmore402) | https://sketchfab.com/3d-models/hanging-bulb-light-6472a85d29e146218c8260b727985a81 |
 | `sketchfab/hp` | Smartphone | Rafael Benites de Souza (https://sketchfab.com/rafaelbell) | https://sketchfab.com/3d-models/smartphone-03c75adf5d9a426a9435d20cc76090be |
 | `sketchfab/kartu_mahasiswa` | Student Pass Low-poly ID-card | Laryok_k (https://sketchfab.com/21irapak12) | https://sketchfab.com/3d-models/student-pass-low-poly-id-card-64ff22d08c80473083aa40e8816467a2 |
 | `sketchfab/kunci_tua` | Old Key | TheFalkonett (https://sketchfab.com/TheFalkonett) | https://sketchfab.com/3d-models/old-key-d846b203f4754ee3825e8c4c76d21b21 |
 
 Teks kredit siap tempel (deskripsi video):
-"Old Door" by Game Ready Art, "Hanging Bulb Light" by zelmore402, "Smartphone" by Rafael Benites de Souza, "Student Pass Low-poly ID-card" by Laryok_k, "Old Key" by TheFalkonett — Sketchfab, CC BY 4.0. Furniture, textures & HDRI: Poly Haven (CC0).
+"Hanging Bulb Light" by zelmore402, "Smartphone" by Rafael Benites de Souza, "Student Pass Low-poly ID-card" by Laryok_k, "Old Key" by TheFalkonett — Sketchfab, CC BY 4.0. Furniture, textures & HDRI: Poly Haven (CC0).
 
 ## HDRI tambahan (Poly Haven, CC0)
 | kloppenheim_02_puresky | hdris | https://polyhaven.com/a/kloppenheim_02_puresky | CC0 |
