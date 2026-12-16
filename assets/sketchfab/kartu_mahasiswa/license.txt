@@ -1,0 +1,11 @@
+Model Information:
+* title:	Student Pass Low-poly ID-card
+* source:	https://sketchfab.com/3d-models/student-pass-low-poly-id-card-64ff22d08c80473083aa40e8816467a2
+* author:	Laryok_k (https://sketchfab.com/21irapak12)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Student Pass Low-poly ID-card" (https://sketchfab.com/3d-models/student-pass-low-poly-id-card-64ff22d08c80473083aa40e8816467a2) by Laryok_k (https://sketchfab.com/21irapak12) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

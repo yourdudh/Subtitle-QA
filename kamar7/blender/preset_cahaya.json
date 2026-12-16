@@ -1,0 +1,16 @@
+{
+ "_catatan": "Semua nama suasana (lama, Indonesia, Inggris) -> salah satu dari 6 preset cahaya horor di blender/cahaya_horor.py. Dibaca bangun.py dan alat/rakit_video.py.",
+ "alias": {
+  "pagi": "EARLY_MORNING", "pagi_awal": "EARLY_MORNING", "subuh": "EARLY_MORNING", "early_morning": "EARLY_MORNING", "morning": "EARLY_MORNING",
+  "siang": "MIDDAY", "midday": "MIDDAY", "noon": "MIDDAY",
+  "sore": "SUNSET", "senja": "SUNSET", "senja_emas": "SUNSET", "golden": "SUNSET", "golden_hour": "SUNSET", "sunset": "SUNSET", "late_afternoon": "SUNSET",
+  "malam": "NIGHT", "night": "NIGHT", "malam_noir": "NIGHT", "noir_hangat": "NIGHT", "bulan_biru": "NIGHT", "dingin_teal": "NIGHT",
+  "merah_tegang": "NIGHT", "horor": "NIGHT", "seram": "NIGHT", "kosong": "NIGHT", "ring_hangat": "NIGHT", "desa_malam": "NIGHT",
+  "senja_biru": "NIGHT", "blue_hour": "NIGHT",
+  "hujan": "RAINY", "gerimis": "RAINY", "jalan_hujan": "RAINY", "mendung": "RAINY", "rainy": "RAINY", "rain": "RAINY",
+  "kabut": "VOLUMETRIC_FOG", "berkabut": "VOLUMETRIC_FOG", "fog": "VOLUMETRIC_FOG", "heavy_fog": "VOLUMETRIC_FOG", "volumetric_fog": "VOLUMETRIC_FOG"
+ },
+ "tanpa_hujan": ["mendung"],
+ "bawaan": "NIGHT",
+ "grade": {"EARLY_MORNING": "pagi_lembut", "MIDDAY": "netral", "SUNSET": "emas", "NIGHT": "true_crime", "RAINY": "dingin", "VOLUMETRIC_FOG": "netral"}
+}

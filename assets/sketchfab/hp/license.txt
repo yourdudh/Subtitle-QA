@@ -1,0 +1,11 @@
+Model Information:
+* title:	Smartphone
+* source:	https://sketchfab.com/3d-models/smartphone-03c75adf5d9a426a9435d20cc76090be
+* author:	Rafael Benites de Souza (https://sketchfab.com/rafaelbell)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Smartphone" (https://sketchfab.com/3d-models/smartphone-03c75adf5d9a426a9435d20cc76090be) by Rafael Benites de Souza (https://sketchfab.com/rafaelbell) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

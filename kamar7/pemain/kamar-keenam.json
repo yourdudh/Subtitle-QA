@@ -1,0 +1,484 @@
+{
+ "nama_seri": "Kamar Keenam",
+ "catatan": "Pemain siap pakai seri Kamar Keenam (Low Poly Horror). Pakai lewat \"pemain\": \"kamar-keenam\" di adegan.json lalu tulis tokoh cukup dengan id + posisi/hadap/pose. Suara: ElevenLabs model eleven_v4, Bahasa Indonesia; NARATOR = suara Raka.",
+ "tokoh": {
+  "RAKA": {
+   "id": "RAKA",
+   "nama": "Raka",
+   "rig": "r6",
+   "kulit": "#D9B9A3",
+   "rambut": "emo",
+   "warna_rambut": "#100C0D",
+   "rambut_opsi": {
+    "poni": 1.15,
+    "volume": 1.1
+   },
+   "remaja": {
+    "atasan": {
+     "jenis": "hoodie",
+     "warna": "#18171A",
+     "logo": {
+      "jenis": "sigil",
+      "warna": "#BFC2C6"
+     }
+    },
+    "bawahan": {
+     "jenis": "kargo",
+     "warna": "#1B1A1D",
+     "rantai": true
+    },
+    "sepatu": {
+     "warna": "#141416",
+     "sol": "#ECEAE4"
+    }
+   },
+   "warna_sub": "#FFFFFF",
+   "pose_duduk": {
+    "lengan_atas_ka": {
+     "maju": 40,
+     "buka": -6
+    },
+    "lengan_bawah_ka": {
+     "tekuk": 70,
+     "putar": 25
+    },
+    "lengan_atas_ki": {
+     "maju": 36,
+     "buka": -4
+    },
+    "lengan_bawah_ki": {
+     "tekuk": 76,
+     "putar": 25
+    },
+    "kaki_atas_ka": {
+     "maju": 80,
+     "buka": 12
+    },
+    "kaki_atas_ki": {
+     "maju": 82,
+     "buka": 14
+    },
+    "kaki_bawah_ka": {
+     "tekuk": 92
+    },
+    "kaki_bawah_ki": {
+     "tekuk": 80
+    }
+   },
+   "gaya_duduk": {
+    "dada": {
+     "bungkuk": 30
+    },
+    "kepala": {
+     "angguk": -12
+    }
+   },
+   "suara": {
+    "voice_id": "labmySxst4IWfi3FJuBj",
+    "nama": "Angkasa",
+    "model": "eleven_v4",
+    "bahasa": "id"
+   },
+   "catatan": "Tokoh utama & narator (orang pertama, 'gue'). Hoodie hitam sigil perak, kargo hitam berantai, rambut emo berantakan. Pendiam, penasaran, berani mengejar. Duduk membungkuk, siku di lutut, tangan bertaut. Postur duduk bungkuk 30 (v2) supaya rambut emo tidak kena rel kasur atas."
+  },
+  "DIMAS": {
+   "id": "DIMAS",
+   "nama": "Dimas",
+   "rig": "r6",
+   "kulit": "#D9B9A3",
+   "rambut": "emo",
+   "warna_rambut": "#100C0D",
+   "rambut_opsi": {
+    "poni": 0.95,
+    "lenting": 1.25
+   },
+   "remaja": {
+    "atasan": {
+     "jenis": "kaus",
+     "lengan": "pendek",
+     "warna": "#151517",
+     "logo": {
+      "jenis": "logo_band",
+      "warna": "#CFCFCB"
+     }
+    },
+    "bawahan": {
+     "jenis": "kargo",
+     "warna": "#6F6E6B"
+    },
+    "sepatu": {
+     "warna": "#141416",
+     "sol": "#ECEAE4"
+    }
+   },
+   "warna_sub": "#FFE14D",
+   "pose_duduk": {
+    "lengan_atas_ka": {
+     "maju": 48,
+     "buka": 14
+    },
+    "lengan_bawah_ka": {
+     "tekuk": 38,
+     "putar": 10
+    },
+    "lengan_atas_ki": {
+     "maju": 14,
+     "buka": 16
+    },
+    "lengan_bawah_ki": {
+     "tekuk": 46
+    },
+    "kaki_atas_ka": {
+     "maju": 80,
+     "buka": 16
+    },
+    "kaki_atas_ki": {
+     "maju": 86,
+     "buka": 10,
+     "putar": 8
+    },
+    "kaki_bawah_ka": {
+     "tekuk": 70
+    },
+    "kaki_bawah_ki": {
+     "tekuk": 92
+    }
+   },
+   "gaya_duduk": {
+    "dada": {
+     "bungkuk": -9,
+     "putar": 10,
+     "miring": 4
+    },
+    "kepala": {
+     "miring": -7
+    }
+   },
+   "suara": {
+    "voice_id": "IrYd4UHXbHwNdmPDOwLF",
+    "nama": "Hary",
+    "model": "eleven_v4",
+    "bahasa": "id"
+   },
+   "catatan": "Jahil & sombong, jago kartu. Kaus hitam bersablon tulisan runcing, kargo abu. Duduk santai bersandar, satu tangan di meja, kaki terbuka, kepala miring."
+  },
+  "FAREL": {
+   "id": "FAREL",
+   "nama": "Farel",
+   "rig": "r6",
+   "kulit": "#D9B9A3",
+   "rambut": "emo",
+   "warna_rambut": "#100C0D",
+   "rambut_opsi": {
+    "poni": 0.9,
+    "lenting": 1.4
+   },
+   "remaja": {
+    "atasan": {
+     "jenis": "kaus",
+     "lengan": "pendek",
+     "warna": "#3A393B",
+     "logo": {
+      "jenis": "bintang",
+      "ukuran": 0.025,
+      "x": 0.07,
+      "z": 0.37,
+      "warna": "#D6D6D2"
+     },
+     "kalung": true
+    },
+    "bawahan": {
+     "jenis": "kargo",
+     "warna": "#19191C"
+    },
+    "sepatu": {
+     "warna": "#1A1A1C",
+     "sol": "#D8D6D0"
+    }
+   },
+   "warna_sub": "#7FD4FF",
+   "pose_duduk": {
+    "lengan_atas_ka": {
+     "maju": 58,
+     "buka": -4
+    },
+    "lengan_bawah_ka": {
+     "tekuk": 40,
+     "putar": -15
+    },
+    "lengan_atas_ki": {
+     "maju": 62,
+     "buka": -2
+    },
+    "lengan_bawah_ki": {
+     "tekuk": 34,
+     "putar": -10
+    },
+    "kaki_atas_ka": {
+     "maju": 88,
+     "buka": -3
+    },
+    "kaki_atas_ki": {
+     "maju": 84,
+     "buka": 5
+    },
+    "kaki_bawah_ka": {
+     "tekuk": 100
+    },
+    "kaki_bawah_ki": {
+     "tekuk": 80
+    }
+   },
+   "gaya_duduk": {
+    "dada": {
+     "bungkuk": 14
+    },
+    "kepala": {
+     "angguk": -8
+    }
+   },
+   "suara": {
+    "voice_id": "kUref9v5w8THFTYYPwQI",
+    "nama": "Andrilogy",
+    "model": "eleven_v4",
+    "bahasa": "id"
+   },
+   "catatan": "Gampang emosi, kalah terus. Kaus abu tua bintang kecil, kalung, kargo hitam. Duduk tegang membungkuk, kedua siku di meja, lutut rapat."
+  },
+  "NAYA": {
+   "id": "NAYA",
+   "nama": "Naya",
+   "rig": "r6",
+   "kulit": "#D9B9A3",
+   "rambut": "emo_panjang",
+   "warna_rambut": "#110D0E",
+   "tinggi": 0.95,
+   "remaja": {
+    "cewek": true,
+    "atasan": {
+     "jenis": "sweter_bahu",
+     "warna": "#CDC3B2"
+    },
+    "bawahan": {
+     "jenis": "rok",
+     "warna": "#141416",
+     "panjang": -0.19
+    },
+    "kaus_kaki": "#E6E2DA",
+    "sepatu": {
+     "warna": "#E2DFD9",
+     "sol": "#F2F0EC"
+    },
+    "lapisan": [
+     {
+      "jenis": "jepit_bunga",
+      "x": 0.17,
+      "z": 0.37
+     }
+    ]
+   },
+   "warna_sub": "#FFB8D8",
+   "pose_duduk": {
+    "lengan_atas_ka": {
+     "maju": -38,
+     "buka": 14
+    },
+    "lengan_bawah_ka": {
+     "tekuk": 8
+    },
+    "lengan_atas_ki": {
+     "maju": -30,
+     "buka": 10
+    },
+    "lengan_bawah_ki": {
+     "tekuk": 14
+    },
+    "kaki_atas_ka": {
+     "maju": 80,
+     "buka": -4
+    },
+    "kaki_atas_ki": {
+     "maju": 74,
+     "buka": -6
+    },
+    "kaki_bawah_ka": {
+     "tekuk": 72
+    },
+    "kaki_bawah_ki": {
+     "tekuk": 98
+    }
+   },
+   "gaya_duduk": {
+    "dada": {
+     "bungkuk": -10,
+     "miring": -5,
+     "putar": -8
+    },
+    "kepala": {
+     "miring": 9
+    }
+   },
+   "suara": {
+    "voice_id": "3898r1JhTmqYG9mPYaYr",
+    "nama": "Ayu",
+    "model": "eleven_v4",
+    "bahasa": "id"
+   },
+   "catatan": "Cuek, ngantuk, galak kalau berisik. Sweter rajut krem bahu terbuka, rok lipit hitam, penghangat kaki putih, jepit bunga. Duduk malas di kasur atas, tangan bertumpu ke belakang, kaki menjuntai."
+  },
+  "SISKA": {
+   "id": "SISKA",
+   "nama": "Siska",
+   "rig": "r6",
+   "kulit": "#D9B9A3",
+   "rambut": "emo_lurus",
+   "warna_rambut": "#100C0D",
+   "tinggi": 0.94,
+   "remaja": {
+    "cewek": true,
+    "atasan": {
+     "jenis": "sweter_bahu",
+     "warna": "#17171A",
+     "kerah_putih": true,
+     "logo": {
+      "jenis": "bintang",
+      "ukuran": 0.03,
+      "x": -0.06,
+      "z": 0.27,
+      "warna": "#D8D8D4"
+     }
+    },
+    "bawahan": {
+     "jenis": "rok",
+     "warna": "#1C1C20",
+     "warna2": "#4C4C52",
+     "panjang": -0.19,
+     "sabuk": true,
+     "rantai": true
+    },
+    "kaus_kaki": "#141416",
+    "sepatu": {
+     "warna": "#141416",
+     "sol": "#2A2A2C"
+    },
+    "lapisan": [
+     "kacamata",
+     {
+      "jenis": "jepit_bintang",
+      "x": 0.14,
+      "z": 0.4
+     }
+    ]
+   },
+   "warna_sub": "#C9A7FF",
+   "pose_duduk": {
+    "lengan_atas_ka": {
+     "maju": 16,
+     "buka": -6
+    },
+    "lengan_bawah_ka": {
+     "tekuk": 62,
+     "putar": 20
+    },
+    "lengan_atas_ki": {
+     "maju": 16,
+     "buka": -6
+    },
+    "lengan_bawah_ki": {
+     "tekuk": 62,
+     "putar": 20
+    },
+    "kaki_atas_ka": {
+     "maju": 86,
+     "buka": -6
+    },
+    "kaki_atas_ki": {
+     "maju": 86,
+     "buka": -6
+    },
+    "kaki_bawah_ka": {
+     "tekuk": 86
+    },
+    "kaki_bawah_ki": {
+     "tekuk": 86
+    }
+   },
+   "gaya_duduk": {
+    "dada": {
+     "bungkuk": 3
+    },
+    "kepala": {
+     "angguk": 4
+    }
+   },
+   "suara": {
+    "voice_id": "BfwyZzLnL4udYd1qYpiN",
+    "nama": "Luna",
+    "model": "eleven_v4",
+    "bahasa": "id"
+   },
+   "catatan": "Pendiam & peka, yang pertama melihat hal aneh. Sweter hitam bahu terbuka berkerah putih, rok kotak-kotak, sabuk & rantai, penghangat kaki hitam, kacamata, jepit bintang. Duduk tegak rapat, tangan di pangkuan."
+  },
+  "MIST": {
+   "id": "MIST",
+   "nama": "Anak Misterius",
+   "rig": "r6",
+   "kulit": "#BBA899",
+   "rambut": "tirai",
+   "warna_rambut": "#0C0A0B",
+   "tinggi": 1.35,
+   "remaja": {
+    "ramping": 0.78,
+    "atasan": {
+     "jenis": "kaus_panjang",
+     "warna": "#6E6A64"
+    },
+    "bawahan": {
+     "jenis": "panjang",
+     "warna": "#131315"
+    },
+    "sepatu": {
+     "warna": "#1A1A1C",
+     "sol": "#2E2E2E"
+    }
+   },
+   "warna_sub": "#B0B0B0",
+   "suara": {
+    "voice_id": "9FTRiYGus1Go14CGxTDt",
+    "nama": "Fikry (soft boy)",
+    "model": "eleven_v4",
+    "bahasa": "id"
+   },
+   "catatan": "Anak Misterius (hantu). Jangkung kurus ±2,3 m, kaus lengan panjang abu kusam, celana hitam, rambut panjang menutupi seluruh wajah. Berdiri kaku, kepala sedikit tertunduk & miring; geraknya pelan.",
+   "gaya_berdiri": {
+    "kepala": {
+     "angguk": 12,
+     "miring": 8
+    },
+    "dada": {
+     "bungkuk": 6
+    },
+    "lengan_atas_ka": {
+     "buka": -3
+    },
+    "lengan_atas_ki": {
+     "buka": -3,
+     "maju": 4
+    }
+   }
+  },
+  "NARATOR": {
+   "id": "NARATOR",
+   "nama": "Narator",
+   "narator": true,
+   "warna_sub": "#FFFFFF",
+   "suara": {
+    "voice_id": "labmySxst4IWfi3FJuBj",
+    "nama": "Angkasa (sama dengan Raka)",
+    "model": "eleven_v4",
+    "bahasa": "id"
+   },
+   "catatan": "Narasi orang pertama oleh Raka: tenang, pelan, berbisik di bagian tegang."
+  }
+ }
+}

@@ -1,0 +1,437 @@
+#!/usr/bin/env python3
+"""pasca_kamar7.py: lapisan Kamar 7 di atas adegan bangun.py.
+
+- Ganti perabot set `ruang` dengan model Poly Haven (CC0) dan Sketchfab (CC-BY / CC0).
+- Warm look (render-settings.txt Deva): puresky HDRI, sun hangat, practical 20-30 W, AgX Medium High Contrast +0,35,
+  kompositor Bloom + Lift/Gamma/Gain hangat yang berakhir di Group Output.
+- Tiap tokoh: key + fill + rim per shot, light-linked hanya ke tokoh, 45 derajat dari sumbu kamera, dikunci ulang di tiap potongan.
+- Aturan keyframe: tidak ada key di frame potongan (key terakhir shot jatuh satu frame lebih awal); penumpang memakai tipe
+  keyframe yang sama dengan yang ditumpanginya.
+
+Pakai:
+  python3 blender/pasca_kamar7.py -- --blend kerja/adegan.blend --timeline kerja/timeline.json --aset ../assets \
+      --still 36,108,180 --out frames/uji [--mesin eevee|cycles] [--pratinjau]
+"""
+import bpy, json, math, os, sys, argparse
+from mathutils import Vector
+
+argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
+ap = argparse.ArgumentParser()
+ap.add_argument("--blend", required=True)
+ap.add_argument("--timeline", required=True)
+ap.add_argument("--aset", required=True)
+ap.add_argument("--still", default="")
+ap.add_argument("--out", default="frames/uji")
+ap.add_argument("--mesin", default="eevee")
+ap.add_argument("--pratinjau", action="store_true")
+ap.add_argument("--simpan", default="")
+ap.add_argument("--cahaya", default="skill", choices=["skill", "hangat"])
+A = ap.parse_args(argv)
+ASET = os.path.abspath(A.aset)
+
+
+def log(*a):
+    print("[kamar7]", *a, flush=True)
+
+
+bpy.ops.wm.open_mainfile(filepath=os.path.abspath(A.blend))
+sc = bpy.context.scene
+TL = json.load(open(A.timeline))
+FPS = sc.render.fps
+cuts = sorted(m.frame for m in sc.timeline_markers if m.frame > sc.frame_start)
+shots = sorted(((m.frame, m.name, m.camera) for m in sc.timeline_markers), key=lambda x: x[0])
+TOKOH = sorted({o.name.split(".")[0] for o in bpy.data.objects if "." in o.name and o.name.split(".")[1] == "akar"})
+
+
+# ───────────────────────── buang perabot set lama ─────────────────────────
+def hapus_pohon(nama):
+    ob = bpy.data.objects.get(nama)
+    if not ob:
+        return
+    for c in list(ob.children_recursive):
+        bpy.data.objects.remove(c, do_unlink=True)
+    bpy.data.objects.remove(ob, do_unlink=True)
+
+
+SKILL = A.cahaya == "skill"
+for n in ("kursi_a", "kursi_b", "lemari_arsip", "papan_gabus", "pintu", "lampu_ruang"):
+    hapus_pohon(n)
+if SKILL:  # cahaya skill (preset NIGHT + rim biru per shot) dipertahankan; lampu ruang pindah ke bohlam Sketchfab
+    sp = bpy.data.objects.get("lampu_ruang_spot")
+    if sp: sp.location = (0.1, 0.0, 2.2)
+    sr = bpy.data.objects.get("sinar_ruang")
+    if sr: sr.location.x = 0.1
+else:
+    for n in ("lampu_ruang_spot", "sinar_ruang"):
+        hapus_pohon(n)
+    for ob in [o for o in bpy.data.objects if o.type == "LIGHT"]:
+        bpy.data.objects.remove(ob, do_unlink=True)  # warm look mengganti semua cahaya
+
+meja = bpy.data.objects.get("meja")  # meja set jadi meja kecil di bawah jendela
+if meja:
+    meja.location = (-2.28, 0.35, 0)
+    meja.rotation_euler = (0, 0, math.radians(90))
+    meja.scale = (0.62, 0.75, 1.0)
+
+
+# ───────────────────────── impor model ─────────────────────────
+def impor(rel, nama, loc, rot_z=0.0, tinggi=None, panjang=None, induk=None):
+    path = os.path.join(ASET, rel)
+    sebelum = set(bpy.data.objects)
+    bpy.ops.import_scene.gltf(filepath=path)
+    baru = [o for o in bpy.data.objects if o not in sebelum]
+    akar = bpy.data.objects.new(nama, None)
+    sc.collection.objects.link(akar)
+    for o in baru:
+        if o.parent is None:
+            o.parent = akar
+    bpy.context.view_layer.update()
+    pts = [o.matrix_world @ Vector(c) for o in baru if o.type == "MESH" for c in o.bound_box]
+    mn = Vector((min(p.x for p in pts), min(p.y for p in pts), min(p.z for p in pts)))
+    mx = Vector((max(p.x for p in pts), max(p.y for p in pts), max(p.z for p in pts)))
+    uk = mx - mn
+    s = 1.0
+    if tinggi:
+        s = tinggi / max(uk.z, 1e-6)
+    elif panjang:
+        s = panjang / max(uk.x, uk.y, uk.z, 1e-6)
+    pusat = Vector(((mn.x + mx.x) / 2, (mn.y + mx.y) / 2, mn.z))
+    for o in baru:
+        if o.parent is akar:
+            o.location -= pusat
+    akar.scale = (s, s, s)
+    akar.rotation_euler = (0, 0, math.radians(rot_z))
+    akar.location = loc
+    if induk:
+        akar.parent = bpy.data.objects[induk]
+        akar.location = loc
+    for o in baru:
+        if o.type == "MESH":
+            o.data.update()
+    log(f"impor {nama}: {len(baru)} objek, ukuran asli {uk.x:.2f}x{uk.y:.2f}x{uk.z:.2f} m, skala {s:.3f}")
+    return akar
+
+
+PH = "models"
+# Poly Haven (skala nyata). Ranjang menempel dinding kanan, kursi goyang di pojok menghadap ranjang.
+impor(f"{PH}/GothicBed_01/GothicBed_01_1k.gltf", "ranjang", (1.75, -0.9, 0), 90)
+impor(f"{PH}/Rockingchair_01/Rockingchair_01_1k.gltf", "kursi_goyang", (-2.05, 1.6, 0), -120)
+impor(f"{PH}/GothicCabinet_01/GothicCabinet_01_1k.gltf", "lemari", (-0.1, 2.6, 0), 180)
+lentera = impor(f"{PH}/Lantern_01/Lantern_01_1k.gltf", "lentera", (-2.3, 0.6, 0.745), 20, tinggi=0.32)
+lilin = impor("models/candlestick_4/scene.gltf", "tempat_lilin", (-2.3, 0.08, 0.745), 0, tinggi=0.34)
+# Sketchfab CC-BY
+impor("sketchfab/pintu_tua/scene.gltf", "pintu_tua", (1.6, 2.55, 0), 0, tinggi=2.08)
+bohlam = impor("sketchfab/bohlam_gantung/scene.gltf", "bohlam", (0.1, 0.0, 2.25), 0, tinggi=0.8)
+# benda di tangan: menumpang ke tangan kanan Raka (penumpang)
+kartu = impor("sketchfab/kartu_mahasiswa/scene.gltf", "kartu", (0, -0.02, 0.0), 0, panjang=0.086, induk="RAKA.pegang_ka")
+kartu.rotation_euler = (math.radians(80), 0, 0)
+hp = impor("sketchfab/hp/scene.gltf", "hp_raka", (0, -0.02, 0.0), 0, panjang=0.15, induk="RAKA.pegang_ka")
+hp.rotation_euler = (math.radians(75), 0, 0)
+for o in list(bpy.data.objects):
+    if o.name.startswith("hp") and o.parent is None and o.name != "hp_raka" and o.type != "LIGHT":
+        pass  # benda hp bawaan mesin tidak dipakai di adegan ini
+
+# ───────────────────────── tekstur Poly Haven ke lantai & dinding ─────────────────────────
+def bahan_ph(gltf_rel, nama, skala):
+    sebelum_m = set(bpy.data.materials)
+    sebelum = set(bpy.data.objects)
+    bpy.ops.import_scene.gltf(filepath=os.path.join(ASET, gltf_rel))
+    for o in [o for o in bpy.data.objects if o not in sebelum]:
+        bpy.data.objects.remove(o, do_unlink=True)
+    m = [x for x in bpy.data.materials if x not in sebelum_m][0]
+    m.name = nama
+    nt = m.node_tree
+    tc = nt.nodes.new("ShaderNodeTexCoord")
+    mp = nt.nodes.new("ShaderNodeMapping")
+    mp.inputs["Scale"].default_value = (skala, skala, skala)
+    nt.links.new(tc.outputs["Object"], mp.inputs["Vector"])
+    for n in nt.nodes:
+        if n.type == "TEX_IMAGE":
+            n.projection = "BOX"
+            n.projection_blend = 0.25
+            nt.links.new(mp.outputs["Vector"], n.inputs["Vector"])
+    return m
+
+
+lantai = bahan_ph("textures/old_wood_floor/old_wood_floor_1k.gltf", "ph_lantai_kayu", 0.5)
+dinding = bahan_ph("textures/blue_plaster_weathered/blue_plaster_weathered_1k.gltf", "ph_dinding_plester", 0.45)
+for o in bpy.data.objects:
+    if o.name == "ruang_lantai":
+        o.data.materials.clear(); o.data.materials.append(lantai)
+    elif o.name.startswith("ruang_dinding"):
+        o.data.materials.clear(); o.data.materials.append(dinding)
+
+# ───────────────────────── warm look ─────────────────────────
+w = bpy.data.worlds.new("puresky") if not SKILL else None
+if w:
+    sc.world = w
+    w.use_nodes = True
+    wn = w.node_tree
+    for n in list(wn.nodes):
+        wn.nodes.remove(n)
+    env = wn.nodes.new("ShaderNodeTexEnvironment")
+    env.image = bpy.data.images.load(os.path.join(ASET, "hdris/kloppenheim_02_puresky_1k.hdr"))
+    bg = wn.nodes.new("ShaderNodeBackground")
+    bg.inputs["Strength"].default_value = 0.6
+    out = wn.nodes.new("ShaderNodeOutputWorld")
+    wn.links.new(env.outputs["Color"], bg.inputs["Color"])
+    wn.links.new(bg.outputs["Background"], out.inputs["Surface"])
+
+
+def lampu(nama, jenis, loc, watt, warna, ukuran=0.05, rot=None, sudut=None):
+    d = bpy.data.lights.new(nama, jenis)
+    d.energy = watt
+    d.color = warna
+    if jenis in ("POINT", "SPOT"):
+        d.shadow_soft_size = ukuran
+    elif jenis == "AREA":
+        d.size = ukuran
+    elif jenis == "SUN":
+        d.angle = math.radians(sudut or 0.35)
+    ob = bpy.data.objects.new(nama, d)
+    sc.collection.objects.link(ob)
+    ob.location = loc
+    if rot:
+        ob.rotation_euler = [math.radians(r) for r in rot]
+    return ob
+
+
+HANGAT = (1.0, 0.64, 0.36)
+if not SKILL:  # Sun di arah matahari HDRI, masuk lewat jendela sebagai sorot hangat
+    lampu("matahari", "SUN", (-6, 1.2, 4), 4.5, HANGAT, rot=(58, 0, -90), sudut=0.35)
+# Practical: kecil & rendah, aksen hangat
+lampu("prak_lentera", "POINT", lentera.location + Vector((0, 0, 0.17)), 25, (1.0, 0.58, 0.28), 0.03)
+lampu("prak_lilin", "POINT", lilin.location + Vector((0, 0, 0.36)), 20, (1.0, 0.55, 0.25), 0.02)
+lampu("prak_bohlam", "POINT", (0.1, 0.0, 1.55), 30, (1.0, 0.70, 0.45), 0.04)
+senter = lampu("senter_hp", "SPOT", (0, 0, 0), 180, (1.0, 0.93, 0.82), 0.01)
+senter.data.spot_size = math.radians(45)
+senter.data.spot_blend = 0.6
+senter.parent = hp
+senter.location = (0, 0, 0)
+sasaran = bpy.data.objects.new("sasaran_senter", None)
+sc.collection.objects.link(sasaran)
+sasaran.location = (-2.05, 1.6, 0.55)  # kursi goyang
+ct = senter.constraints.new("TRACK_TO")
+ct.target = sasaran; ct.track_axis = "TRACK_NEGATIVE_Z"; ct.up_axis = "UP_Y"
+cs = sc.view_settings
+if not SKILL:
+    cs.view_transform = "AgX"
+    try:
+        cs.look = "AgX - Medium High Contrast"
+    except TypeError:
+        cs.look = "Medium High Contrast"
+    cs.exposure = 0.35
+
+
+# ───────────────────────── key + fill + rim per tokoh per shot (light-linked) ─────────────────────────
+def koleksi_tokoh(tid):
+    k = bpy.data.collections.new(f"terima_{tid}")
+    sc.collection.children.link(k)
+    sc.view_layers[0].layer_collection.children[k.name].exclude = False
+    for o in bpy.data.objects:
+        if o.name.startswith(tid + ".") and o.type in ("MESH", "CURVE"):
+            k.objects.link(o)
+    return k
+
+
+def kunci_tampil(ob, aktif_f0, aktif_f1, f_akhir):
+    """Lampu hidup hanya di dalam shot-nya. Kunci di f0 (awal shot) dan f1-1; tidak ada key di frame potongan lain."""
+    for f, v in ((0, True), (aktif_f0, False), (aktif_f1, True)):
+        ob.hide_render = v; ob.hide_viewport = v
+        ob.keyframe_insert("hide_render", frame=f); ob.keyframe_insert("hide_viewport", frame=f)
+    for fc in ob.animation_data.action.fcurves if hasattr(ob.animation_data.action, "fcurves") else []:
+        for k in fc.keyframe_points:
+            k.interpolation = "CONSTANT"
+
+
+def kepala(tid, f):
+    sc.frame_set(f)
+    return bpy.data.objects[tid + ".kepala"].matrix_world.translation.copy()
+
+
+batas = [s[0] for s in shots] + [sc.frame_end + 1]
+for tid in TOKOH:
+    k = koleksi_tokoh(tid)
+    for i, (f0, sid, cam) in enumerate(shots):
+        f1 = batas[i + 1]
+        fm = (f0 + f1) // 2
+        sc.frame_set(fm)
+        h = kepala(tid, fm)
+        c = cam.matrix_world.translation.copy()
+        maju = (h - c); maju.z = 0; maju.normalize()
+        def arah(deg):
+            r = math.radians(deg)
+            return Vector((maju.x * math.cos(r) - maju.y * math.sin(r), maju.x * math.sin(r) + maju.y * math.cos(r), 0))
+        rig = (("key", -135, 0.9, 0.35, 6, 0.5, (1.0, 0.78, 0.55)),   # 45 derajat dari sumbu kamera, sisi kiri layar
+               ("fill", 135, 1.1, 0.1, 2, 0.9, (1.0, 0.85, 0.7)),    # 45 derajat sisi lain, lembut
+               ("rim", 25, 0.8, 0.45, 9, 0.35, (1.0, 0.7, 0.42)))   # di belakang tokoh
+        if SKILL:  # skill sudah punya rim biru per shot; tambah fill netral tipis saja supaya wajah tidak gelap
+            rig = (("fill", -45, 1.1, 0.15, 3, 0.9, (1.0, 0.97, 0.94)),)
+        for nama, deg, jarak, naik, watt, ukuran, warna in rig:
+            pos = h + arah(deg) * -jarak if nama != "rim" else h + arah(deg) * jarak
+            pos.z = h.z + naik
+            L = lampu(f"{nama}_{tid}_{sid}", "AREA", pos, watt, warna, ukuran)
+            L.rotation_euler = (h - pos).to_track_quat("-Z", "Y").to_euler()
+            L.data.use_shadow = nama == "key"
+            L.light_linking.receiver_collection = k
+            kunci_tampil(L, f0, f1, sc.frame_end)
+    log(f"rig key/fill/rim {tid}: {len(shots)} shot, light-linked ke {len(k.objects)} objek")
+
+
+# ───────────────────────── aturan keyframe ─────────────────────────
+def fcurves(act):
+    if act is None:
+        return []
+    if hasattr(act, "fcurves"):
+        return list(act.fcurves)
+    hasil = []
+    for lay in getattr(act, "layers", []):
+        for st in lay.strips:
+            for cb in st.channelbags:
+                hasil.extend(cb.fcurves)
+    return hasil
+
+
+def semua_aksi():
+    for ob in bpy.data.objects:
+        ad = ob.animation_data
+        if ad and ad.action:
+            yield ob, ad.action
+        if ob.type == "MESH" and ob.data.shape_keys and ob.data.shape_keys.animation_data and ob.data.shape_keys.animation_data.action:
+            yield ob, ob.data.shape_keys.animation_data.action
+
+
+dipindah = dihapus = 0
+CUTS = set(cuts)
+for ob, act in semua_aksi():
+    if ob.type == "CAMERA" or ob.type == "LIGHT":
+        continue  # kamera: tiap shot kamera sendiri; lampu rig dikunci sendiri di atas
+    for fc in fcurves(act):
+        for f in sorted(CUTS, reverse=True):
+            ks = [k for k in fc.keyframe_points if abs(k.co.x - f) < 0.01]
+            if not ks:
+                continue
+            ada_sebelum = any(abs(k.co.x - (f - 1)) < 0.01 for k in fc.keyframe_points)
+            if ada_sebelum:
+                fc.keyframe_points.remove(ks[0]); dihapus += 1
+            else:
+                ks[0].co.x = f - 1; ks[0].handle_left.x -= 1; ks[0].handle_right.x -= 1; dipindah += 1
+        fc.update()
+log(f"key di frame potongan {sorted(CUTS)}: {dihapus} dihapus (sudah ada key 1 frame sebelumnya), {dipindah} digeser 1 frame lebih awal")
+
+
+def jenis_dominan(ob):
+    hit = {}
+    for fc in fcurves(ob.animation_data.action if ob.animation_data else None):
+        for k in fc.keyframe_points:
+            hit[k.interpolation] = hit.get(k.interpolation, 0) + 1
+    return max(hit, key=hit.get) if hit else None
+
+
+disamakan = 0
+for ob in bpy.data.objects:
+    if not (ob.animation_data and ob.animation_data.action) or ob.type in ("CAMERA", "LIGHT"):
+        continue
+    p = ob.parent
+    while p and not (p.animation_data and p.animation_data.action):
+        p = p.parent
+    if not p:
+        continue
+    jenis = jenis_dominan(p)
+    for fc in fcurves(ob.animation_data.action):
+        if fc.data_path.startswith("hide"):
+            continue
+        for k in fc.keyframe_points:
+            if k.interpolation != jenis:
+                k.interpolation = jenis; disamakan += 1
+log(f"penumpang: {disamakan} key disamakan tipenya dengan yang ditumpangi")
+
+# kartu tampil di s02, HP di s03 (nyala/mati CONSTANT, key di awal shot = frame potongan yang memang tempat ganti)
+sid_f = {s[1]: (s[0], batas[i + 1]) for i, s in enumerate(shots)}
+for ob, sid in ((kartu, "s02"), (hp, "s03")):
+    f0, f1 = sid_f[sid]
+    for o in [ob] + list(ob.children_recursive):
+        for f, v in ((0, True), (f0, False), (f1, True)):
+            o.hide_render = v
+            o.keyframe_insert("hide_render", frame=f)
+        for fc in fcurves(o.animation_data.action):
+            for k in fc.keyframe_points:
+                k.interpolation = "CONSTANT"
+f0, f1 = sid_f["s03"]
+for f, v in ((0, 0.0), (f0, 180.0), (f1, 0.0)):
+    senter.data.energy = v
+    senter.data.keyframe_insert("energy", frame=f)
+
+# ───────────────────────── kompositor (Blender 5: berakhir di Group Output) ─────────────────────────
+ng = None if SKILL else bpy.data.node_groups.new("warm_look", "CompositorNodeTree")
+if ng:
+    ng.interface.new_socket("Image", in_out="OUTPUT", socket_type="NodeSocketColor")
+    rl = ng.nodes.new("CompositorNodeRLayers")
+    gl = ng.nodes.new("CompositorNodeGlare")
+    def set_in(node, nama, nilai):
+        for s in node.inputs:
+            if s.name == nama and (not isinstance(nilai, tuple) or s.bl_idname == "NodeSocketColor"):
+                s.default_value = nilai
+                return True
+        return False
+    if not set_in(gl, "Type", "Bloom"):
+        gl.glare_type = "BLOOM"
+    if not set_in(gl, "Threshold", 1.0):
+        gl.threshold = 1.0
+    set_in(gl, "Strength", 0.45)
+    cb = ng.nodes.new("CompositorNodeColorBalance")
+    try:
+        cb.correction_method = "LIFT_GAMMA_GAIN"
+    except Exception:
+        set_in(cb, "Type", "Lift/Gamma/Gain")
+    for nama, nilai in (("Lift", (1.02, 1.0, 0.97, 1)), ("Gamma", (1.03, 1.0, 0.95, 1)), ("Gain", (1.06, 1.0, 0.92, 1))):
+        if not set_in(cb, nama, nilai):
+            setattr(cb, nama.lower(), nilai[:3])
+    go = ng.nodes.new("NodeGroupOutput")
+    ng.links.new(rl.outputs["Image"], gl.inputs["Image"])
+    ng.links.new(gl.outputs["Image"], cb.inputs["Image"])
+    ng.links.new(cb.outputs["Image"], go.inputs["Image"])
+    sc.compositing_node_group = ng
+sc.render.use_compositing = True
+
+# ───────────────────────── render ─────────────────────────
+r = sc.render
+r.fps = 24
+r.resolution_x, r.resolution_y = 1080, 1920
+eevee = A.mesin == "eevee"
+if eevee:
+    r.engine = "BLENDER_EEVEE" if "BLENDER_EEVEE" in {e.identifier for e in bpy.types.RenderSettings.bl_rna.properties["engine"].enum_items} else "BLENDER_EEVEE_NEXT"
+    e = sc.eevee
+    if A.pratinjau:
+        r.resolution_percentage = 25; e.taa_render_samples = 2; e.use_raytracing = False; r.use_motion_blur = False
+        e.volumetric_tile_size = "4"
+    else:
+        r.resolution_percentage = 100; e.taa_render_samples = 16; e.use_raytracing = True
+        r.use_motion_blur = True; r.motion_blur_position = "START"
+        e.volumetric_tile_size = "8"; e.volumetric_samples = 64
+else:
+    r.engine = "CYCLES"
+    sc.cycles.samples = 16 if A.pratinjau else 64
+    sc.cycles.use_denoising = True
+    r.resolution_percentage = 25 if A.pratinjau else 100
+    r.use_motion_blur = not A.pratinjau; r.motion_blur_position = "START"
+r.image_settings.file_format = "PNG"
+r.use_overwrite = False
+r.use_placeholder = True
+r.use_lock_interface = True
+log(f"mesin {r.engine} · {r.resolution_x}x{r.resolution_y} @{r.resolution_percentage}% · {FPS} fps")
+
+if A.simpan:
+    bpy.ops.wm.save_as_mainfile(filepath=os.path.abspath(A.simpan))
+os.makedirs(A.out, exist_ok=True)
+for f in [int(x) for x in A.still.split(",") if x.strip()]:
+    sc.frame_set(f)
+    for fr, sid, cam in reversed(shots):
+        if f >= fr:
+            sc.camera = cam
+            break
+    r.filepath = os.path.abspath(os.path.join(A.out, f"f_{f:04d}.png"))
+    if os.path.exists(r.filepath):
+        os.remove(r.filepath)
+    bpy.ops.render.render(write_still=True)
+    log("still", r.filepath)
