@@ -1,0 +1,106 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTok,Anton,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,7,2,2,60,60,540,1
+Style: Film,Inter ExtraBold,50,&H00FFFFFF,&H00FFFFFF,&H00101010,&H8C000000,0,0,0,0,100,100,0,0,1,3,2,2,90,90,420,1
+Style: Nama,Inter ExtraBold,40,&H00FFFFFF,&H00FFFFFF,&H00101010,&H8C000000,0,0,0,0,100,100,0,0,1,3,2,2,90,90,420,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.60,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Kursi goyang di kamar
+Dialogue: 0,0:00:01.60,0:00:03.44,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}tujuh itu gerak sendiri.
+Dialogue: 0,0:00:03.44,0:00:04.58,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Udah tiga puluh
+Dialogue: 0,0:00:04.58,0:00:05.73,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}sembilan tahun,
+Dialogue: 0,0:00:05.73,0:00:06.95,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}kata ibu kosnya.
+Dialogue: 0,0:00:06.95,0:00:08.40,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Dan gue tetep ambil
+Dialogue: 0,0:00:08.40,0:00:09.09,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}kamarnya.
+Dialogue: 0,0:00:09.43,0:00:10.05,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Gue Raka.
+Dialogue: 0,0:00:10.05,0:00:11.15,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Dua puluh tahun.
+Dialogue: 0,0:00:11.15,0:00:12.61,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Uang saku gue sebulan
+Dialogue: 0,0:00:12.61,0:00:13.85,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}cuma satu juta dua
+Dialogue: 0,0:00:13.85,0:00:14.61,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}ratus ribu.
+Dialogue: 0,0:00:14.61,0:00:15.99,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Kamar ini tiga ratus
+Dialogue: 0,0:00:15.99,0:00:17.52,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}lima puluh ribu doang.
+Dialogue: 0,0:00:17.52,0:00:18.69,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Ke kampus tinggal
+Dialogue: 0,0:00:18.69,0:00:19.87,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}jalan lima menit.
+Dialogue: 0,0:00:19.87,0:00:21.04,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Jendelanya ngadep
+Dialogue: 0,0:00:21.04,0:00:21.94,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}kebon pisang.
+Dialogue: 0,0:00:21.94,0:00:23.53,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Sinyal cuma satu garis.
+Dialogue: 0,0:00:24.98,0:00:26.10,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Kursi goyang?
+Dialogue: 0,0:00:26.10,0:00:26.36,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Ah,
+Dialogue: 0,0:00:26.36,0:00:28.45,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}paling lantainya miring.
+Dialogue: 0,0:00:29.61,0:00:30.27,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Anehnya,
+Dialogue: 0,0:00:30.27,0:00:31.68,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}ibu kos gak nanya
+Dialogue: 0,0:00:31.68,0:00:32.42,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}nama gue.
+Dialogue: 0,0:00:32.42,0:00:34.16,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}KTP juga gak diminta.
+Dialogue: 0,0:00:34.16,0:00:35.89,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Langsung kasih kunci.
+Dialogue: 0,0:00:35.89,0:00:37.38,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Gantungan kuncinya
+Dialogue: 0,0:00:37.38,0:00:38.21,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}dari kayu,
+Dialogue: 0,0:00:38.21,0:00:40.11,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}ada tulisan kecil gitu.
+Dialogue: 0,0:00:40.11,0:00:41.93,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Gue belum sempet baca.
+Dialogue: 0,0:00:41.93,0:00:43.01,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Keburu hujan.
+Dialogue: 0,0:00:43.39,0:00:45.13,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Kamarnya penuh barang
+Dialogue: 0,0:00:45.13,0:00:45.62,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}jadul.
+Dialogue: 0,0:00:45.62,0:00:46.29,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Pertama,
+Dialogue: 0,0:00:46.29,0:00:47.77,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}ranjang kayu item.
+Dialogue: 0,0:00:47.77,0:00:49.43,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Kepalanya ada ukiran
+Dialogue: 0,0:00:49.43,0:00:49.92,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}mawar.
+Dialogue: 0,0:00:50.54,0:00:51.17,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Kedua,
+Dialogue: 0,0:00:51.17,0:00:52.31,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}lemari tua.
+Dialogue: 0,0:00:52.31,0:00:53.14,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Kekunci,
+Dialogue: 0,0:00:53.14,0:00:54.90,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}kuncinya gak ada.
+Dialogue: 0,0:00:55.39,0:00:56.04,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Ketiga,
+Dialogue: 0,0:00:56.04,0:00:58.45,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}tempat lilin cabang empat.
+Dialogue: 0,0:00:58.45,0:01:00.30,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Tapi lilinnya selalu
+Dialogue: 0,0:01:00.30,0:01:01.50,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}tinggal tiga.
+Dialogue: 0,0:01:01.86,0:01:02.53,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Keempat,
+Dialogue: 0,0:01:02.53,0:01:04.39,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}kursi goyang di pojok.
+Dialogue: 0,0:01:04.39,0:01:05.91,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Ngadep ke ranjang.
+Dialogue: 0,0:01:06.26,0:01:07.84,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Ibu kos cuma ngasih
+Dialogue: 0,0:01:07.84,0:01:08.84,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}tiga aturan.
+Dialogue: 0,0:01:08.84,0:01:10.34,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Lentera harus udah
+Dialogue: 0,0:01:10.34,0:01:12.34,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}nyala sebelum jam 23.47.
+Dialogue: 0,0:01:12.34,0:01:13.92,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Kursi goyangnya gak
+Dialogue: 0,0:01:13.92,0:01:15.17,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}boleh dipindah.
+Dialogue: 0,0:01:15.17,0:01:16.92,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Kalau ada yang ngetuk
+Dialogue: 0,0:01:16.92,0:01:17.76,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}tiga kali,
+Dialogue: 0,0:01:17.76,0:01:19.01,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}jangan dijawab.
+Dialogue: 0,0:01:19.37,0:01:20.70,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Seminggu pertama,
+Dialogue: 0,0:01:20.70,0:01:21.80,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}aman-aman aja.
+Dialogue: 0,0:01:21.80,0:01:23.13,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Ya kursinya emang
+Dialogue: 0,0:01:23.13,0:01:25.01,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}goyang pelan tiap malem.
+Dialogue: 0,0:01:25.01,0:01:26.58,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Dua kali dinding gue
+Dialogue: 0,0:01:26.58,0:01:27.20,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}diketuk.
+Dialogue: 0,0:01:27.20,0:01:28.85,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Padahal kamar sebelah
+Dialogue: 0,0:01:28.85,0:01:29.40,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}kosong.
+Dialogue: 0,0:01:29.40,0:01:30.65,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Gue pikir tikus.
+Dialogue: 0,0:01:30.65,0:01:32.14,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Tidur pake headset,
+Dialogue: 0,0:01:32.14,0:01:32.61,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}beres.
+Dialogue: 0,0:01:34.83,0:01:35.96,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Hari kedelapan,
+Dialogue: 0,0:01:35.96,0:01:37.62,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}gue nyapu kolong kursi
+Dialogue: 0,0:01:37.62,0:01:37.92,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}itu.
+Dialogue: 0,0:01:38.28,0:01:40.78,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Ada kartu mahasiswa.
+Dialogue: 0,0:01:40.78,0:01:43.79,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Laminasinya udah kuning.
+Dialogue: 0,0:01:43.79,0:01:45.04,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Fotonya...
+Dialogue: 0,0:01:45.04,0:01:45.54,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}gue.
+Dialogue: 0,0:01:45.54,0:01:47.29,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Rambutnya gue.
+Dialogue: 0,0:01:47.29,0:01:50.30,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Tahi lalat di dagu kiri,
+Dialogue: 0,0:01:50.30,0:01:51.68,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}gue banget.
+Dialogue: 0,0:01:51.68,0:01:53.68,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}NIM-nya 86-0714.
+Dialogue: 0,0:01:53.68,0:01:55.44,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Angkatan 1986.
+Dialogue: 0,0:01:55.80,0:01:56.67,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Gue pikir,
+Dialogue: 0,0:01:56.67,0:01:56.94,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}oh,
+Dialogue: 0,0:01:56.94,0:01:59.12,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}mungkin bokap waktu muda.
+Dialogue: 0,0:01:59.12,0:02:00.70,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Tapi bokap gue gak
+Dialogue: 0,0:02:00.70,0:02:01.92,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}pernah kuliah.
+Dialogue: 0,0:02:01.92,0:02:03.67,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Bokap juga gak punya
+Dialogue: 0,0:02:03.67,0:02:04.63,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}tahi lalat.
+Dialogue: 0,0:02:04.63,0:02:06.38,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Kartunya gue umpetin
+Dialogue: 0,0:02:06.38,0:02:07.08,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}di laci.
+Dialogue: 0,0:02:07.08,0:02:09.36,TikTok,,0,0,0,,{\fscx86\fscy86\t(0,90,\fscx100\fscy100)}{\c&H00FFFFFF}Gak cerita ke siapa-siapa.

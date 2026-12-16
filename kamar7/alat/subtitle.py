@@ -35,8 +35,12 @@ def potong(teks, maks=4, maks_huruf=22):
         if cur and (len(cur) >= maks or len(" ".join(cur + [k])) > maks_huruf):
             out.append(" ".join(cur)); cur = []
         cur.append(k)
-        if re.search(r"[.!?,…]$", k) and len(cur) >= 2:
-            out.append(" ".join(cur)); cur = []
+        if re.search(r"[.!?,…]$", k):
+            if len(cur) == 1 and out and not re.search(r"[.!?,…]$", out[-1]) and len(out[-1] + " " + k) <= maks_huruf + 4:
+                out[-1] += " " + k  # kata penutup kalimat ikut potongan sebelumnya, jangan dibawa ke kalimat baru
+            else:
+                out.append(" ".join(cur))
+            cur = []
     if cur:
         out.append(" ".join(cur))
     return out

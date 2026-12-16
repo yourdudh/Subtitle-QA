@@ -1,0 +1,530 @@
+[
+ {
+  "t": 6.417,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.85,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 6.875,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.85,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 7.375,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.85,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 7.833,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.75,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 8.417,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 15.583,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 15.958,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 16.25,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 18.0,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.92,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 18.417,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.95,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 18.792,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.95,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 19.208,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.95,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 19.583,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.89,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 19.833,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.62,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 29.042,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 29.667,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.93,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 30.083,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 30.458,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 30.833,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 31.25,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 31.625,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 32.042,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.64,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 44.625,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 44.958,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.92,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 45.375,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.95,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 45.75,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.95,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 46.167,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.95,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 46.542,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.88,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 46.792,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.61,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 50.708,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 51.042,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 55.75,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 56.25,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.91,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 56.667,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.94,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 57.083,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.94,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 57.458,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.88,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 57.708,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.61,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 58.208,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 58.5,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 66.542,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 67.125,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.94,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 67.5,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.97,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 67.917,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.97,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 68.292,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.97,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 68.667,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.97,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 69.042,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.97,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 69.417,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.94,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 69.708,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.61,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 92.5,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 92.875,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.93,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 93.25,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 93.667,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 94.042,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 94.417,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 94.792,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.96,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 95.208,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.84,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 95.417,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.61,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 98.833,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 99.208,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 99.583,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 121.167,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 121.667,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.87,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 122.125,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.82,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 122.375,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.6,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 122.958,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ },
+ {
+  "t": 123.292,
+  "jenis": "langkah",
+  "tokoh": "RAKA",
+  "kuat": 0.4,
+  "file": "aset/sfx/langkah_kayu_1.wav",
+  "db": -12.0
+ }
+]
