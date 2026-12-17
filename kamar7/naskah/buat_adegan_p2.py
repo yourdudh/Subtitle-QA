@@ -115,11 +115,11 @@ shot("s24", kam([2.4, 2.25, 1.25], [1.85, 2.6, 1.05], 26), 2.8,
            A("telepon", 0.2, tangan="ka", durasi=0.35, tahan=12.0, tangan_di=[0.13, -0.5, 1.02], lewat_shot=True)],
      sfx=[{"t": 0.6, "file": SFX + "gagang_pintu.mp3", "db": -4}, {"t": 1.7, "file": SFX + "gagang_pintu.mp3", "db": -5}])
 # ── d22 (94,6): kursi bergerak lagi di belakangnya, sandaran di punggung ──
-shot("s25", kam([1.12, 2.55, 1.45], [1.75, 1.95, 1.28], 18), 5.6, eks=[E(0.0, "takut")],
+shot("s25", kam([1.12, 2.55, 1.45], [1.75, 1.8, 1.05], 18), 5.6, eks=[E(0.0, "takut")],
      sfx=[{"t": 2.5, "file": SFX + "kursi.mp3", "db": -6}, {"t": 4.7, "file": SFX + "kursi.mp3", "db": -7}])
-shot("s26", kam([1.25, 2.58, 1.5], [1.75, 2.0, 1.25], 24, akhir=[1.3, 2.56, 1.5]), 5.8, eks=[E(0.0, "takut")],
+shot("s26", kam([1.12, 2.6, 1.6], [1.75, 1.85, 1.15], 15, akhir=[1.18, 2.58, 1.58]), 5.8, eks=[E(0.0, "takut")],
      sfx=[{"t": 0.9, "file": SFX + "kursi.mp3", "db": -6}, {"t": 3.1, "file": SFX + "kursi.mp3", "db": -7},
-          {"t": 2.0, "file": SFX + "jantung.mp3", "db": -10}])
+          {"t": 2.0, "file": SFX + "jantung.mp3", "db": -10}, {"t": 1.0, "file": SFX + "petir.mp3", "db": -9}])
 
 # narasi: waktu mulai mutlak
 DIALOG = [("d14", 0.3), ("d15", 20.0), ("d16", 30.9), ("d17", 38.9), ("d18", 49.1), ("d19", 54.4),
@@ -160,7 +160,7 @@ adegan = {
         "gantungan_mendatar": True,
         "fill": [{"dari": "s07", "watt": 4.0, "warna": [0.85, 0.9, 1.0]}, {"dari": "s15", "watt": 4.0, "warna": [1.0, 0.9, 0.78]},
                  {"dari": "s23", "watt": 4.0, "warna": [0.85, 0.9, 1.0]}],
-        "lampu_ekstra": [{"nama": "isi_kursi_akhir", "pos": [1.0, 1.0, 2.6], "ke": [1.75, 1.76, 0.7], "watt": 18,
+        "lampu_ekstra": [{"nama": "isi_kursi_akhir", "pos": [1.1, 1.1, 2.3], "ke": [1.75, 1.76, 0.7], "watt": 60,
                           "warna": [0.62, 0.74, 1.0], "ukuran": 0.8, "jendela": [[["s25", 0.0], ["s26", 5.75]]]},
                          {"nama": "isi_gantungan", "pos": [_G[0] - _N[0] * 0.35 + 0.1, _G[1] - _N[1] * 0.35, _G[2] + 0.25], "ke": _G,
                           "watt": 1.5, "warna": [1.0, 0.85, 0.65], "ukuran": 0.3, "jendela": [[["s18", 0.0], ["s20", 7.55]]]},
@@ -170,7 +170,7 @@ adegan = {
         "lilin_padam": True,
         "lampu_ruang": {"kedip": [["s03", 0.45], ["s03", 0.95]], "padam": ["s07", 2.6]},
         "lentera": {"nyala": ["s04", 0.55], "kecil": [["s05", 0.4], ["s06", 0.5]], "mati": ["s06", 0.6]},
-        "petir": [["s02", 1.95], ["s14", 4.9], ["s25", 2.4]],
+        "petir": [["s02", 1.95], ["s14", 4.9], ["s25", 2.4], ["s26", 1.0]],
         "tampil": {
             "hp": [[["s15", 0.4], ["s17", 0.0]]],
             "kunci": [[["s17", 2.1], ["s22", 4.2]]],
