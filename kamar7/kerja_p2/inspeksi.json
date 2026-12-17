@@ -1,0 +1,38 @@
+{
+ "inventaris": {
+  "mesh": 135,
+  "kurva": 2,
+  "kosong": 26,
+  "kamera": 26,
+  "lampu": 14
+ },
+ "baseline": {
+  "RAKA": {
+   "tinggi_m": 1.791,
+   "skala_akar": 1.0,
+   "yaw_awal": -96.8
+  }
+ },
+ "frame_disampel": 1275,
+ "langkah": 2,
+ "telapak_meluncur_maks_cm": {
+  "RAKA": 2.5
+ },
+ "telapak_tembus_lantai_maks_cm": {
+  "RAKA": 0.0
+ },
+ "lompat_hadap_maks_derajat_per_frame": {
+  "RAKA": 14.6
+ },
+ "temuan": [
+  {
+   "tokoh": "RAKA",
+   "jenis": "tangan menembus meja",
+   "shot": "s23",
+   "frame_awal": 2153,
+   "frame_akhir": 2155,
+   "jumlah": 2,
+   "contoh": "ka di meja_atas (18 verteks)"
+  }
+ ]
+}

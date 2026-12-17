@@ -1,0 +1,74 @@
+[
+ {
+  "id": "d14",
+  "tokoh": "NARATOR",
+  "teks_tts": "[long pause] Terus malem itu, jam 23.46. Hujan deres banget. Lampu kedip dua kali. [breathing] Gue nyalain lentera. Tangan gue dingin. [whispers] Apinya ngecil sendiri. Padahal gak ada angin. [pause] Terus mati. [shaky] Bau sumbu kebakar langsung kecium sekamar.",
+  "teks": "Terus malem itu, jam 23.46. Hujan deres banget. Lampu kedip dua kali. Gue nyalain lentera. Tangan gue dingin. Apinya ngecil sendiri. Padahal gak ada angin. Terus mati. Bau sumbu kebakar langsung kecium sekamar.",
+  "voice_id": null,
+  "ada_audio": true
+ },
+ {
+  "id": "d15",
+  "tokoh": "NARATOR",
+  "teks_tts": "[pause] Jam 23.47, listrik mati. [long pause] Tok. [pause] Tok. [pause] Tok. [whispers] Gue diem. Sesuai aturan.",
+  "teks": "Jam 23.47, listrik mati. Tok. Tok. Tok. Gue diem. Sesuai aturan.",
+  "voice_id": null,
+  "ada_audio": true
+ },
+ {
+  "id": "d16",
+  "tokoh": "NARATOR",
+  "teks_tts": "[pause] Kursi goyang di pojok... [short pause] berhenti. [whispers] Pertama kalinya dalam seminggu, kamar itu sepi banget.",
+  "teks": "Kursi goyang di pojok... berhenti. Pertama kalinya dalam seminggu, kamar itu sepi banget.",
+  "voice_id": null,
+  "ada_audio": true
+ },
+ {
+  "id": "d17",
+  "tokoh": "NARATOR",
+  "teks_tts": "[long pause] Terus ada suara dari arah kursi. [scared] Pelan. [short pause] Dan itu suara gue sendiri. [trembling] Logatnya gue. Batuk kecilnya juga gue.",
+  "teks": "Terus ada suara dari arah kursi. Pelan. Dan itu suara gue sendiri. Logatnya gue. Batuk kecilnya juga gue.",
+  "voice_id": null,
+  "ada_audio": true
+ },
+ {
+  "id": "d18",
+  "tokoh": "NARATOR",
+  "teks_tts": "[whispers] [warm] Rak, makasih ya udah pulang. [pause] Sekarang gantian.",
+  "teks": "Rak, makasih ya udah pulang. Sekarang gantian.",
+  "voice_id": null,
+  "ada_audio": true
+ },
+ {
+  "id": "d19",
+  "tokoh": "NARATOR",
+  "teks_tts": "[panicked breathing] Gue nyalain senter HP. [pause] Kursinya kosong.",
+  "teks": "Gue nyalain senter HP. Kursinya kosong.",
+  "voice_id": null,
+  "ada_audio": true
+ },
+ {
+  "id": "d20",
+  "tokoh": "NARATOR",
+  "teks_tts": "[shaky] Gue raba kantong celana. Kunci kamar masih ada. [whispers] Akhirnya gue baca juga gantungannya. [pause] Tulisannya: Raka. Kamar 7. 1986. [trembling] Di bawahnya ada goresan baru. Raka. Kamar 7. 2026. Huruf R-nya miring ke kiri. [short pause] Persis tulisan tangan gue. [quietly] Dan goresan itu udah ada dari hari pertama. [whispers] Sebelum gue nyebut nama gue ke siapa pun.",
+  "teks": "Gue raba kantong celana. Kunci kamar masih ada. Akhirnya gue baca juga gantungannya. Tulisannya: Raka. Kamar 7. 1986. Di bawahnya ada goresan baru. Raka. Kamar 7. 2026. Huruf R-nya miring ke kiri. Persis tulisan tangan gue. Dan goresan itu udah ada dari hari pertama. Sebelum gue nyebut nama gue ke siapa pun.",
+  "voice_id": null,
+  "ada_audio": true
+ },
+ {
+  "id": "d21",
+  "tokoh": "NARATOR",
+  "teks_tts": "[breathing heavily] Gue mundur ke pintu. [panicked] Gagangnya gak bisa diputer.",
+  "teks": "Gue mundur ke pintu. Gagangnya gak bisa diputer.",
+  "voice_id": null,
+  "ada_audio": true
+ },
+ {
+  "id": "d22",
+  "tokoh": "NARATOR",
+  "teks_tts": "[long pause] [whispers] Di belakang gue, kursi goyangnya mulai gerak lagi. [whispers] Pelan. [pause] Kiri. [pause] Kanan. [barely audible] Dan gue bisa ngerasain sandarannya di punggung gue.",
+  "teks": "Di belakang gue, kursi goyangnya mulai gerak lagi. Pelan. Kiri. Kanan. Dan gue bisa ngerasain sandarannya di punggung gue.",
+  "voice_id": null,
+  "ada_audio": true
+ }
+]
