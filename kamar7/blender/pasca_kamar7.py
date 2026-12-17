@@ -13,7 +13,7 @@ Pakai:
       --still 36,108,180 --out frames/uji [--mesin eevee|cycles] [--pratinjau]
 """
 import bpy, json, math, os, sys, argparse
-from mathutils import Vector
+from mathutils import Vector, Matrix, Euler
 
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 ap = argparse.ArgumentParser()
@@ -225,6 +225,9 @@ def gantungan_kayu(kunci):
     ob.scale = (panjang / s, lebar / s, tebal / s)
     ob.location = ((0.006 + panjang / 2) / s, 0, 0)
     ob.rotation_euler = (0, 0, math.radians(180))  # lubang gantungan (kanan gambar) di ujung atas dekat cincin
+    if TL.get("kamar7", {}).get("gantungan_mendatar"):  # Part 2: digantung dari tengah sisi panjang -> tulisan mendatar & tegak
+        ob.location = ((0.006 + lebar / 2) / s, 0, -0.012 / s)  # bergeser setebal cincin: tidak menembus batang kunci
+        ob.rotation_euler = (0, 0, math.radians(90))
     # cincin kecil (torus) di poros: menyambung gagang kunci dengan lubang gantungan
     me2 = bpy.data.meshes.new("cincin_kunci"); bm = bmesh.new()
     R, r, nU, nV = 0.5, 0.12, 16, 6
@@ -462,6 +465,10 @@ for tid in TOKOH:
                ("rim", 25, 0.8, 0.45, 9, 0.35, (1.0, 0.7, 0.42)))   # di belakang tokoh
         if SKILL:  # skill sudah punya rim biru per shot; tambah fill netral tipis saja supaya wajah tidak gelap
             rig = (("fill", -45, 1.1, 0.15, 1.2, 0.9, (1.0, 0.97, 0.94)),)
+            urut = [x[1] for x in shots]
+            for fz in TL.get("kamar7", {}).get("fill", []):  # Part 2: setelah listrik padam fill dinaikkan supaya wajah tetap terbaca
+                if fz["dari"] in urut and i >= urut.index(fz["dari"]):
+                    rig = (("fill", -45, 1.1, 0.15, fz["watt"], 0.9, tuple(fz["warna"])),)
         for nama, deg, jarak, naik, watt, ukuran, warna in rig:
             pos = h + arah(deg) * -jarak if nama != "rim" else h + arah(deg) * jarak
             pos.z = h.z + naik
@@ -587,11 +594,27 @@ jadwal_energi(cahaya_layar.data, 2.5, K7.get("tampil", {}).get("hp", []))
 # kursi goyang bergerak sendiri: berguling di atas lengkung kaki (pusat putar R di atas lantai), amplitudo naik-turun halus
 kg = bpy.data.objects["kursi_goyang"]
 dasar_loc = kg.location.copy(); dasar_rot = kg.rotation_euler.copy()
-sumbu_y = (kg.matrix_world.to_3x3() @ Vector((0, 1, 0))).normalized(); sumbu_y.z = 0; sumbu_y.normalize()
+
+
+def arah_goyang(rot):
+    v = Matrix.Rotation(rot.z, 3, "Z") @ Vector((0, 1, 0)); v.z = 0
+    return v.normalized()
+
+
 R = 1.1
 kg.keyframe_insert("location", frame=0); kg.keyframe_insert("rotation_euler", frame=0)
+pk = K7.get("pindah_kursi")  # Part 2: kursi pindah diam-diam (di luar bingkai) ke belakang punggung Raka
+f_pindah = fr(pk["pada"]) if pk else None
+baru_loc = Vector((pk["ke"][0], pk["ke"][1], dasar_loc.z)) if pk else None
+baru_rot = Euler((dasar_rot.x, dasar_rot.y, math.radians(pk.get("rot", 0))), "XYZ") if pk else None
+if pk:
+    for f, (lc, rt) in ((f_pindah - 1, (dasar_loc, dasar_rot)), (f_pindah, (baru_loc, baru_rot))):
+        kg.location = lc; kg.rotation_euler = rt
+        kg.keyframe_insert("location", frame=f); kg.keyframe_insert("rotation_euler", frame=f)
 for g in K7.get("goyang", []):
     f0, f1 = fr(g["dari"]), fr(g["sampai"])
+    b_loc, b_rot = (baru_loc, baru_rot) if pk and f0 >= f_pindah else (dasar_loc, dasar_rot)
+    sumbu_y = arah_goyang(b_rot)
     amp, per = math.radians(g.get("amp", 5)), g.get("periode", 1.7) * FPS
     naik = max(1.0, g.get("naik", g.get("periode", 1.7)) * FPS)
     turun = max(1.0, g.get("turun", g.get("periode", 1.7)) * FPS)
@@ -601,10 +624,113 @@ for g in K7.get("goyang", []):
         u = f - f0
         selubung = min(1.0, u / naik, (f1 - f) / turun)
         th = amp * max(0.0, selubung) * math.sin(2 * math.pi * u / per)
-        kg.rotation_euler = (dasar_rot.x + th, dasar_rot.y, dasar_rot.z)
-        kg.location = dasar_loc + sumbu_y * (R * math.sin(th)) + Vector((0, 0, R * (1 - math.cos(th))))
+        kg.rotation_euler = (b_rot.x + th, b_rot.y, b_rot.z)
+        kg.location = b_loc + sumbu_y * (R * math.sin(th)) + Vector((0, 0, R * (1 - math.cos(th))))
         kg.keyframe_insert("location", frame=f); kg.keyframe_insert("rotation_euler", frame=f)
+if pk:
+    for fc in fcurves(kg.animation_data.action):
+        for k in fc.keyframe_points:
+            if int(round(k.co.x)) == f_pindah - 1:
+                k.interpolation = "CONSTANT"  # lompat, bukan meluncur melintasi kamar
+    log("kursi pindah di frame", f_pindah, "ke", tuple(round(v, 2) for v in baru_loc))
 log("kursi goyang:", len(K7.get("goyang", [])), "jendela")
+
+for lx_ in K7.get("lampu_ekstra", []):  # lampu tambahan berjadwal (mis. cahaya bulan redup di kursi yang pindah)
+    L = lampu(lx_["nama"], "AREA", Vector(lx_["pos"]), 0.0, tuple(lx_.get("warna", (0.7, 0.8, 1.0))), lx_.get("ukuran", 0.6))
+    L.rotation_euler = (Vector(lx_["ke"]) - L.location).to_track_quat("-Z", "Y").to_euler()
+    jadwal_energi(L.data, lx_["watt"], lx_["jendela"])
+
+
+# ───────────────────────── Part 2: jam, lilin, lampu ruang, lentera, petir, gagang ─────────────────────────
+def aman(f):
+    while f in CUTS:
+        f -= 1
+    return f
+
+
+def kunci_nilai(obj, attr, daftar, interp="CONSTANT"):
+    """daftar [(frame, nilai)] -> key; frame potongan digeser mundur."""
+    for f, v in daftar:
+        setattr(obj, attr, v); obj.keyframe_insert(attr, frame=aman(f))
+    for fc in fcurves(obj.animation_data.action):
+        if fc.data_path == attr:
+            for k in fc.keyframe_points:
+                k.interpolation = interp
+
+
+if K7.get("jam"):
+    hh, mm = [int(x) for x in K7["jam"].split(":")]
+    for nama, sudut, pjg in (("jam_dinding_jarum_j", ((hh % 12) + mm / 60) * 30, 0.09), ("jam_dinding_jarum_m", mm * 6, 0.13)):
+        o = bpy.data.objects.get(nama)
+        if o:
+            th = math.radians(sudut); h = pjg / 2 - 0.012
+            o.rotation_euler = (0, th, 0)
+            o.location = (h * math.sin(th), o.location.y, h * math.cos(th))
+    log("jam dinding:", K7["jam"])
+
+if K7.get("lilin_padam"):
+    sc.objects["prak_lilin"].data.energy = 0.0
+    for o in sc.objects:
+        if o.name.startswith("api_lilin"):
+            o.hide_render = True
+
+lr = K7.get("lampu_ruang")
+if lr:
+    ruang = [(sc.objects[n].data, sc.objects[n].data.energy) for n in ("lampu_ruang_spot", "prak_bohlam", "isi_ruang") if n in sc.objects]
+    sinar = [o for o in sc.objects if o.name.startswith("sinar_ruang")]
+    f_padam = fr(lr["padam"])
+    kedip = []
+    for ref in lr.get("kedip", []):
+        f = fr(ref); kedip += [(f, 0.0), (f + 2, 1.0)]
+    for data, e in ruang:
+        kunci_nilai(data, "energy", [(0, e)] + [(f, e * v) for f, v in kedip] + [(f_padam, 0.0)])
+    for o in sinar:
+        kunci_nilai(o, "hide_render", [(0, False)] + [(f, v < 0.5) for f, v in kedip] + [(f_padam, True)])
+    log("lampu ruang: kedip", [f for f, v in kedip if v == 0.0], "padam", f_padam)
+
+ln_ = K7.get("lentera")
+if ln_:
+    ap = bpy.data.materials.new("api_lentera"); ap.use_nodes = True
+    b_ = ap.node_tree.nodes["Principled BSDF"]
+    b_.inputs["Base Color"].default_value = (1.0, 0.6, 0.2, 1)
+    b_.inputs["Emission Color"].default_value = (1.0, 0.5, 0.15, 1); b_.inputs["Emission Strength"].default_value = 30.0
+    bpy.ops.mesh.primitive_cone_add(vertices=10, radius1=0.011, radius2=0.0, depth=0.04, location=lentera.location + Vector((0, 0, 0.12)))
+    api = bpy.context.active_object; api.name = "api_lentera"; api.data.materials.append(ap)
+    pl_ = sc.objects["prak_lentera"].data
+    f_on, f_mati = fr(ln_["nyala"]), fr(ln_["mati"])
+    k0, k1 = fr(ln_["kecil"][0]), fr(ln_["kecil"][1])
+    kunci_nilai(pl_, "energy", [(0, 0.0), (f_on - 1, 0.0), (f_on + 4, 25.0), (k0, 25.0), (k1, 4.0), (f_mati, 0.0)], "LINEAR")
+    kunci_nilai(api, "scale", [(0, (0.01, 0.01, 0.01)), (f_on - 1, (0.01, 0.01, 0.01)), (f_on + 4, (1, 1, 1)), (k0, (1, 1, 1)),
+                               (k1, (0.45, 0.45, 0.3)), (f_mati, (0.01, 0.01, 0.01))], "LINEAR")
+    kunci_nilai(api, "hide_render", [(0, True), (f_on, False), (f_mati, True)])
+    log("lentera: nyala", f_on, "mengecil", k0, "-", k1, "mati", f_mati)
+
+bk = sc.objects.get("bulan_kerai")
+if bk and K7.get("petir"):
+    e0 = bk.data.energy
+    titik = [(0, e0)]
+    for ref in K7["petir"]:
+        f = fr(ref)
+        titik += [(f, e0 * 12), (f + 1, e0 * 3), (f + 3, e0 * 10), (f + 5, e0)]  # kilat ganda
+    kunci_nilai(bk.data, "energy", titik)
+    log("petir di frame", [fr(r) for r in K7["petir"]])
+
+if K7.get("gagang"):
+    gg = sc.objects["pintu_gagang"]
+    poros = bpy.data.objects.new("gagang_poros", None); sc.collection.objects.link(poros)
+    poros.location = (GX, DY - 0.1, GZ)
+    bpy.context.view_layer.update()
+    mw = gg.matrix_world.copy(); gg.parent = poros; gg.matrix_world = mw
+    titik = [(0, 0.0)]
+    for a_, b_ in K7["gagang"]:
+        f0, f1 = fr(a_), fr(b_)
+        titik.append((f0, 0.0))
+        for i, f in enumerate(range(f0 + 2, f1 - 2, 3)):
+            titik.append((f, math.radians(-14 if i % 2 == 0 else -3)))  # ditekan, mentok, ditekan lagi: tidak pernah memutar
+        titik.append((f1, 0.0))
+    for f, v in titik:
+        poros.rotation_euler = (0, v, 0); poros.keyframe_insert("rotation_euler", index=1, frame=aman(f))
+    log("gagang macet:", len(titik), "key")
 
 # ───────────────────────── kompositor (Blender 5: berakhir di Group Output) ─────────────────────────
 ng = None if SKILL else bpy.data.node_groups.new("warm_look", "CompositorNodeTree")
@@ -661,8 +787,14 @@ else:
     r.use_motion_blur = not A.pratinjau; r.motion_blur_position = "START"
 # bayangan cuma untuk lampu yang membentuk ruang (bulan, isi ruang, praktis, senter); fill/rim tokoh & layar HP tanpa bayangan
 for o in sc.objects:
-    if o.type == "LIGHT" and o.name.startswith(("cahaya_layar", "rimb_", "fill_")):
-        o.data.use_shadow = False
+    if o.type == "LIGHT" and o.name.startswith(("cahaya_layar", "rimb_", "fill_", "isi_")):
+        o.data.use_shadow = False  # isi_ruang/isi_pintu: lampu area besar, penumbranya jadi bintik di sampel rendah
+# bulan lewat kerai: lampu area kecil di dekat kaca -> garis kerai tajam, tanpa bintik
+# (area 30x140 cm tepat di belakang kerai = penumbra berbintik pada 2 sampel; itu penyebab bintik di render Part 1 v1)
+_b = sc.objects.get("bulan_kerai")
+if _b:
+    _b.location.x = -2.71
+    _b.data.shape = "SQUARE"; _b.data.size = 0.08
 r.image_settings.file_format = "PNG"
 r.use_overwrite = False
 r.use_placeholder = True
